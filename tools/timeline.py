@@ -1,15 +1,21 @@
 """Turn script.BEATS + narration clip lengths into an absolute timeline."""
 import json, os, subprocess, sys
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-sys.path.insert(0, ROOT)
-sys.path.insert(0, os.path.join(ROOT, "tools"))
-import script  # noqa: E402
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from project import ROOT, script, cfg  # noqa: E402
 from tts import clip_id  # noqa: E402
 
 TTS = os.path.join(ROOT, "build", "tts")
-CHAPTER_SEC = 5.2
-TITLE_SEC = 6.5
+CHAPTER_SEC = cfg("CHAPTER_SEC", 5.2)
+TITLE_SEC = cfg("TITLE_SEC", 6.5)
+PAUSE_SCALE = cfg("PAUSE_SCALE", 1.0)  # <1 tightens the gaps between sentences
+CLIP_TAIL = cfg("CLIP_TAIL", 0.18)
+
+
+def pause_of(b):
+    """Long pauses (>= 2.5 s) are deliberate sound-effect moments and are kept as written."""
+    p = b["pause"]
+    return p if p >= 2.5 else max(0.12, p * PAUSE_SCALE)
 END_HOLD = 14.0  # quiet tail for YouTube end-screen elements
 XFADE = 0.9
 
@@ -19,7 +25,7 @@ def clip_info(text, voice):
     meta = json.load(open(os.path.join(TTS, cid + ".json")))
     words = meta["words"]
     start = max(0.0, words[0][0] - 0.06)
-    end = words[-1][0] + words[-1][1] + 0.18
+    end = words[-1][0] + words[-1][1] + CLIP_TAIL
     return cid, start, end, words
 
 
@@ -60,9 +66,9 @@ def build():
                     "words": [[w[0] - s, w[1], w[2]] for w in words]}
             ev["lines"].append(item)
             if k == "quote":
-                ev["quotes"].append({"start": t - 0.4, "end": t + dur + b["pause"] + 0.2, "text": b["show"] or b["text"],
+                ev["quotes"].append({"start": t - 0.4, "end": t + dur + pause_of(b) + 0.2, "text": b["show"] or b["text"],
                                      "source": b["source"]})
-            t += dur + b["pause"]
+            t += dur + pause_of(b)
         elif k == "silence":
             flush_visual(t)
             t += b["sec"]

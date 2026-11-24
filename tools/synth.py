@@ -334,6 +334,10 @@ CUES = {
                       piano='chord', choir=0.09, timp=True, melody=True),
     'death':     dict(prog=['Dm', 'Bb', 'Gm', 'A', 'Dm', 'Gm', 'Bb', 'A'], cd=6.0, pad=0.05, bright=800, drone=38,
                       piano='sparse', choir=0.05, vowel='u'),
+    'adventure': dict(prog=['D', 'G', 'A', 'D', 'Bm', 'G', 'Em', 'A'], cd=2.4, pad=0.07, bright=2300,
+                      piano='chord', pulse='ostinato', timp=True, timp_every=2, melody=True, choir=0.0),
+    'festive':   dict(prog=['C', 'F', 'G', 'C', 'Am', 'F', 'D7', 'G'], cd=2.7, pad=0.045, bright=1900,
+                      piano='waltz', melody='celesta', choir=0.0),
     'finale':    dict(prog=['D', 'A', 'Bm', 'G', 'D', 'A', 'G', 'A', 'Bm', 'G', 'D', 'A'], cd=4.4, pad=0.09,
                       bright=2000, piano='arp', melody=True, choir=0.08, build=True, cello=True),
 }
@@ -365,7 +369,7 @@ def render_cue(name, dur, seed=0):
             add(buf, stereo(lowpass(pad([bass_note(ch, 1)], cd + 0.4, 500, c['pad'] * 0.8 * g, rng)[:, 0], 300)), t0)
         if c.get('choir'):
             add(buf, choir(voicing(ch, 55, 3), cd + 0.6, c['choir'] * g, c.get('vowel', 'a'), rng), t0)
-        if c.get('timp') and i % 4 == 0:
+        if c.get('timp') and i % c.get('timp_every', 4) == 0:
             add(buf, timpani(bass_note(ch, 1), 0.35 * g), t0)
         p = c.get('piano')
         if p == 'arp':
@@ -660,7 +664,88 @@ def sfx_chapter():
     return out
 
 
+def sfx_sword():
+    n = int(2.2 * SR)
+    out = np.zeros(n, np.float32)
+    rng = np.random.default_rng(81)
+    for t0, g in ((0.0, 0.8), (0.55, 1.0)):
+        m = int(0.18 * SR)
+        tt = np.arange(m) / SR
+        shing = highpass(noise(m, rng.integers(1e6)), 3000) * (tt / 0.18) ** 2 * 0.25
+        add(out, shing.astype(np.float32) * g, t0)
+        m = int(1.2 * SR)
+        tt = np.arange(m) / SR
+        x = np.zeros(m)
+        for f, a, tau in ((1870, 1.0, 0.45), (2930, 0.7, 0.35), (4410, 0.5, 0.25), (6150, 0.35, 0.18), (8020, 0.2, 0.1)):
+            x += a * np.sin(2 * np.pi * f * rng.uniform(0.98, 1.02) * tt) * np.exp(-tt / tau)
+        x += bandpass(noise(m, rng.integers(1e6)), 2000, 9000) * np.exp(-tt / 0.01) * 0.8
+        add(out, (x * 0.18 * g).astype(np.float32), t0 + 0.17)
+    return reverb(stereo(out, 0.1), 1.4, 0.25, seed=16)[:n]
+
+
+def sfx_waves(dur=14.0):
+    n = int(dur * SR)
+    t = np.arange(n) / SR
+    out = np.zeros((n, 2), np.float32)
+    for ch in range(2):
+        x = noise(n, 90 + ch, 'pink')
+        swell = (0.35 + 0.65 * np.clip(np.sin(2 * np.pi * t / (6.5 + ch * 0.7) + ch), 0, 1) ** 2)
+        lo = lowpass(x, 700) * swell
+        hi = bandpass(x, 1200, 6000) * swell ** 3 * 0.35
+        out[:, ch] = lo + hi
+    return out * env_adsr(n, 2.0, 3.0)[:, None] * 0.22
+
+
+def sfx_cannon():
+    n = int(4.5 * SR)
+    out = np.zeros((n, 2), np.float32)
+    add(out, boom(1.0), 0.0)
+    m = int(0.4 * SR)
+    tt = np.arange(m) / SR
+    crack = bandpass(noise(m, 5), 300, 5000) * np.exp(-tt / 0.05)
+    add(out, stereo(crack.astype(np.float32) * 0.5), 0.0)
+    add(out, boom(0.45), 1.6)
+    return out
+
+
+def sfx_fireworks(dur=6.0):
+    n = int(dur * SR)
+    out = np.zeros(n, np.float32)
+    rng = np.random.default_rng(91)
+    t = 0.2
+    while t < dur - 1.5:
+        m = int(0.6 * SR)
+        tt = np.arange(m) / SR
+        pop = bandpass(noise(m, rng.integers(1e6)), 150, 3000) * np.exp(-tt / 0.06) + \
+            np.sin(2 * np.pi * 70 * tt) * np.exp(-tt / 0.1)
+        add(out, (pop * rng.uniform(0.4, 0.8)).astype(np.float32), t)
+        for k in range(int(rng.integers(20, 50))):  # crackle
+            c = int(0.004 * SR)
+            add(out, (noise(c, rng.integers(1e6)) * rng.uniform(0.05, 0.2)).astype(np.float32),
+                t + 0.15 + rng.exponential(0.35))
+        t += rng.uniform(0.6, 1.4)
+    return reverb(stereo(out * 0.6), 2.4, 0.35, seed=17)[:n]
+
+
+def sfx_coin():
+    n = int(1.6 * SR)
+    out = np.zeros(n, np.float32)
+    for k, (t0, g) in enumerate(((0.0, 1.0), (0.21, 0.55), (0.36, 0.3), (0.45, 0.15))):
+        m = int(0.6 * SR)
+        tt = np.arange(m) / SR
+        x = np.zeros(m)
+        for f, a, tau in ((4120, 1.0, 0.25), (6330, 0.6, 0.15), (8870, 0.35, 0.08), (2760, 0.3, 0.2)):
+            x += a * np.sin(2 * np.pi * f * tt + k) * np.exp(-tt / tau)
+        add(out, (x * g * 0.12).astype(np.float32), t0)
+    return reverb(stereo(out, 0.1), 0.9, 0.2, seed=18)[:n]
+
+
 SFX = {
+    'sword': sfx_sword,
+    'waves': lambda: sfx_waves(14.0),
+    'cannon': sfx_cannon,
+    'fireworks': lambda: sfx_fireworks(6.0),
+    'coin': sfx_coin,
     'wind': lambda: sfx_wind(22.0),
     'drumroll': lambda: sfx_drumroll(3.6),
     'gallop': lambda: sfx_gallop(2.6),

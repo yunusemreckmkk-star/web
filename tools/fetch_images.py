@@ -5,7 +5,7 @@ Writes assets/img/<id>.jpg and assets/credits.json (author / license / source).
 import json, os, re, sys, time, html
 import requests
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+from project import ROOT  # noqa: E402
 UA = {"User-Agent": "DocVideoBuilder/1.0 (educational documentary tool)"}
 API = "https://commons.wikimedia.org/w/api.php"
 MAXW = 1920  # Wikimedia standard thumbnail step (non-standard sizes are throttled)

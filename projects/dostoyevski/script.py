@@ -510,3 +510,46 @@ V("perov", "in", focus=(0.5, 0.3), zoom=1.35)
 L("Ölümün eşiğinden dönen o genç adam, bize hayatın neden bir armağan olduğunu, belki de herkesten daha iyi anlattı.", pause=2.0)
 END()
 L("Dostoyevski'nin hangi kitabı sizi en çok etkiledi? Yorumlarda bizimle paylaşın. İzlediğiniz için teşekkürler.", pause=3.0)
+
+
+# ---------------------------------------------------------------- proje ayarları
+TITLE = {"name": "DOSTOYEVSKİ", "subtitle": "Ölümün Eşiğinden Dönen Adam", "years": "1821 – 1881", "image": "perov"}
+END = {"name": "FYODOR MİHAYLOVİÇ DOSTOYEVSKİ", "years": "1821 – 1881"}
+COUNTER_SUB = "teslim tarihine kalan süre"
+PAUSE_SCALE = 1.0
+CHAPTER_SEC = 5.2
+CROP = {
+    "spb_palace": (0.10, 0.095, 0.10, 0.16),
+    "sennaya": (0.03, 0.035, 0.025, 0.06),
+    "pushkin_monument": (0.02, 0.02, 0.02, 0.09),
+}
+MAP = {
+    "title": "Sibirya yolu · 1849 – 1850",
+    "footer": "yaklaşık 3.000 km  ·  açık kızakla  ·  −40 °C",
+    "route": [("St. Petersburg", 30.3, 59.94), ("Yaroslavl", 39.9, 57.63), ("Perm", 56.25, 58.01),
+              ("Yekaterinburg", 60.6, 56.84, "below"), ("Tobolsk", 68.25, 58.2), ("Omsk", 73.37, 54.99, "below")],
+    "refs": [("Moskova", 37.62, 55.75)],
+    "proj": {"lon0": 27.5, "lat0": 61.8, "x0": 190, "y0": 300, "scale": 52.0, "kx": 0.545},
+    "grid": {"lon": (30, 75, 5), "lat": (52, 62, 2)},
+    "curve": -18,
+}
+THUMB = {"image": "perov", "crop": (0.10, 0.04, 0.80), "line1": "DOSTOYEVSKİ", "line2": ["ÖLÜMDEN", "DÖNEN DÂHİ"],
+         "tagline": "İdam sehpasından edebiyatın zirvesine"}
+YOUTUBE = {
+    "title": "Dostoyevski'nin Hayatı: Ölümün Eşiğinden Dönen Dâhi | Belgesel",
+    "intro": [
+        "1849'un dondurucu bir aralık sabahı, 28 yaşındaki bir yazar idam mangasının karşısına dikildi. "
+        "Davullar çaldı... ve son anda gelen bir fermanla hayatı bağışlandı. O adam Fyodor Mihayloviç Dostoyevski'ydi.",
+        "Sibirya'da geçen kürek yılları, kumar tutkusu, borçlar, kayıplar ve 26 günde yazılan bir roman... "
+        "Suç ve Ceza'nın, Budala'nın ve Karamazov Kardeşler'in yazarının inanılmaz hayat hikâyesi.",
+    ],
+    "opening": "Giriş: Semyonovski Meydanı, 1849",
+    "closing": "Kapanış: Dostoyevski'nin mirası",
+    "closing_cue": "finale",
+    "question": "Hangi Dostoyevski romanı sizi en çok etkiledi? Yorumlarda paylaşın.",
+    "hashtags": "#Dostoyevski #Belgesel #SuçVeCeza #KaramazovKardeşler #RusEdebiyatı #Edebiyat #Biyografi",
+    "tags": ["Dostoyevski", "Fyodor Dostoyevski", "Dostoyevski hayatı", "Dostoyevski belgesel", "Suç ve Ceza",
+             "Karamazov Kardeşler", "Budala", "Yeraltından Notlar", "Rus edebiyatı", "edebiyat belgeseli",
+             "biyografi", "Dostoyevski kimdir", "Sibirya", "sahte idam"],
+    "file": "dostoyevski",
+}

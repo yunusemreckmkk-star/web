@@ -9,7 +9,8 @@ import cv2
 import numpy as np
 from PIL import Image, ImageDraw, ImageFont, ImageFilter
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from project import ROOT, cfg  # noqa: E402
 IMG = os.path.join(ROOT, "assets", "img")
 BUILD = os.path.join(ROOT, "build")
 W, H, FPS = 1920, 1080, 30
@@ -66,11 +67,7 @@ def grade(rgb):
 
 
 # fractional crops (left, top, right, bottom) that remove print margins / captions
-CROP = {
-    "spb_palace": (0.10, 0.095, 0.10, 0.16),
-    "sennaya": (0.03, 0.035, 0.025, 0.06),
-    "pushkin_monument": (0.02, 0.02, 0.02, 0.09),
-}
+CROP = cfg("CROP", {})
 
 
 @functools.lru_cache(maxsize=None)
@@ -358,7 +355,7 @@ def counter_layer(text):
     w = text_width(txt, f, 18)
     draw_tracked(d, ((W - w) / 2, 360), txt, f, CREAM + (255,), 18)
     fs = font(F_CAPS, 36)
-    sub = tr_upper("teslim tarihine kalan süre")
+    sub = tr_upper(cfg("COUNTER_SUB", ""))
     sw = text_width(sub, fs, 8)
     draw_tracked(d, ((W - sw) / 2, 660), sub, fs, GOLD + (255,), 8)
     return layer_to_np(with_shadow(L, 12, 230))
@@ -405,24 +402,29 @@ def chapter_frame(no, title, years):
 
 @functools.lru_cache(maxsize=None)
 def title_frame():
-    c, _, _ = canvas("perov", "fill")
+    T = cfg("TITLE")
+    c, _, _ = canvas(T["image"], "fill")
     bg = cover(c, W, H).astype(np.float32) * 0.30
     # push the portrait to the right, darken left
     grad = np.clip(np.linspace(0.25, 1.15, W), 0, 1)[None, :, None]
     bg = (bg * grad).astype(np.uint8)
     L = rgba_layer()
     d = ImageDraw.Draw(L)
-    f = font(F_CAPS, 168)
-    t = "DOSTOYEVSKİ"
-    w = text_width(t, f, 22)
-    draw_tracked(d, ((W - w) / 2, 360), t, f, CREAM + (255,), 22)
+    t = T["name"]
+    size, track = 168, 22
+    while text_width(t, font(F_CAPS, size), track) > 1640:
+        size -= 6
+        track = max(10, track - 1)
+    f = font(F_CAPS, size)
+    w = text_width(t, f, track)
+    draw_tracked(d, ((W - w) / 2, 360 + (168 - size) * 0.6), t, f, CREAM + (255,), track)
     ornament(d, W // 2, 590, 260)
     fs = font(F_ITAL, 62)
-    s = "Ölümün Eşiğinden Dönen Adam"
+    s = T["subtitle"]
     sw = fs.getlength(s)
     d.text(((W - sw) / 2, 620), s, font=fs, fill=(220, 204, 170, 255))
     fy = font(F_CAPS, 32)
-    y = "1821 – 1881"
+    y = T["years"]
     yw = text_width(y, fy, 10)
     draw_tracked(d, ((W - yw) / 2, 730), y, fy, GOLD + (255,), 10)
     out = Image.alpha_composite(Image.fromarray(bg).convert("RGBA"), with_shadow(L, 12, 230))
@@ -431,62 +433,107 @@ def title_frame():
 
 @functools.lru_cache(maxsize=None)
 def end_layer():
+    E = cfg("END")
     L = rgba_layer()
     d = ImageDraw.Draw(L)
     f = font(F_CAPS, 64)
-    t = "FYODOR MİHAYLOVİÇ DOSTOYEVSKİ"
+    t = E["name"]
     w = text_width(t, f, 8)
     draw_tracked(d, ((W - w) / 2, 150), t, f, CREAM + (255,), 8)
     ornament(d, W // 2, 250, 200)
     fy = font(F_ITAL, 48)
-    y = "1821 – 1881"
+    y = E["years"]
     d.text(((W - fy.getlength(y)) / 2, 272), y, font=fy, fill=(214, 200, 172, 255))
     return layer_to_np(with_shadow(L, 10, 230))
 
 
 # ------------------------------------------------------------------ map
-CITIES = [("St. Petersburg", 30.3, 59.94, True), ("Yaroslavl", 39.9, 57.63, True), ("Perm", 56.25, 58.01, True),
-          ("Yekaterinburg", 60.6, 56.84, True), ("Tobolsk", 68.25, 58.2, True), ("Omsk", 73.37, 54.99, True),
-          ("Moskova", 37.62, 55.75, False)]
+def MAPCFG():
+    return cfg("MAP")
 
 
 def proj(lon, lat):
-    return (190 + (lon - 27.5) * 0.545 * 52.0, 300 + (61.8 - lat) * 52.0 * 1.0)
+    P = MAPCFG()["proj"]
+    return (P["x0"] + (lon - P["lon0"]) * P["kx"] * P["scale"], P["y0"] + (P["lat0"] - lat) * P["scale"])
+
+
+def route_cities():
+    return MAPCFG()["route"]
 
 
 @functools.lru_cache(maxsize=None)
 def map_base():
+    M = MAPCFG()
     img = Image.fromarray(dark_paper(11)).convert("RGBA")
+    land = land_layer()
+    if land is not None:
+        img = Image.alpha_composite(img, land)
     L = rgba_layer()
     d = ImageDraw.Draw(L)
-    for lon in range(30, 80, 5):
-        pts = [proj(lon, la) for la in np.linspace(52, 63, 30)]
+    g = M["grid"]
+    for lon in np.arange(g["lon"][0], g["lon"][1] + 0.01, g["lon"][2]):
+        pts = [proj(lon, la) for la in np.linspace(g["lat"][0], g["lat"][1], 30)]
         d.line(pts, fill=(206, 172, 108, 28), width=1)
-    for lat in range(52, 64, 2):
-        pts = [proj(lo, lat) for lo in np.linspace(26, 78, 40)]
+    for lat in np.arange(g["lat"][0], g["lat"][1] + 0.01, g["lat"][2]):
+        pts = [proj(lo, lat) for lo in np.linspace(g["lon"][0], g["lon"][1], 40)]
         d.line(pts, fill=(206, 172, 108, 28), width=1)
     ft = font(F_CAPS, 44)
-    tt = tr_upper("Sibirya yolu · 1849 – 1850")
+    tt = tr_upper(M["title"])
     tw = text_width(tt, ft, 10)
     draw_tracked(d, ((W - tw) / 2, 90), tt, ft, CREAM + (255,), 10)
     ornament(d, W // 2, 170, 180)
     fs = font(F_ITAL, 40)
-    s = "yaklaşık 3.000 km  ·  açık kızakla  ·  −40 °C"
+    s = M["footer"]
     d.text(((W - fs.getlength(s)) / 2, 930), s, font=fs, fill=(214, 200, 172, 255))
-    mx, my = proj(37.62, 55.75)
-    d.ellipse([mx - 5, my - 5, mx + 5, my + 5], fill=(160, 150, 130, 140))
-    d.text((mx - 40, my + 14), "Moskova", font=font(F_ITAL, 30), fill=(170, 160, 140, 150))
+    for name, lo, la in M.get("refs", []):
+        mx, my = proj(lo, la)
+        d.ellipse([mx - 5, my - 5, mx + 5, my + 5], fill=(160, 150, 130, 140))
+        d.text((mx - 40, my + 14), name, font=font(F_ITAL, 30), fill=(170, 160, 140, 150))
+    for name, lo, la in M.get("texts", []):
+        mx, my = proj(lo, la)
+        fz = font(F_CAPS, 30)
+        tn = tr_upper(name)
+        d.text((mx - text_width(tn, fz, 0) / 2, my), tn, font=fz, fill=(206, 172, 108, 90))
     out = Image.alpha_composite(img, L)
     return np.asarray(out.convert("RGB"))
 
 
+@functools.lru_cache(maxsize=None)
+def land_layer():
+    """Faint land silhouette from the global_land_mask package (optional)."""
+    try:
+        from global_land_mask import globe
+    except Exception:
+        return None
+    P = MAPCFG()["proj"]
+    xs = np.arange(0, W, 2)
+    ys = np.arange(0, H, 2)
+    X, Y = np.meshgrid(xs, ys)
+    lon = P["lon0"] + (X - P["x0"]) / (P["kx"] * P["scale"])
+    lat = P["lat0"] - (Y - P["y0"]) / P["scale"]
+    ok = (lat > -89) & (lat < 89) & (lon > -180) & (lon < 180)
+    m = np.zeros(X.shape, bool)
+    m[ok] = globe.is_land(lat[ok], lon[ok])
+    m = cv2.resize(m.astype(np.float32), (W, H), interpolation=cv2.INTER_LINEAR)
+    m = cv2.GaussianBlur(m, (0, 0), 1.2)
+    edge = np.clip(np.abs(cv2.Laplacian(m, cv2.CV_32F, ksize=3)) * 3, 0, 1)
+    a = np.clip(m * 38 + edge * 110, 0, 255).astype(np.uint8)
+    rgba = np.zeros((H, W, 4), np.uint8)
+    rgba[..., 0], rgba[..., 1], rgba[..., 2] = 206, 172, 108
+    rgba[..., 3] = a
+    return Image.fromarray(rgba, "RGBA")
+
+
 def route_points():
-    pts = [proj(lo, la) for _, lo, la, r in CITIES if r]
+    M = MAPCFG()
+    pts = [proj(c[1], c[2]) for c in route_cities()]
     out = []
     for a, b in zip(pts[:-1], pts[1:]):
+        seg_len = math.hypot(b[0] - a[0], b[1] - a[1])
+        curve = M.get("curve", -18)
+        bend = curve * seg_len if abs(curve) < 1 else curve
         for s in np.linspace(0, 1, 40, endpoint=False):
-            # slight curve
-            mx, my = (a[0] + b[0]) / 2, (a[1] + b[1]) / 2 - 18
+            mx, my = (a[0] + b[0]) / 2, (a[1] + b[1]) / 2 + bend
             x = (1 - s) ** 2 * a[0] + 2 * (1 - s) * s * mx + s * s * b[0]
             y = (1 - s) ** 2 * a[1] + 2 * (1 - s) * s * my + s * s * b[1]
             out.append((x, y))
@@ -495,13 +542,13 @@ def route_points():
 
 
 @functools.lru_cache(maxsize=None)
-def city_label(name, x, y):
+def city_label(name, x, y, below=False):
     L = rgba_layer()
     d = ImageDraw.Draw(L)
     f = font(F_CAPS, 36)
     t = tr_upper(name)
     w = text_width(t, f, 4)
-    yy = y - 62 if name not in ("Omsk", "Yekaterinburg") else y + 22
+    yy = y + 22 if below else y - 62
     draw_tracked(d, (min(max(x - w / 2, 40), W - w - 40), yy), t, f, CREAM + (255,), 4)
     return layer_to_np(with_shadow(L, 5, 220))
 
@@ -517,13 +564,15 @@ def map_frame(p):
     head = arr[-1]
     cv2.circle(fr, tuple(np.int32(head * 16)), 10 * 16, (240, 220, 170), -1, cv2.LINE_AA, shift=4)
     seg = 40
-    for i, (name, lo, la, r) in enumerate([c for c in CITIES if c[3]]):
+    for i, c in enumerate(route_cities()):
+        name, lo, la = c[0], c[1], c[2]
+        below = len(c) > 3 and c[3] == "below"
         if i * seg <= k:
             x, y = proj(lo, la)
             cv2.circle(fr, (int(x * 16), int(y * 16)), 9 * 16, CREAM, -1, cv2.LINE_AA, shift=4)
             cv2.circle(fr, (int(x * 16), int(y * 16)), 15 * 16, GOLD, 2, cv2.LINE_AA, shift=4)
             appear = min(1.0, (k - i * seg) / 12.0 + (1 if i == 0 else 0))
-            blend(fr, city_label(name, x, y), appear)
+            blend(fr, city_label(name, x, y, below), appear)
     return fr
 
 

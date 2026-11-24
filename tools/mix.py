@@ -8,9 +8,10 @@ from concurrent.futures import ProcessPoolExecutor
 import numpy as np
 import soundfile as sf
 
-ROOT = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
-sys.path.insert(0, os.path.join(ROOT, "tools"))
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from project import ROOT, cfg  # noqa: E402
 import synth  # noqa: E402
+from tts import pronounce_map, to_display  # noqa: E402
 
 SR = synth.SR
 BUILD = os.path.join(ROOT, "build")
@@ -116,40 +117,48 @@ def write_srt(ev, path):
         return "%02d:%02d:%02d,%03d" % (h, m, int(s), int(round((s - int(s)) * 1000)) % 1000)
 
     def with_punct(text, words):
-        """TTS word events drop punctuation; re-attach it from the source sentence."""
+        """TTS word events drop punctuation; re-attach it from the spoken sentence.
+
+        Returns [offset, duration, start, end] with character spans in `text`."""
         pos, out = 0, []
         for off, du, w in words:
             i = text.find(w, pos)
             if i < 0:
-                out.append([off, du, w])
-                continue
-            j = i + len(w)
-            while j < len(text) and not text[j].isspace():
-                j += 1
-            lead = text[pos:i].strip()
-            tok = text[i:j]
-            if lead and not any(c.isalnum() for c in lead):
-                tok = lead + tok
-            out.append([off, du, tok])
+                i = pos
+                j = text.find(" ", pos + 1)
+                j = len(text) if j < 0 else j
+            else:
+                j = i + len(w)
+                while j < len(text) and not text[j].isspace():
+                    j += 1
+                lead = text[pos:i]
+                if lead.strip() and not any(c.isalnum() for c in lead):
+                    i = pos + (len(lead) - len(lead.lstrip()))
+            out.append([off, du, i, j])
             pos = j
-        if out and pos < len(text) and text[pos:].strip():
-            out[-1][2] += text[pos:].strip() if not any(c.isalnum() for c in text[pos:]) else ""
+        if out and pos < len(text) and text[pos:].strip() and not any(c.isalnum() for c in text[pos:]):
+            out[-1][3] = len(text)
         return out
 
     cues = []
     for ln in ev["lines"]:
-        words = with_punct(ln["text"], ln["words"])
-        group, start = [], None
-        for i, (off, du, w) in enumerate(words):
-            if start is None:
-                start = ln["t"] + off
-            group.append(w)
-            txt = " ".join(group)
+        say, segs = pronounce_map(ln["text"])  # subtitles show the on-screen spelling, timings come from speech
+        toks = with_punct(say, ln["words"])
+        disp = ln["text"]
+        group = []
+        for k, (off, du, i, j) in enumerate(toks):
+            group.append((off, du, i, j))
+            a0 = to_display(group[0][2], segs)
+            a1 = to_display(j, segs, end=True)
+            txt = disp[a0:a1].strip()
+            w = disp[to_display(i, segs):a1].strip()
             end_sentence = w.endswith((".", "?", "!", ":", "...", "…")) and len(txt) > 18
-            last = i == len(words) - 1
+            last = k == len(toks) - 1
             if len(txt) > 70 or end_sentence or last or (w.endswith(",") and len(txt) > 45):
-                cues.append([start, ln["t"] + off + du + 0.15, txt])
-                group, start = [], None
+                if last:
+                    txt = disp[a0:].strip()
+                cues.append([ln["t"] + group[0][0], ln["t"] + off + du + 0.15, txt])
+                group = []
     # split long cues into two lines
     with open(path, "w", encoding="utf-8") as f:
         for i, (a, b, txt) in enumerate(cues, 1):
@@ -190,7 +199,7 @@ def main():
           "measured_thresh={input_thresh}:offset={target_offset}:linear=true").format(**js)
     subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-i", os.path.join(BUILD, "mix_raw.wav"),
                            "-af", af, "-ar", str(SR), "-c:a", "pcm_s16le", os.path.join(BUILD, "mix.wav")])
-    write_srt(ev, os.path.join(OUT, "dostoyevski.tr.srt"))
+    write_srt(ev, os.path.join(OUT, cfg("YOUTUBE")["file"] + ".tr.srt"))
     print("done", flush=True)
 
 
