@@ -293,7 +293,7 @@ CLIP_TAIL = 0.08
 CHAPTER_SEC = 4.3
 TITLE_SEC = 5.6
 NARRATOR_RATE = "+0%"
-CROP = {"plantation": (0.0, 0.0, 0.0, 0.21), "dumasfils": (0.2, 0.15, 0.2, 0.17)}
+CROP = {"plantation": (0.0, 0.0, 0.0, 0.21), "dumasfils": (0.2, 0.15, 0.2, 0.17), "henri3": (0.205, 0.12, 0.165, 0.175)}
 
 # Türkçe sesin Fransızca isimleri doğru okuması için (ekranda/altyazıda özgün yazım kalır)
 PRONOUNCE = {
