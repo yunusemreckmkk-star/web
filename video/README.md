@@ -7,12 +7,13 @@ kaynak dosyaları ve üretim hattı. Video tamamen bu betiklerle, kod üzerinden
 
 | Dosya | Açıklama |
 |---|---|
-| `dostoyevski_belgesel.mp4` | 1920×1080, 30 fps, H.264 + AAC; ses −14 LUFS (YouTube standardı) |
+| `dostoyevski_belgesel_1080p.mp4` | YouTube'a yüklenecek sürüm: 1920×1080, 30 fps, H.264 + AAC, ses −14 LUFS |
+| `dostoyevski_belgesel_720p.mp4` | Hafif önizleme kopyası |
 | `dostoyevski.tr.srt` | Türkçe altyazı (YouTube Studio → Altyazılar bölümünden yüklenir) |
 | `thumbnail.jpg` | 1280×720 kapak görseli |
 | `youtube_aciklama.txt` | Başlık, bölüm zaman damgalı açıklama, etiketler, görsel kaynakları |
 
-MP4 dosyası boyutu nedeniyle git'e eklenmez; aşağıdaki komutlarla yeniden üretilir.
+MP4 dosyaları boyutları nedeniyle git'e eklenmez; aşağıdaki komutlarla yeniden üretilir.
 
 ## Yapı
 
