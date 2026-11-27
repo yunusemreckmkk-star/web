@@ -1,9 +1,19 @@
-"""Generate narration clips with Microsoft Edge neural voices (edge-tts).
+"""Generate narration clips.
+
+Engines (project TTS_ENGINE, or the TTS_ENGINE environment variable):
+  edge        Microsoft Edge neural voices via edge-tts (default, free)
+  elevenlabs  ElevenLabs API (/with-timestamps). The API key is injected by the network proxy
+              (or read from ELEVENLABS_API_KEY); voices/models come from the project's ELEVEN settings.
 
 For every line / quote beat in script.py an mp3 + word timing json is written to
-build/tts/<hash>.mp3|json. Clips are cached by text + voice settings.
+build/tts/<hash>.mp3|json. Clips are cached by text + engine + voice settings.
+
+    python3 tools/tts.py                     generate all clips
+    python3 tools/tts.py --list-voices       ElevenLabs: your voices + Turkish library voices
+    python3 tools/tts.py --sample VOICE_ID   ElevenLabs: render the opening lines with a voice
 """
-import asyncio, hashlib, json, os, re, sys
+import asyncio, base64, hashlib, json, os, re, sys
+from concurrent.futures import ThreadPoolExecutor
 
 import edge_tts
 
@@ -62,8 +72,44 @@ def say_text(text):
     return pronounce_map(text)[0]
 
 
+ENGINE = os.environ.get("TTS_ENGINE") or cfg("TTS_ENGINE", "edge")
+ELEVEN_API = "https://api.elevenlabs.io/v1"
+ELEVEN_DEFAULT = {
+    "model": "eleven_multilingual_v2",
+    "voices": {
+        # voice ids are filled in per project (ELEVEN["voices"]) or via ELEVEN_VOICE_ID
+        "narrator":      {"voice_id": None, "stability": 0.5, "similarity_boost": 0.8, "style": 0.15, "speed": 1.0},
+        "narrator_slow": {"voice_id": None, "stability": 0.6, "similarity_boost": 0.8, "style": 0.1, "speed": 0.9},
+        "letter":        {"voice_id": None, "stability": 0.65, "similarity_boost": 0.8, "style": 0.1, "speed": 0.9},
+        "anna":          {"voice_id": None, "stability": 0.5, "similarity_boost": 0.8, "style": 0.2, "speed": 0.95},
+    },
+}
+
+
+def eleven_cfg():
+    c = json.loads(json.dumps(ELEVEN_DEFAULT))
+    pc = cfg("ELEVEN", {}) or {}
+    c["model"] = pc.get("model", c["model"])
+    for k, v in (pc.get("voices") or {}).items():
+        c["voices"].setdefault(k, {}).update(v)
+    env_voice = os.environ.get("ELEVEN_VOICE_ID")
+    for k, v in c["voices"].items():
+        if env_voice and k != "anna":
+            v["voice_id"] = env_voice
+        if not v.get("voice_id"):  # fall back to the narrator's voice
+            v["voice_id"] = c["voices"]["narrator"].get("voice_id")
+    return c
+
+
+def voice_params(voice):
+    if ENGINE == "elevenlabs":
+        c = eleven_cfg()
+        return {"engine": "elevenlabs", "model": c["model"], **c["voices"][voice]}
+    return VOICES[voice]
+
+
 def clip_id(text, voice):
-    v = VOICES[voice]
+    v = voice_params(voice)
     key = json.dumps([say_text(text), v], ensure_ascii=False)
     return hashlib.sha1(key.encode()).hexdigest()[:16]
 
@@ -99,10 +145,142 @@ async def synth(text, voice, sem):
 
 async def main():
     os.makedirs(OUT, exist_ok=True)
+    beats = [b for b in script.BEATS if b["kind"] in ("line", "quote")]
+    if ENGINE == "elevenlabs":
+        eleven_all(beats)
+        return
     sem = asyncio.Semaphore(4)
-    jobs = [synth(b["text"], b["voice"], sem) for b in script.BEATS if b["kind"] in ("line", "quote")]
+    jobs = [synth(b["text"], b["voice"], sem) for b in beats]
     await asyncio.gather(*jobs)
 
 
+# ------------------------------------------------------------------ ElevenLabs
+def _eleven_session():
+    import requests
+    sess = requests.Session()
+    # the proxy injects the real key; a placeholder keeps clients that insist on a header happy
+    key = os.environ.get("ELEVENLABS_API_KEY")
+    if key:
+        sess.headers["xi-api-key"] = key
+    sess.headers["Content-Type"] = "application/json"
+    return sess
+
+
+def _words_from_alignment(al):
+    """Character timings -> [[start, duration, word], ...] like edge-tts WordBoundary events."""
+    chars, st, en = al["characters"], al["character_start_times_seconds"], al["character_end_times_seconds"]
+    words, cur, s0, e0 = [], "", None, None
+    for ch, a, b in zip(chars, st, en):
+        if ch.isspace():
+            if cur:
+                words.append([s0, e0 - s0, cur])
+            cur, s0 = "", None
+            continue
+        if s0 is None:
+            s0 = a
+        cur += ch
+        e0 = b
+    if cur:
+        words.append([s0, e0 - s0, cur])
+    return words
+
+
+def eleven_synth(sess, text, voice, prev_text=None, next_text=None):
+    cid = clip_id(text, voice)
+    mp3, js = os.path.join(OUT, cid + ".mp3"), os.path.join(OUT, cid + ".json")
+    if os.path.exists(mp3) and os.path.exists(js):
+        return cid
+    v = voice_params(voice)
+    if not v.get("voice_id"):
+        raise SystemExit("ElevenLabs: no voice id. Set ELEVEN['voices']['narrator']['voice_id'] in script.py "
+                         "or the ELEVEN_VOICE_ID environment variable (see --list-voices).")
+    body = {
+        "text": say_text(text),
+        "model_id": v["model"],
+        "voice_settings": {"stability": v["stability"], "similarity_boost": v["similarity_boost"],
+                           "style": v.get("style", 0.0), "use_speaker_boost": True, "speed": v.get("speed", 1.0)},
+    }
+    if prev_text:
+        body["previous_text"] = say_text(prev_text)
+    if next_text:
+        body["next_text"] = say_text(next_text)
+    url = f"{ELEVEN_API}/text-to-speech/{v['voice_id']}/with-timestamps?output_format=mp3_44100_128"
+    import time
+    for attempt in range(6):
+        r = sess.post(url, json=body, timeout=180)
+        if r.status_code == 200:
+            d = r.json()
+            open(mp3, "wb").write(base64.b64decode(d["audio_base64"]))
+            words = _words_from_alignment(d.get("normalized_alignment") or d["alignment"])
+            json.dump({"text": text, "voice": voice, "engine": "elevenlabs", "words": words},
+                      open(js, "w"), ensure_ascii=False)
+            print("ok", cid, text[:50], flush=True)
+            return cid
+        if r.status_code in (429, 500, 502, 503):
+            time.sleep(4 + attempt * 6)
+            continue
+        raise SystemExit(f"ElevenLabs error {r.status_code}: {r.text[:400]}")
+    raise SystemExit("ElevenLabs: too many retries")
+
+
+def eleven_all(beats):
+    sess = _eleven_session()
+    texts = [b["text"] for b in beats]
+    need = sum(len(say_text(b["text"])) for b in beats
+               if not os.path.exists(os.path.join(OUT, clip_id(b["text"], b["voice"]) + ".mp3")))
+    print(f"ElevenLabs: {need} characters to synthesise", flush=True)
+    with ThreadPoolExecutor(3) as ex:
+        futs = [ex.submit(eleven_synth, sess, b["text"], b["voice"],
+                          texts[i - 1] if i > 0 else None, texts[i + 1] if i + 1 < len(texts) else None)
+                for i, b in enumerate(beats)]
+        for f in futs:
+            f.result()
+
+
+def eleven_list_voices():
+    sess = _eleven_session()
+    r = sess.get(f"{ELEVEN_API}/user/subscription", timeout=30)
+    if r.status_code == 200:
+        d = r.json()
+        print(f"plan: {d.get('tier')}  characters: {d.get('character_count')}/{d.get('character_limit')}")
+    else:
+        raise SystemExit(f"ElevenLabs auth failed ({r.status_code}): {r.text[:300]}")
+    r = sess.get(f"{ELEVEN_API}/voices", timeout=30)
+    print("\n== your voices")
+    for v in r.json().get("voices", []):
+        lab = v.get("labels") or {}
+        print(f"  {v['voice_id']}  {v['name']:<28} {lab.get('gender', ''):<7} {lab.get('accent', ''):<12} "
+              f"{lab.get('description', '') or lab.get('descriptive', '')} {lab.get('use_case', '')}")
+    print("\n== Turkish library voices (male, narration)")
+    for q in ({"language": "tr", "gender": "male", "use_cases": "narrative_story"}, {"language": "tr", "gender": "male"}):
+        r = sess.get(f"{ELEVEN_API}/shared-voices", params={"page_size": 25, **q}, timeout=30)
+        for v in r.json().get("voices", []):
+            print(f"  {v['voice_id']}  {v['name'][:28]:<28} {v.get('age', ''):<12} {v.get('descriptive', ''):<12} "
+                  f"{v.get('use_case', ''):<16} owner={v.get('public_owner_id')} uses={v.get('cloned_by_count')}")
+
+
+def eleven_sample(voice_id):
+    os.environ["ELEVEN_VOICE_ID"] = voice_id
+    sess = _eleven_session()
+    lines = [b for b in script.BEATS if b["kind"] == "line"][:3]
+    txt = " ".join(b["text"] for b in lines)
+    out = os.path.join(OUT, f"sample_{voice_id}.mp3")
+    v = voice_params("narrator")
+    body = {"text": say_text(txt), "model_id": v["model"],
+            "voice_settings": {"stability": v["stability"], "similarity_boost": v["similarity_boost"],
+                               "style": v["style"], "use_speaker_boost": True, "speed": v["speed"]}}
+    r = sess.post(f"{ELEVEN_API}/text-to-speech/{voice_id}?output_format=mp3_44100_128", json=body, timeout=180)
+    if r.status_code != 200:
+        raise SystemExit(f"ElevenLabs error {r.status_code}: {r.text[:400]}")
+    open(out, "wb").write(r.content)
+    print("wrote", out)
+
+
 if __name__ == "__main__":
-    asyncio.run(main())
+    os.makedirs(OUT, exist_ok=True)
+    if "--list-voices" in sys.argv:
+        eleven_list_voices()
+    elif "--sample" in sys.argv:
+        eleven_sample(sys.argv[sys.argv.index("--sample") + 1])
+    else:
+        asyncio.run(main())
