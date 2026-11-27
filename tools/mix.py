@@ -109,36 +109,49 @@ def sfx_track(ev, n):
     return track
 
 
+def with_punct(text, words):
+    """TTS word events drop punctuation; re-attach it from the spoken sentence.
+
+    Returns [offset, duration, start, end] with character spans in `text`."""
+    pos, out = 0, []
+    for off, du, w in words:
+        i = text.find(w, pos)
+        if i < 0:
+            i = pos
+            j = text.find(" ", pos + 1)
+            j = len(text) if j < 0 else j
+        else:
+            j = i + len(w)
+            while j < len(text) and not text[j].isspace():
+                j += 1
+            lead = text[pos:i]
+            if lead.strip() and not any(c.isalnum() for c in lead):
+                i = pos + (len(lead) - len(lead.lstrip()))
+        out.append([off, du, i, j])
+        pos = j
+    if out and pos < len(text) and text[pos:].strip() and not any(c.isalnum() for c in text[pos:]):
+        out[-1][3] = len(text)
+    return out
+
+
+
+def display_tokens(ln):
+    """[(abs_start, abs_end, word_as_shown_on_screen), ...] for one narration line."""
+    say, segs = pronounce_map(ln["text"])
+    out = []
+    for off, du, i, j in with_punct(say, ln["words"]):
+        w = ln["text"][to_display(i, segs):to_display(j, segs, end=True)].strip()
+        if w:
+            out.append((ln["t"] + off, ln["t"] + off + du, w))
+    return out
+
+
 def write_srt(ev, path):
     def ts(t):
         t = max(t, 0)
         h, r = divmod(t, 3600)
         m, s = divmod(r, 60)
         return "%02d:%02d:%02d,%03d" % (h, m, int(s), int(round((s - int(s)) * 1000)) % 1000)
-
-    def with_punct(text, words):
-        """TTS word events drop punctuation; re-attach it from the spoken sentence.
-
-        Returns [offset, duration, start, end] with character spans in `text`."""
-        pos, out = 0, []
-        for off, du, w in words:
-            i = text.find(w, pos)
-            if i < 0:
-                i = pos
-                j = text.find(" ", pos + 1)
-                j = len(text) if j < 0 else j
-            else:
-                j = i + len(w)
-                while j < len(text) and not text[j].isspace():
-                    j += 1
-                lead = text[pos:i]
-                if lead.strip() and not any(c.isalnum() for c in lead):
-                    i = pos + (len(lead) - len(lead.lstrip()))
-            out.append([off, du, i, j])
-            pos = j
-        if out and pos < len(text) and text[pos:].strip() and not any(c.isalnum() for c in text[pos:]):
-            out[-1][3] = len(text)
-        return out
 
     cues = []
     for ln in ev["lines"]:

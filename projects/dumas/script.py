@@ -359,3 +359,22 @@ YOUTUBE = {
              "biyografi", "Dumas kimdir", "General Dumas", "Kara Kont"],
     "file": "dumas",
 }
+
+SHORTS = [
+    {"id": "kara_seytan", "lines": (0, 9), "hook": "Köprüyü tek başına tutan *Kara Şeytan*",
+     "title": "Köprüyü tek başına tutan 'Kara Şeytan' ⚔️ | Alexandre Dumas'nın babası",
+     "desc": "Avrupa'da general olan ilk siyahi askerlerden biri ve oğlunun yazdığı en büyük intikam romanı.",
+     "tags": ["#AlexandreDumas", "#MonteKristo", "#tarih", "#edebiyat"]},
+    {"id": "tanriyi_oldurmeye", "lines": (29, 33), "hook": "4 yaşında *Tanrı'yı öldürmeye* gitti",
+     "title": "Babası ölünce Tanrı'yı öldürmeye gitti… 😳 | Alexandre Dumas",
+     "desc": "Üç Silahşörler'in yazarının çocukluğundan inanılmaz bir an.",
+     "tags": ["#AlexandreDumas", "#ÜçSilahşörler", "#edebiyat"]},
+    {"id": "irkciya_cevap", "lines": (51, 53), "hook": "Irkçıya verilen *en efsane* cevap",
+     "title": "Irkçıya verilen en efsane cevap 🔥 | Alexandre Dumas",
+     "desc": "Siyahi bir generalin oğlu olan Dumas'ya atfedilen meşhur söz.",
+     "tags": ["#AlexandreDumas", "#edebiyat", "#tarih"]},
+    {"id": "yirmi_frank", "lines": (104, 108), "hook": "Paris'e *20 frankla* geldi… öldüğünde hâlâ duruyordu",
+     "title": "Paris'e 20 frankla geldi, öldüğünde o 20 frank hâlâ duruyordu 🪙 | Dumas",
+     "desc": "Servetler kazanıp hepsini harcayan Monte Kristo'nun yazarının son günleri.",
+     "tags": ["#AlexandreDumas", "#MonteKristo", "#edebiyat"]},
+]

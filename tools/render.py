@@ -661,8 +661,9 @@ def split_visuals(vis, ev, max_len=13.0, target=9.5):
 
 # ------------------------------------------------------------------ frame compositor
 class Composer:
-    def __init__(self, ev):
+    def __init__(self, ev, overlays=True):
         self.ev = ev
+        self.overlays = overlays  # False: picture only (Shorts draw their own text)
         self.film = Film(0)
         self.vis = split_visuals(ev["visuals"], ev)
         snow = []
@@ -732,6 +733,9 @@ class Composer:
                         abs(v["start"] - ev["title"]["end"]) < 0.01 or abs(v["end"] - ev["title"]["start"] - 0.6) < 0.01))
                     if w < 1 and (near_card or t < 2 or t > ev["total"] - 2):
                         out = cv2.convertScaleAbs(out, alpha=w)
+        if not self.overlays:
+            out = self.film.snow(out, t, self.snow_int(t))
+            return self.film.finish(np.ascontiguousarray(out), fi, t, 1.0)
         # overlays
         dim = 1.0
         for q in ev["quotes"]:

@@ -553,3 +553,18 @@ YOUTUBE = {
              "biyografi", "Dostoyevski kimdir", "Sibirya", "sahte idam"],
     "file": "dostoyevski",
 }
+
+SHORTS = [
+    {"id": "evlilik_teklifi", "lines": (132, 138), "hook": "Dostoyevski'nin *dâhice* evlilik teklifi",
+     "title": "Dostoyevski'nin dâhice evlilik teklifi 💍",
+     "desc": "45 yaşındaki yazar, 20 yaşındaki stenografına bir roman fikri anlattı…",
+     "tags": ["#Dostoyevski", "#edebiyat", "#aşk"]},
+    {"id": "holbein_tablosu", "lines": (142, 145), "hook": "Dostoyevski'yi *dehşete düşüren* tablo",
+     "title": "Dostoyevski'yi dehşete düşüren tablo 🖼️",
+     "desc": "Basel'de bir müzede, Budala romanına giren o an.",
+     "tags": ["#Dostoyevski", "#Budala", "#sanat"]},
+    {"id": "son_gun", "lines": (180, 185), "hook": "Öleceği günü *bir kitaptan* öğrendi",
+     "title": "Dostoyevski öleceği günü bir kitaptan öğrendi 📖",
+     "desc": "Sibirya'ya giderken eline tutuşturulan kitap, son gününde de yanındaydı.",
+     "tags": ["#Dostoyevski", "#edebiyat", "#tarih"]},
+]
