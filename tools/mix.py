@@ -136,13 +136,23 @@ def with_punct(text, words):
 
 
 def display_tokens(ln):
-    """[(abs_start, abs_end, word_as_shown_on_screen), ...] for one narration line."""
+    """[(abs_start, abs_end, word_as_shown_on_screen), ...] for one narration line.
+
+    A name respelled for the voice can be spoken as several words ("Agatha Christie" -> "Egıta Kristi");
+    those spoken words all map onto the same on-screen span, so they are merged into one token."""
     say, segs = pronounce_map(ln["text"])
-    out = []
+    out, span = [], None
     for off, du, i, j in with_punct(say, ln["words"]):
-        w = ln["text"][to_display(i, segs):to_display(j, segs, end=True)].strip()
+        a, b = to_display(i, segs), to_display(j, segs, end=True)
+        if span and a < span[1] and out:
+            b = max(b, span[1])
+            out[-1] = (out[-1][0], ln["t"] + off + du, ln["text"][span[0]:b].strip())
+            span = (span[0], b)
+            continue
+        w = ln["text"][a:b].strip()
         if w:
             out.append((ln["t"] + off, ln["t"] + off + du, w))
+            span = (a, b)
     return out
 
 
