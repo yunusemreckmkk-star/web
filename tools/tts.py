@@ -2,6 +2,8 @@
 
 Engines (project TTS_ENGINE, or the TTS_ENGINE environment variable):
   edge        Microsoft Edge neural voices via edge-tts (default, free)
+  azure       Azure AI Speech (same neural voices as edge, official licence; free tier F0 ~0.5M chars/month).
+              Key injected by the network proxy for <region>.tts.speech.microsoft.com (or AZURE_SPEECH_KEY).
   elevenlabs  ElevenLabs API (/with-timestamps). The API key is injected by the network proxy
               (or read from ELEVENLABS_API_KEY); voices/models come from the project's ELEVEN settings.
 
@@ -101,7 +103,12 @@ def eleven_cfg():
     return c
 
 
+AZURE_REGION = os.environ.get("AZURE_SPEECH_REGION") or (cfg("AZURE", {}) or {}).get("region", "westeurope")
+
+
 def voice_params(voice):
+    if ENGINE == "azure":
+        return {"engine": "azure", **VOICES[voice]}
     if ENGINE == "elevenlabs":
         c = eleven_cfg()
         return {"engine": "elevenlabs", "model": c["model"], **c["voices"][voice]}
@@ -149,9 +156,112 @@ async def main():
     if ENGINE == "elevenlabs":
         eleven_all(beats)
         return
+    if ENGINE == "azure":
+        azure_all(beats)
+        return
     sem = asyncio.Semaphore(4)
     jobs = [synth(b["text"], b["voice"], sem) for b in beats]
     await asyncio.gather(*jobs)
+
+
+# ------------------------------------------------------------------ Azure AI Speech
+def _ssml(text, v):
+    from xml.sax.saxutils import escape
+    return ('<speak version="1.0" xml:lang="tr-TR" xmlns="http://www.w3.org/2001/10/synthesis">'
+            f'<voice name="{v["voice"]}"><prosody rate="{v["rate"]}" pitch="{v["pitch"]}">'
+            f'{escape(say_text(text))}</prosody></voice></speak>')
+
+
+def _azure_sdk(ssml):
+    """Speech SDK: audio + real word boundaries. Returns (mp3_bytes, words) or raises."""
+    import urllib.parse
+    import azure.cognitiveservices.speech as sdk
+    cfg_ = sdk.SpeechConfig(subscription=os.environ.get("AZURE_SPEECH_KEY", "proxy-injected"), region=AZURE_REGION)
+    proxy = os.environ.get("HTTPS_PROXY")
+    if proxy:
+        u = urllib.parse.urlparse(proxy)
+        cfg_.set_proxy(u.hostname, u.port)
+    cfg_.set_speech_synthesis_output_format(sdk.SpeechSynthesisOutputFormat.Audio24Khz160KBitRateMonoMp3)
+    syn = sdk.SpeechSynthesizer(speech_config=cfg_, audio_config=None)
+    words = []
+
+    def on_word(evt):
+        if str(evt.boundary_type).endswith("Word"):
+            words.append([evt.audio_offset / 1e7, evt.duration.total_seconds(), evt.text])
+    syn.synthesis_word_boundary.connect(on_word)
+    res = syn.speak_ssml_async(ssml).get()
+    if res.reason != sdk.ResultReason.SynthesizingAudioCompleted:
+        det = res.cancellation_details
+        raise RuntimeError(f"azure sdk: {res.reason} {getattr(det, 'error_details', '')}")
+    return bytes(res.audio_data), words
+
+
+def _azure_rest(ssml):
+    """REST fallback: audio only; word timings are estimated from the waveform (see _estimate_words)."""
+    import requests
+    h = {"Content-Type": "application/ssml+xml", "X-Microsoft-OutputFormat": "audio-24khz-160kbitrate-mono-mp3",
+         "User-Agent": "doc-video-builder"}
+    if os.environ.get("AZURE_SPEECH_KEY"):
+        h["Ocp-Apim-Subscription-Key"] = os.environ["AZURE_SPEECH_KEY"]
+    r = requests.post(f"https://{AZURE_REGION}.tts.speech.microsoft.com/cognitiveservices/v1",
+                      data=ssml.encode("utf-8"), headers=h, timeout=120)
+    if r.status_code != 200:
+        raise RuntimeError(f"azure rest {r.status_code}: {r.text[:300]}")
+    return r.content
+
+
+def _estimate_words(mp3_path, text):
+    """Spread the words over the voiced part of the clip, weighting by length and pausing at punctuation."""
+    import subprocess
+    import numpy as np
+    raw = subprocess.check_output(["ffmpeg", "-loglevel", "error", "-i", mp3_path, "-f", "s16le", "-ac", "1",
+                                   "-ar", "16000", "-"])
+    x = np.frombuffer(raw, np.int16).astype(np.float32) / 32768
+    fr = 160
+    e = np.sqrt(np.convolve(x ** 2, np.ones(fr) / fr, "same"))[::fr]
+    voiced = np.nonzero(e > max(e.max() * 0.04, 1e-4))[0]
+    a, b = (voiced[0] / 100, voiced[-1] / 100) if len(voiced) else (0.05, len(x) / 16000)
+    toks = text.split()
+    w = [len(t.strip(".,;:!?…\"'")) + 1.5 + (4 if t.endswith((".", "!", "?", ":", "…")) else 2 if t.endswith((",", ";")) else 0)
+         for t in toks]
+    scale = (b - a) / sum(w)
+    out, t = [], a
+    for tok, ww in zip(toks, w):
+        speak = (len(tok) + 1.5) * scale
+        out.append([t, speak, tok])
+        t += ww * scale
+    return out
+
+
+def azure_synth(text, voice):
+    cid = clip_id(text, voice)
+    mp3, js = os.path.join(OUT, cid + ".mp3"), os.path.join(OUT, cid + ".json")
+    if os.path.exists(mp3) and os.path.exists(js):
+        return cid
+    v = VOICES[voice]
+    ssml = _ssml(text, v)
+    try:
+        audio, words = _azure_sdk(ssml)
+        source = "sdk"
+    except Exception as e:  # SDK not usable through this network: REST + estimated timings
+        print("sdk unavailable, using REST:", str(e)[:160], flush=True)
+        audio, words, source = _azure_rest(ssml), None, "rest"
+    open(mp3, "wb").write(audio)
+    if not words:
+        words = _estimate_words(mp3, say_text(text))
+    json.dump({"text": text, "voice": voice, "engine": "azure", "timing": source, "words": words},
+              open(js, "w"), ensure_ascii=False)
+    print("ok", cid, source, text[:50], flush=True)
+    return cid
+
+
+def azure_all(beats):
+    need = sum(len(say_text(b["text"])) for b in beats
+               if not os.path.exists(os.path.join(OUT, clip_id(b["text"], b["voice"]) + ".mp3")))
+    print(f"Azure ({AZURE_REGION}): {need} characters to synthesise", flush=True)
+    with ThreadPoolExecutor(3) as ex:
+        for f in [ex.submit(azure_synth, b["text"], b["voice"]) for b in beats]:
+            f.result()
 
 
 # ------------------------------------------------------------------ ElevenLabs
