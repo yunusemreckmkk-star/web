@@ -25,15 +25,29 @@ from project import ROOT, script, cfg  # noqa: E402
 OUT = os.path.join(ROOT, "build", "tts")
 PROXY = os.environ.get("HTTPS_PROXY") or None
 
+# Narrator voice per project (NARRATOR_VOICE). Turkish: tr-TR-AhmetNeural / tr-TR-EmelNeural.
+# Multilingual voices (e.g. en-US-BrianMultilingualNeural) also read Turkish and say foreign names natively,
+# but the Edge service rejects rate/pitch changes for them, so they run at their natural speed.
+NARRATOR = os.environ.get("NARRATOR_VOICE") or cfg("NARRATOR_VOICE", "tr-TR-AhmetNeural")
+SECOND = cfg("SECOND_VOICE", "tr-TR-EmelNeural")
+MULTI = "Multilingual" in NARRATOR
+
+
+def _v(voice, rate, pitch):
+    if "Multilingual" in voice:
+        return dict(voice=voice, rate="+0%", pitch="+0Hz")
+    return dict(voice=voice, rate=rate, pitch=pitch)
+
+
 VOICES = {
-    "narrator":      dict(voice="tr-TR-AhmetNeural", rate=cfg("NARRATOR_RATE", "-3%"), pitch="-2Hz"),
-    "narrator_slow": dict(voice="tr-TR-AhmetNeural", rate="-12%", pitch="-4Hz"),
-    "letter":        dict(voice="tr-TR-AhmetNeural", rate="-13%", pitch="-5Hz"),
-    "anna":          dict(voice="tr-TR-EmelNeural", rate="-10%", pitch="-1Hz"),
+    "narrator":      _v(NARRATOR, cfg("NARRATOR_RATE", "-3%"), "-2Hz"),
+    "narrator_slow": _v(NARRATOR, "-12%", "-4Hz"),
+    "letter":        _v(NARRATOR, "-13%", "-5Hz"),
+    "anna":          _v(SECOND, "-10%", "-1Hz"),
 }
 
 
-_PRON = cfg("PRONOUNCE", {}) or {}
+_PRON = (cfg("PRONOUNCE", {}) or {}) if (not MULTI or cfg("PRONOUNCE_WITH_MULTILINGUAL", False)) else {}
 _PRON_RE = re.compile("|".join(r"(?<!\w)" + re.escape(k) + r"(?!\w)" for k in sorted(_PRON, key=len, reverse=True))) if _PRON else None
 
 
