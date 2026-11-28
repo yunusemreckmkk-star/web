@@ -89,7 +89,11 @@ def description():
         lic = c["license"]
         if "public domain" in lic.lower() or lic.upper() in ("CC0", "PD", "NO RESTRICTIONS"):
             continue
-        artist = c["artist"] or "bilinmiyor"
+        artist = c["artist"] or ""
+        if "Wellcome" in c["title"]:
+            artist = "Wellcome Collection"
+        elif not artist or artist.lower() in ("me", "own work", "unknown"):
+            artist = "Wikimedia Commons kullanıcısı"
         lines.append(f"{c['title'].replace('File:', '').rsplit('.', 1)[0]}: {artist}, {lic}")
         lines.append(c["source"])
     lines += ["", "🎵 Müzik ve ses efektleri bu video için özgün olarak üretilmiştir.", "", Y["hashtags"]]

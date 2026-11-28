@@ -146,6 +146,33 @@ def display_tokens(ln):
     return out
 
 
+def build_cues(ev):
+    """Subtitle cues with word timings: [{"a", "b", "words": [(start, end, word)], "split": k}].
+
+    Same grouping rules as the SRT file; `split` is the word index where the second line starts (0 = one line)."""
+    cues = []
+    for ln in ev["lines"]:
+        toks = display_tokens(ln)
+        group = []
+        for k, tok in enumerate(toks):
+            group.append(tok)
+            txt = " ".join(w for _, _, w in group)
+            w = tok[2]
+            end_sentence = w.endswith((".", "?", "!", ":", "...", "…")) and len(txt) > 18
+            if len(txt) > 70 or end_sentence or k == len(toks) - 1 or (w.endswith(",") and len(txt) > 45):
+                cues.append({"a": group[0][0] - 0.05, "b": group[-1][1] + 0.25, "words": list(group)})
+                group = []
+    for i, c in enumerate(cues):
+        if i + 1 < len(cues):
+            c["b"] = min(c["b"], cues[i + 1]["a"] - 0.01)
+        ws = [w for _, _, w in c["words"]]
+        txt = " ".join(ws)
+        c["split"] = 0
+        if len(txt) > 42 and len(ws) > 1:
+            c["split"] = min(range(1, len(ws)), key=lambda k: abs(len(" ".join(ws[:k])) - len(txt) / 2))
+    return cues
+
+
 def write_srt(ev, path):
     def ts(t):
         t = max(t, 0)

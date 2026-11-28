@@ -740,7 +740,34 @@ def sfx_coin():
     return reverb(stereo(out, 0.1), 0.9, 0.2, seed=18)[:n]
 
 
+def sfx_train(dur=8.0):
+    """Steam train passing: clickety-clack of rail joints over a rumble, with a distant whistle."""
+    n = int(dur * SR)
+    t = np.arange(n) / SR
+    out = np.zeros(n, np.float32)
+    rum = lowpass(noise(n, 101, 'brown'), 180) * 2.5
+    out += rum * (0.5 + 0.5 * np.sin(np.pi * t / dur))
+    k = 0.0
+    while k < dur:
+        for dt in (0.0, 0.11):
+            m = int(0.06 * SR)
+            tt = np.arange(m) / SR
+            c = bandpass(noise(m, int(k * 100) + int(dt * 1000)), 200, 2500) * np.exp(-tt / 0.012) + \
+                0.5 * np.sin(2 * np.pi * 120 * tt) * np.exp(-tt / 0.02)
+            add(out, (c * 0.5 * (0.4 + 0.6 * np.sin(np.pi * min(k / dur, 1)))).astype(np.float32), k + dt)
+        k += 0.62
+    m = int(2.2 * SR)
+    tt = np.arange(m) / SR
+    wh = np.zeros(m)
+    for f, a in ((523, 1.0), (659, 0.7), (784, 0.5), (1046, 0.25)):
+        wh += a * np.sin(2 * np.pi * f * (1 + 0.01 * np.sin(2 * np.pi * 5 * tt)) * tt)
+    wh = lowpass((wh * env_adsr(m, 0.15, 0.8)).astype(np.float32), 2500) * 0.12
+    add(out, wh, 1.2)
+    return reverb(stereo(out * 0.7), 2.0, 0.3, seed=19)[:n]
+
+
 SFX = {
+    'train': lambda: sfx_train(8.0),
     'sword': sfx_sword,
     'waves': lambda: sfx_waves(14.0),
     'cannon': sfx_cannon,

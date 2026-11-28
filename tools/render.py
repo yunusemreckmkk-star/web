@@ -297,7 +297,7 @@ def caption_layer(text):
     d = ImageDraw.Draw(L)
     f = font(F_CAPS, 34)
     txt = tr_upper(text)
-    x, y = 112, 944
+    x, y = (112, 64) if cfg("BURN_SUBS", False) else (112, 944)
     tw = text_width(txt, f, 4) + 66
     back = Image.new("RGBA", (W, H), (0, 0, 0, 0))
     ImageDraw.Draw(back).rounded_rectangle([x - 50, y - 26, x + tw + 50, y + 66], 30, fill=(0, 0, 0, 150))
@@ -344,6 +344,31 @@ def quote_layer(text, source):
         sw = text_width(st, fs, 3)
         draw_tracked(d, ((W - sw) / 2, y + 26), st, fs, GOLD + (255,), 3)
     return layer_to_np(with_shadow(L, 8, 220))
+
+
+F_SUB = "/usr/share/fonts/opentype/montserrat/Montserrat-SemiBold.otf"
+SUB_GOLD = (246, 203, 92)
+
+
+@functools.lru_cache(maxsize=96)
+def subtitle_layer(words, split, active):
+    """Burned-in subtitle: up to two centred lines at the bottom, the spoken word in gold."""
+    L = rgba_layer()
+    d = ImageDraw.Draw(L)
+    f = font(F_SUB, 50)
+    lines = [list(range(0, split)), list(range(split, len(words)))] if split else [list(range(len(words)))]
+    lh = 66
+    y = 1012 - lh * len(lines)
+    space = f.getlength(" ")
+    for idx in lines:
+        total = sum(f.getlength(words[i]) for i in idx) + space * (len(idx) - 1)
+        x = (W - total) / 2
+        for i in idx:
+            col = SUB_GOLD if i == active else (250, 248, 242)
+            d.text((x, y), words[i], font=f, fill=col + (255,), stroke_width=4, stroke_fill=(0, 0, 0, 255))
+            x += f.getlength(words[i]) + space
+        y += lh
+    return layer_to_np(with_shadow(L, 6, 170))
 
 
 @functools.lru_cache(maxsize=None)
@@ -482,9 +507,10 @@ def map_base():
     tw = text_width(tt, ft, 10)
     draw_tracked(d, ((W - tw) / 2, 90), tt, ft, CREAM + (255,), 10)
     ornament(d, W // 2, 170, 180)
-    fs = font(F_ITAL, 40)
+    fs = font(F_ITAL, 40 if not cfg("BURN_SUBS", False) else 34)
     s = M["footer"]
-    d.text(((W - fs.getlength(s)) / 2, 930), s, font=fs, fill=(214, 200, 172, 255))
+    fy = 200 if cfg("BURN_SUBS", False) else 930  # keep clear of burned-in subtitles
+    d.text(((W - fs.getlength(s)) / 2, fy), s, font=fs, fill=(214, 200, 172, 255))
     for name, lo, la in M.get("refs", []):
         mx, my = proj(lo, la)
         d.ellipse([mx - 5, my - 5, mx + 5, my + 5], fill=(160, 150, 130, 140))
@@ -664,6 +690,11 @@ class Composer:
     def __init__(self, ev, overlays=True):
         self.ev = ev
         self.overlays = overlays  # False: picture only (Shorts draw their own text)
+        self.cues = []
+        if overlays and cfg("BURN_SUBS", False):
+            import mix
+            self.cues = mix.build_cues(ev)
+            self._cue_i = 0
         self.film = Film(0)
         self.vis = split_visuals(ev["visuals"], ev)
         snow = []
@@ -679,6 +710,15 @@ class Composer:
         if state:
             snow.append((t0, ev["total"]))
         self.snow = snow
+
+    def cue_at(self, t):
+        import bisect
+        if not hasattr(self, "_cue_starts"):
+            self._cue_starts = [c["a"] for c in self.cues]
+        i = bisect.bisect_right(self._cue_starts, t) - 1
+        if 0 <= i < len(self.cues) and t < self.cues[i]["b"]:
+            return self.cues[i]
+        return None
 
     def snow_int(self, t):
         best = 0.0
@@ -764,6 +804,23 @@ class Composer:
             blend(out, counter_layer(cn["text"]), a)
         if en and t >= en["start"] + 1.0:
             blend(out, end_layer(), ease((t - en["start"] - 1.0) / 1.5))
+        if self.cues:
+            if not hasattr(self, "_grad"):
+                g = np.ones((H, 1, 1), np.float32)
+                g[H - 330:, 0, 0] = np.linspace(1.0, 0.5, 330) ** 1.3
+                self._grad = (np.repeat(np.repeat(g, W, 1), 3, 2) * 255).astype(np.uint8)
+            out[H - 330:] = cv2.multiply(out[H - 330:], self._grad[H - 330:], scale=1 / 255.0)
+            in_quote = any(q["start"] <= t < q["end"] + 0.6 for q in ev["quotes"])
+            in_counter = cn and cn["start"] <= t < cn["end"]
+            if not in_quote and not in_counter:
+                c = self.cue_at(t)
+                if c is not None:
+                    ws = tuple(w for _, _, w in c["words"])
+                    active = -1
+                    for k, (s0, e0, _) in enumerate(c["words"]):
+                        if s0 - 0.02 <= t:
+                            active = k
+                    blend(out, subtitle_layer(ws, c["split"], active), 1.0)
         fade = min(1.0, ease(t / 1.2), ease((ev["total"] - t) / 2.5))
         return self.film.finish(out, fi, t, fade)
 
