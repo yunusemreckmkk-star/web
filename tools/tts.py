@@ -28,7 +28,7 @@ PROXY = os.environ.get("HTTPS_PROXY") or None
 # Narrator voice per project (NARRATOR_VOICE). Turkish: tr-TR-AhmetNeural / tr-TR-EmelNeural.
 # Multilingual voices (e.g. en-US-BrianMultilingualNeural) also read Turkish and say foreign names natively,
 # but the Edge service rejects rate/pitch changes for them, so they run at their natural speed.
-NARRATOR = os.environ.get("NARRATOR_VOICE") or cfg("NARRATOR_VOICE", "tr-TR-AhmetNeural")
+NARRATOR = os.environ.get("NARRATOR_VOICE") or cfg("NARRATOR_VOICE", "en-AU-WilliamMultilingualNeural")
 SECOND = cfg("SECOND_VOICE", "tr-TR-EmelNeural")
 MULTI = "Multilingual" in NARRATOR
 

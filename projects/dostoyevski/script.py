@@ -568,3 +568,5 @@ SHORTS = [
      "desc": "Sibirya'ya giderken eline tutuşturulan kitap, son gününde de yanındaydı.",
      "tags": ["#Dostoyevski", "#edebiyat", "#tarih"]},
 ]
+
+NARRATOR_VOICE = "tr-TR-AhmetNeural"  # bu video Ahmet ile üretildi

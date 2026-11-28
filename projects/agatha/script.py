@@ -290,3 +290,5 @@ SHORTS = [
      "desc": "Dünyanın en uzun süre oynanan tiyatro oyunu: Fare Kapanı.",
      "tags": ["#AgathaChristie", "#FareKapanı", "#tiyatro", "#edebiyat"]},
 ]
+
+NARRATOR_VOICE = "tr-TR-AhmetNeural"  # bu video Ahmet ile üretildi

@@ -277,3 +277,5 @@ SHORTS = [
      "desc": "Reading Zindanı Baladı, kapağında yazarın adı olmadan, hücre numarasıyla yayımlandı.",
      "tags": ["#OscarWilde", "#şiir", "#edebiyat"]},
 ]
+
+NARRATOR_VOICE = "tr-TR-AhmetNeural"  # bu video Ahmet ile üretildi

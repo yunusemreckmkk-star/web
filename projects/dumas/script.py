@@ -378,3 +378,5 @@ SHORTS = [
      "desc": "Servetler kazanıp hepsini harcayan Monte Kristo'nun yazarının son günleri.",
      "tags": ["#AlexandreDumas", "#MonteKristo", "#edebiyat"]},
 ]
+
+NARRATOR_VOICE = "tr-TR-AhmetNeural"  # bu video Ahmet ile üretildi
