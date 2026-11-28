@@ -1,0 +1,386 @@
+{
+ "yasnaya": {
+  "title": "File:Yasnaya Polyana.jpg",
+  "artist": "Sergei Prokudin-Gorskii",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Yasnaya_Polyana.jpg",
+  "width": 2864,
+  "height": 2144
+ },
+ "prokudin": {
+  "title": "File:L.N.Tolstoy Prokudin-Gorsky.jpg",
+  "artist": "Sergei Prokudin-Gorskii",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:L.N.Tolstoy_Prokudin-Gorsky.jpg",
+  "width": 2167,
+  "height": 3000
+ },
+ "prokudin_study": {
+  "title": "File:Leo Tolstoi v kabinetie.05.1908.ws.jpg",
+  "artist": "Sergei Prokudin-Gorskii",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Leo_Tolstoi_v_kabinetie.05.1908.ws.jpg",
+  "width": 3072,
+  "height": 2709
+ },
+ "astapovo_station": {
+  "title": "File:Astapovo Train Station, On the Right is the House in Which Lev Nikolayevich (Tolstoy) Died MET DP238938.jpg",
+  "artist": "Alexey Savelyev",
+  "license": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Astapovo_Train_Station,_On_the_Right_is_the_House_in_Which_Lev_Nikolayevich_(Tolstoy)_Died_MET_DP238938.jpg",
+  "width": 4000,
+  "height": 2565
+ },
+ "astapovo_house": {
+  "title": "File:Lev Tolstoy station house in Astapovo (1910).jpg",
+  "artist": "unknown",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Lev_Tolstoy_station_house_in_Astapovo_(1910).jpg",
+  "width": 1841,
+  "height": 885
+ },
+ "death_house": {
+  "title": "File:Tolstoy death house.jpg",
+  "artist": "Published by Cassell and Co, NY, 1911.",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Tolstoy_death_house.jpg",
+  "width": 1623,
+  "height": 1129
+ },
+ "lev1848": {
+  "title": "File:Lev Nikolayevich Tolstoy 1848.jpg",
+  "artist": "Pavel Biryukov",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Lev_Nikolayevich_Tolstoy_1848.jpg",
+  "width": 679,
+  "height": 923
+ },
+ "uniform1854": {
+  "title": "File:Tolstoy in military uniform in 1854.jpg",
+  "artist": "Unknown authorUnknown author",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Tolstoy_in_military_uniform_in_1854.jpg",
+  "width": 2134,
+  "height": 3000
+ },
+ "tolstoi1855": {
+  "title": "File:GRW237 Tolstoi 1855.jpg",
+  "artist": "",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:GRW237_Tolstoi_1855.jpg",
+  "width": 1656,
+  "height": 2240
+ },
+ "tolstoi1862": {
+  "title": "File:GRW237 Tolstoi 1862.jpg",
+  "artist": "",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:GRW237_Tolstoi_1862.jpg",
+  "width": 1630,
+  "height": 2220
+ },
+ "tolstoi1868": {
+  "title": "File:Tolstoï en 1868, vol7, Guerre et Paix, tome 1.jpg",
+  "artist": "Unknown authorUnknown author",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Tolsto%C3%AF_en_1868,_vol7,_Guerre_et_Paix,_tome_1.jpg",
+  "width": 1524,
+  "height": 2258
+ },
+ "tolstoi1887": {
+  "title": "File:Leo Tolstoi 1887.jpg",
+  "artist": "Thomas Johnson und Sherer i Nabgolts",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Leo_Tolstoi_1887.jpg",
+  "width": 644,
+  "height": 900
+ },
+ "roubaud_caucasus": {
+  "title": "File:Franz Roubaud. Count Argutinsky crossing the Caucasian range. 1892.jpg",
+  "artist": "Franz Roubaud",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Franz_Roubaud._Count_Argutinsky_crossing_the_Caucasian_range._1892.jpg",
+  "width": 2157,
+  "height": 1400
+ },
+ "roubaud_river": {
+  "title": "File:Franz Roubaud Kosakenreiter bei einer Flussüberquerung.jpg",
+  "artist": "Franz Roubaud",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Franz_Roubaud_Kosakenreiter_bei_einer_Fluss%C3%BCberquerung.jpg",
+  "width": 7360,
+  "height": 4815
+ },
+ "sevastopol_pan": {
+  "title": "File:Siege of Sevastopol fragment 2012 G02.jpg",
+  "artist": "photo by George Chernilevsky",
+  "license": "CC BY 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Siege_of_Sevastopol_fragment_2012_G02.jpg",
+  "width": 10000,
+  "height": 3368
+ },
+ "sofya1862": {
+  "title": "File:Sofia Tolstaya, 1862.jpg",
+  "artist": "Unknown authorUnknown author",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Sofia_Tolstaya,_1862.jpg",
+  "width": 453,
+  "height": 531
+ },
+ "sofya_lev1862": {
+  "title": "File:Sofia Tolstaya and Leo Tolstoy, 1862.jpg",
+  "artist": "Unknown authorUnknown author",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Sofia_Tolstaya_and_Leo_Tolstoy,_1862.jpg",
+  "width": 566,
+  "height": 1077
+ },
+ "sofya1867": {
+  "title": "File:Sofia Tolstaya with Sergej and Tatjana (1867).jpg",
+  "artist": "Unknown authorUnknown author",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Sofia_Tolstaya_with_Sergej_and_Tatjana_(1867).jpg",
+  "width": 461,
+  "height": 623
+ },
+ "sofya1875": {
+  "title": "File:Sofia Tolstaya, 1875.jpg",
+  "artist": "Unknown authorUnknown author",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Sofia_Tolstaya,_1875.jpg",
+  "width": 592,
+  "height": 600
+ },
+ "family_circle": {
+  "title": "File:Tolstoy family circle at Yasnaya Polyana.jpg",
+  "artist": "Published by Cassell and Co, NY, 1911.",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Tolstoy_family_circle_at_Yasnaya_Polyana.jpg",
+  "width": 1638,
+  "height": 1035
+ },
+ "crimea1902": {
+  "title": "File:Leo Tolstoy and Sofia Tolstaya in Crimea, 1902.jpg",
+  "artist": "Unknown authorUnknown author",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Leo_Tolstoy_and_Sofia_Tolstaya_in_Crimea,_1902.jpg",
+  "width": 794,
+  "height": 600
+ },
+ "wife1910": {
+  "title": "File:Tolstoy and wife 1910.jpg",
+  "artist": "Валентин Булгаков",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Tolstoy_and_wife_1910.jpg",
+  "width": 1009,
+  "height": 1652
+ },
+ "wife1910b": {
+  "title": "File:Tolstoy and his wife at Yasnaya Polyana (The American Review of Reviews, 1910).jpg",
+  "artist": "Internet Archive Book Images",
+  "license": "No restrictions",
+  "source": "https://commons.wikimedia.org/wiki/File:Tolstoy_and_his_wife_at_Yasnaya_Polyana_(The_American_Review_of_Reviews,_1910).jpg",
+  "width": 2010,
+  "height": 2480
+ },
+ "chess": {
+  "title": "File:Tolstoy and wife and two sons play chess.png",
+  "artist": "Unknown authorUnknown author",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Tolstoy_and_wife_and_two_sons_play_chess.png",
+  "width": 1200,
+  "height": 846
+ },
+ "pasternak_napoleon": {
+  "title": "File:Наполеон пастернак.jpeg",
+  "artist": "Leonid Pasternak",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B0%D0%BF%D0%BE%D0%BB%D0%B5%D0%BE%D0%BD_%D0%BF%D0%B0%D1%81%D1%82%D0%B5%D1%80%D0%BD%D0%B0%D0%BA.jpeg",
+  "width": 1309,
+  "height": 1050
+ },
+ "pasternak_rostova": {
+  "title": "File:Ростова пастернак.jpeg",
+  "artist": "Leonid Pasternak",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:%D0%A0%D0%BE%D1%81%D1%82%D0%BE%D0%B2%D0%B0_%D0%BF%D0%B0%D1%81%D1%82%D0%B5%D1%80%D0%BD%D0%B0%D0%BA.jpeg",
+  "width": 956,
+  "height": 1349
+ },
+ "pasternak_fire": {
+  "title": "File:French troops are sooting down Russian arsonists at Fire of Moscow (1812).jpg",
+  "artist": "Leonid Pasternak",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:French_troops_are_sooting_down_Russian_arsonists_at_Fire_of_Moscow_(1812).jpg",
+  "width": 1307,
+  "height": 1057
+ },
+ "pasternak_mytishchi": {
+  "title": "File:Nataly Rostova and Andrey Bolkonsky in Mytishchi.jpg",
+  "artist": "Leonid Pasternak",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Nataly_Rostova_and_Andrey_Bolkonsky_in_Mytishchi.jpg",
+  "width": 1324,
+  "height": 1041
+ },
+ "manuscript_wp": {
+  "title": "File:Russische schrijver Leo Tolstoj (1828 - 1910) handschrift van zijn boek Oorlog en Vrede, SFA022004755.jpg",
+  "artist": "Unknown authorUnknown author",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Russische_schrijver_Leo_Tolstoj_(1828_-_1910)_handschrift_van_zijn_boek_Oorlog_en_Vrede,_SFA022004755.jpg",
+  "width": 3898,
+  "height": 2289
+ },
+ "vrubel_anna": {
+  "title": "File:Anna Karenina Wrubel.jpg",
+  "artist": "Mikhail Vrubel",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Anna_Karenina_Wrubel.jpg",
+  "width": 740,
+  "height": 984
+ },
+ "anna_manizer": {
+  "title": "File:Anna Karenina by H. Manizer.jpg",
+  "artist": "Genrikh Matveevich Manizer",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Anna_Karenina_by_H._Manizer.jpg",
+  "width": 809,
+  "height": 1134
+ },
+ "ploughing": {
+  "title": "File:Tolstoy ploughing.jpg",
+  "artist": "Ilya Repin",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Tolstoy_ploughing.jpg",
+  "width": 1784,
+  "height": 1200
+ },
+ "barefoot": {
+  "title": "File:Ilya Repin - Leo Tolstoy Barefoot - Google Art Project.jpg",
+  "artist": "Ilya Repin",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Ilya_Repin_-_Leo_Tolstoy_Barefoot_-_Google_Art_Project.jpg",
+  "width": 2281,
+  "height": 6490
+ },
+ "repin_study": {
+  "title": "File:Il romanziere Leone Tolstoi nella sua stanza da lavoro, quadro di Repin (xilografia).jpg",
+  "artist": "Autore: Repin - Incisore: Mancastropa",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Il_romanziere_Leone_Tolstoi_nella_sua_stanza_da_lavoro,_quadro_di_Repin_(xilografia).jpg",
+  "width": 2784,
+  "height": 1908
+ },
+ "synod": {
+  "title": "File:Synod Tolstoy.gif",
+  "artist": "Святейший Синод РПЦ",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Synod_Tolstoy.gif",
+  "width": 471,
+  "height": 714
+ },
+ "chekhov": {
+  "title": "File:Tolstoy and chekhov.jpg",
+  "artist": "Sergenko, Petr Alekseevič",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Tolstoy_and_chekhov.jpg",
+  "width": 1512,
+  "height": 2000
+ },
+ "gorky": {
+  "title": "File:1900 yasnaya polyana-gorky and tolstoy.jpg",
+  "artist": "Leo Tolstoy's wife S.A. Tolstoy (Sofia Andreevna Tolstoy) who died in 1919",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:1900_yasnaya_polyana-gorky_and_tolstoy.jpg",
+  "width": 2200,
+  "height": 3156
+ },
+ "gandhi_letter": {
+  "title": "File:Gandhi to Tolstoy.jpg",
+  "artist": "Mohandas K. Gandhi",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Gandhi_to_Tolstoy.jpg",
+  "width": 390,
+  "height": 480
+ },
+ "gandhi": {
+  "title": "File:Gandhi suit.jpg",
+  "artist": "Unknown authorUnknown author",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Gandhi_suit.jpg",
+  "width": 400,
+  "height": 509
+ },
+ "telegram": {
+  "title": "File:Leo Tolstoy death telegram.jpg",
+  "artist": "Щуровский и др.",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Leo_Tolstoy_death_telegram.jpg",
+  "width": 2543,
+  "height": 2141
+ },
+ "funeral_carts": {
+  "title": "File:Peasant Carts with Funeral Wreaths MET DP237977.jpg",
+  "artist": "Alexey Savelyev",
+  "license": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Peasant_Carts_with_Funeral_Wreaths_MET_DP237977.jpg",
+  "width": 4000,
+  "height": 2624
+ },
+ "funeral_proc": {
+  "title": "File:Funeral procession from Kozlova Zaseka station.jpg",
+  "artist": "Архивное фото.",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Funeral_procession_from_Kozlova_Zaseka_station.jpg",
+  "width": 1045,
+  "height": 596
+ },
+ "grave_lowering": {
+  "title": "File:The Lowering of the Coffin into the Grave with Kneeling Mourners MET DP237973.jpg",
+  "artist": "Alexey Savelyev",
+  "license": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Lowering_of_the_Coffin_into_the_Grave_with_Kneeling_Mourners_MET_DP237973.jpg",
+  "width": 4000,
+  "height": 2551
+ },
+ "grave_tomb": {
+  "title": "File:Tolstoy tomb.jpg",
+  "artist": "Published by Cassell and Co, NY, 1911.",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Tolstoy_tomb.jpg",
+  "width": 1365,
+  "height": 931
+ },
+ "nesterov": {
+  "title": "File:Leo Tolstoy by Nesterov.jpg",
+  "artist": "Mikhail Nesterov",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Leo_Tolstoy_by_Nesterov.jpg",
+  "width": 776,
+  "height": 952
+ },
+ "granddaughter": {
+  "title": "File:Leo Tolstoy with Granddaughter by Vladimir Chertkov, 1910.jpg",
+  "artist": "Vladimir Chertkov",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Leo_Tolstoy_with_Granddaughter_by_Vladimir_Chertkov,_1910.jpg",
+  "width": 2466,
+  "height": 3200
+ },
+ "kramskoi": {
+  "title": "File:Ivan Nikolayevich Kramskoi - Portrait of Leo Tolstoy.jpg",
+  "artist": "Ivan Kramskoi",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Ivan_Nikolayevich_Kramskoi_-_Portrait_of_Leo_Tolstoy.jpg",
+  "width": 2427,
+  "height": 2997
+ },
+ "writers1856": {
+  "title": "File:Russian writers by Levitsky 1856.jpg",
+  "artist": "Sergey Lvovich Levitsky",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Russian_writers_by_Levitsky_1856.jpg",
+  "width": 2500,
+  "height": 2436
+ }
+}
