@@ -70,11 +70,18 @@ def grade(rgb):
 CROP = cfg("CROP", {})
 
 
-@functools.lru_cache(maxsize=None)
+MAX_SIDE = 3000  # larger sources only cost memory; no canvas needs more
+
+
+@functools.lru_cache(maxsize=6)
 def load_img(name):
     im = cv2.imread(os.path.join(IMG, name + ".jpg"), cv2.IMREAD_COLOR)
     if im is None:
         raise FileNotFoundError(name)
+    h0, w0 = im.shape[:2]
+    if max(h0, w0) > MAX_SIDE:
+        k = MAX_SIDE / max(h0, w0)
+        im = cv2.resize(im, (int(w0 * k), int(h0 * k)), interpolation=cv2.INTER_AREA)
     if name in CROP:
         h, w = im.shape[:2]
         l, t, r, b = CROP[name]
@@ -106,7 +113,7 @@ def auto_mode(img, mode):
 ZMAX = 1.36
 
 
-@functools.lru_cache(maxsize=None)
+@functools.lru_cache(maxsize=24)
 def canvas(name, mode):
     """Returns (canvas uint8 RGB, hv0, focus_map) — canvas sized so s=1 at zoom 1."""
     if name == "__map__":
@@ -266,13 +273,14 @@ def with_shadow(layer, radius=6, alpha=170):
 
 
 def layer_to_np(layer):
-    a = np.asarray(layer).astype(np.float32)
-    ys, xs = np.nonzero(a[..., 3] > 0)
+    u = np.asarray(layer)
+    ys, xs = np.nonzero(u[..., 3] > 0)
     if len(ys) == 0:
         return None
     y0, y1, x0, x1 = ys.min(), ys.max() + 1, xs.min(), xs.max() + 1
-    crop = a[y0:y1, x0:x1]
-    return (x0, y0, crop[..., :3], crop[..., 3:] / 255.0)
+    # copy the crop: a view would keep the whole full-frame array alive in the caches
+    crop = u[y0:y1, x0:x1].astype(np.float32)
+    return (int(x0), int(y0), np.ascontiguousarray(crop[..., :3]), np.ascontiguousarray(crop[..., 3:] / 255.0))
 
 
 def blend(frame, ov, alpha):
