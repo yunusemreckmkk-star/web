@@ -6,6 +6,7 @@ of a Turkish sentence; those phrases come out as non-Turkish here.
 
     DOC_PROJECT=tolstoy python3 tools/qa_pron.py            # list the bad phrases
     DOC_PROJECT=tolstoy python3 tools/qa_pron.py --text     # also compare a forced-Turkish transcript
+    (results are cached per clip in build/qa_cache.json, so only new or changed lines are checked; --force redoes all)
 
 Writes build/qa_pron.json: [{i, text, bad: [[t0, t1, words, lang, p_tr, heard, similarity]]}]
 """
@@ -96,6 +97,8 @@ def norm(w):
 
 def main():
     beats = [b for b in script.BEATS if b["kind"] in ("line", "quote")]
+    cache_path = os.path.join(ROOT, "build", "qa_cache.json")   # clip id -> bad phrases (clips are immutable)
+    cache = {} if "--force" in sys.argv or not os.path.exists(cache_path) else json.load(open(cache_path))
     report, nbad = [], 0
     for i, b in enumerate(beats):
         cid = tts.clip_id(b["text"], b["voice"])
@@ -103,7 +106,12 @@ def main():
         if not os.path.exists(mp3):
             print("eksik klip", i, b["text"][:40])
             continue
-        bad = check_clip(mp3, json.load(open(js))["words"])
+        if cid in cache and "--text" not in sys.argv:
+            bad = cache[cid]
+        else:
+            bad = check_clip(mp3, json.load(open(js))["words"])
+            cache[cid] = bad
+            json.dump(cache, open(cache_path, "w"), ensure_ascii=False)
         entry = {"i": i, "text": b["text"], "bad": bad}
         if "--text" in sys.argv:
             segs, _ = model().transcribe(load(mp3), language="tr", beam_size=5)
