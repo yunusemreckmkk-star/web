@@ -143,7 +143,7 @@ async def synth(text, voice, sem):
         return
     v = VOICES[voice]
     async with sem:
-        for attempt in range(5):
+        for attempt in range(8):
             try:
                 c = edge_tts.Communicate(say_text(text), v["voice"], rate=v["rate"], pitch=v["pitch"],
                                          proxy=PROXY, boundary="WordBoundary")
@@ -160,7 +160,7 @@ async def synth(text, voice, sem):
                 return
             except Exception as e:  # network hiccup: retry
                 print("retry", attempt, e, flush=True)
-                await asyncio.sleep(2 + attempt * 3)
+                await asyncio.sleep(3 + attempt * 6)
         raise RuntimeError("tts failed: " + text)
 
 
@@ -173,7 +173,7 @@ async def main():
     if ENGINE == "azure":
         azure_all(beats)
         return
-    sem = asyncio.Semaphore(4)
+    sem = asyncio.Semaphore(1 if MULTI else 4)  # the service throttles multilingual voices hard
     jobs = [synth(b["text"], b["voice"], sem) for b in beats]
     await asyncio.gather(*jobs)
 
