@@ -130,7 +130,7 @@ MUSIC("love")
 V("chekhov", "in", focus=(0.5, 0.35))
 L("Bu yıllarda Tolstoy, Rusya'nın yaşayan efsanesi. Çehov ve Gorki gibi genç yazarlar onu ziyarete geliyor.")
 V("gandhi_letter", "in", focus=(0.5, 0.4))
-L("Uzak Güney Afrika'da ise bir avukat, onun şiddetsizlik fikirlerinden ilham alıyor ve ona mektuplar yazıyor. Adı: Mohandas Gandi.")
+L("Uzak Güney Afrika'da ise bir avukat, onun şiddetsizlik fikirlerinden ilham alıyor ve ona mektuplar yazıyor. Bu avukatın adı Mohandas Gandi.")
 V("gandhi", "in", focus=(0.5, 0.3))
 L("Gandi, Güney Afrika'da kurduğu çiftliğe Tolstoy'un adını veriyor.")
 
@@ -174,7 +174,7 @@ V("kramskoi", "in", focus=(0.5, 0.3), zoom=1.3)
 L("Bütün insanları mutlu edecek sırrı aramakla geçen bir ömür... Belki de o sırrı, kendi kaleminden çıkan şu cümle anlatıyor:")
 Q("Anladım ki insanlar kendilerini düşünmekle değil, sevgiyle yaşarlar.", "İnsan Ne İle Yaşar · 1885", pause=1.6)
 END()
-L("Siz Tolstoy'un hangi kitabını okudunuz? Yorumlarda yazın. İzlediğiniz için teşekkürler.", pause=1.5)
+L("Siz Tolstoy'un hangi kitabını okudunuz? Bize yazmayı unutmayın. İzlediğiniz için teşekkürler.", pause=1.5)
 
 
 # ---------------------------------------------------------------- proje ayarları
