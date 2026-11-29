@@ -23,7 +23,7 @@ L("Küçük çocuk, babasının öldürülüşünü kendi gözleriyle görüyor.
 V("kadirli_village", "right")
 L("Ama tuhaf bir şey oluyor. Türkü söylediğinde, destan anlattığında kekemeliği tamamen kayboluyor.")
 MUSIC("reveal")
-V("wax", "in", focus=(0.5, 0.35))
+V("wax", "in", focus=(0.42, 0.25))
 L("O çocuk büyüyünce Çukurova'nın acısını ve umudunu bütün dünyaya anlatacak. Kitapları kırktan fazla dile çevrilecek.")
 L("Adı Kemal Sadık Gökçeli. Dünya onu başka bir adla tanıyacak: Yaşar Kemal.", pause=0.6)
 TITLE()
@@ -38,6 +38,7 @@ MAP()
 L("Uzun bir göçün sonunda Akdeniz'e yakın bereketli bir ovaya, Çukurova'ya varıyorlar ve bugünkü Osmaniye'ye bağlı Hemite köyüne yerleşiyorlar.")
 V("hemite_castle2", "in", focus=(0.5, 0.5))
 CAP("Hemite · 1923")
+L("Hemite, Ceyhan Nehri'nin kıyısında, eski bir kalenin eteğine kurulmuş küçük bir köy.")
 L("Kemal, 1923'te bu köyde doğuyor. Kendi doğum gününü hiçbir zaman tam olarak bilmeyecek.")
 V("ceyhan_gokcedam2", "left")
 L("Çocukluğu, Ceyhan Nehri'nin kıyısında, Toros Dağları'nın gölgesinde geçiyor.")
@@ -60,6 +61,7 @@ V("cotton1972", "right")
 L("Sonra Çukurova'nın en ağır işlerinde çalışıyor. Pamuk tarlalarında ırgat kâtipliği yapıyor, traktör sürüyor, çeltik tarlalarında su bekçiliği yapıyor.")
 V("camp1972", "left")
 L("Sabahtan akşama kadar tarlada çalışan ırgatların hikâyelerini dinliyor. Bu insanlar bir gün onun romanlarının kahramanları olacak.")
+L("Sıtmanın, yoksulluğun ve ağaların baskısının ortasında yaşayan bu insanları çok yakından tanıyor.")
 MUSIC("rise")
 V("adana_taskopru", "in", focus=(0.5, 0.5))
 CAP("Adana Halkevi · 1942")
@@ -69,9 +71,11 @@ L("Bu yıllarda İstanbul'dan Adana'ya sürgün edilen ressam Abidin Dino ile ta
 V("signature", "in", mode="framed")
 CAP("1943")
 L("1943'te ilk kitabı yayımlanıyor: Çukurova'da ve Toroslar'da derlediği ağıtlardan oluşan Ağıtlar.")
+L("Bu kitapla, kaybolmak üzere olan sözlü halk edebiyatının hazinelerini kayda geçiriyor.")
 V("kadirli_village", "in", focus=(0.6, 0.5), zoom=1.3)
 CAP("Kadirli")
 L("Ardından Kadirli'de arzuhalcilik yapıyor. Okuma yazma bilmeyen köylülerin derdini dinleyip dilekçelerini yazıyor.")
+L("Bu yıllar ona insanların en gizli dertlerini, umutlarını ve korkularını öğretiyor.")
 SFX("chains", gain=0.5)
 L("1950'de komünizm propagandası yaptığı suçlamasıyla tutuklanıyor ve bir süre hapiste kalıyor.")
 
@@ -88,8 +92,9 @@ V("typewriter", "in", focus=(0.5, 0.5))
 SFX("pen", gain=0.5)
 L("Anadolu'yu köy köy dolaşarak yazdığı röportajlar büyük ilgi görüyor. Yoksulluğu, kuraklığı ve unutulmuş insanları anlatıyor.")
 L("Gazetede on iki yıl çalışıyor ve bu yıllarda ülkenin en çok okunan röportaj yazarlarından biri oluyor.")
+L("1952'de ilk öykü kitabı Sarı Sıcak yayımlanıyor ve edebiyat çevrelerinin dikkatini çekiyor.")
 MUSIC("love")
-V("weirs", "left")
+V("galata1950", "in", focus=(0.5, 0.65), zoom=1.3)
 L("1952'de Thilda Serrero ile evleniyor. Thilda, ömrü boyunca onun en büyük destekçisi olacak ve kitaplarının birçoğunu İngilizceye çevirecek.")
 
 # ---------------------------------------------------------------- BÖLÜM IV
@@ -101,6 +106,7 @@ L("1953'te Cumhuriyet gazetesinde bir roman tefrika edilmeye başlıyor. Kahrama
 V("taurus1973", "in", focus=(0.5, 0.5))
 SFX("gallop", gain=0.5)
 L("Memed, köyünü ezen zalim Abdi Ağa'ya başkaldırıyor ve dağa çıkıp eşkıya oluyor. Ağaların zulmüne karşı yoksul köylülerin umudu haline geliyor.")
+L("Roman, Toroslar'da yıllarca anlatılan eşkıya hikâyelerinden ve Yaşar Kemal'in çocukluğunda dinlediği destanlardan besleniyor.")
 V("taurus_clouds", "left")
 L("1955'te kitap olarak yayımlanan İnce Memed, Türkiye'de büyük bir olay oluyor. Ertesi yıl Varlık Roman Armağanı'nı kazanıyor.")
 L("Aynı yıl, Çukurova'daki çeltik ağalarının hikâyesini anlatan Teneke de yayımlanıyor.")
@@ -126,7 +132,8 @@ MUSIC("love")
 V("fishing_boats", "right")
 CAP("İstanbul")
 L("İstanbul'un denizini ve balıkçılarını da yazıyor. Deniz Küstü romanında, kirlenen bir denizin ve bir balıkçının hikâyesini anlatıyor.")
-V("wax", "in", focus=(0.5, 0.35), zoom=1.25)
+L("Fransa'da da çok sevilen bir yazar oluyor ve ülkenin en yüksek nişanı olan Légion d'honneur ile ödüllendiriliyor.")
+V("wax", "in", focus=(0.42, 0.25), zoom=1.25)
 L("Bu yıllarda adı Nobel Edebiyat Ödülü için sürekli anılıyor. Yıllarca ödülün en güçlü adayları arasında gösteriliyor.")
 
 # ---------------------------------------------------------------- BÖLÜM VI
@@ -137,6 +144,7 @@ CAP("1995")
 L("1995'te Alman Der Spiegel dergisinde yayımlanan bir makalesinde, Kürt meselesinde devletin politikalarını sert bir dille eleştiriyor.")
 SFX("knock", gain=0.6)
 L("Yetmiş iki yaşındaki yazar, bu makale yüzünden Devlet Güvenlik Mahkemesi'nde yargılanıyor ve beraat ediyor.")
+L("Bu davalar sırasında dünyanın dört bir yanından yazarlar ve okurlar ona destek veriyor.")
 L("Ama 1996'da başka bir yazısı nedeniyle yirmi ay hapis cezasına çarptırılıyor. Ceza erteleniyor.")
 MUSIC("triumph")
 V("paulskirche", "up")
@@ -150,6 +158,7 @@ MUSIC("grief")
 V("ceyhan1984", "right")
 L("2001'de, yaklaşık elli yıl hayatını paylaştığı Thilda'yı kaybediyor. Bu ölüm onu derinden sarsıyor.")
 L("2002'de Ayşe Semiha Baban ile evleniyor ve yazmayı hiç bırakmıyor. Ömrünün son yıllarında, Bir Ada Hikâyesi adlı dört ciltlik büyük romanını tamamlıyor.")
+L("2015'in başında ağır bir akciğer enfeksiyonu nedeniyle hastaneye kaldırılıyor.")
 MUSIC("death")
 V("tesvikiye", "in", focus=(0.5, 0.45))
 CAP("İstanbul · 28 Şubat 2015")
@@ -166,7 +175,8 @@ V("cotton1972", "in", focus=(0.5, 0.5), zoom=1.3)
 L("Kekemeliği yalnızca türkü söylerken kaybolan o çocuk, sonunda bütün bir halkın sesi oldu.")
 V("taurus_karaisali", "right")
 L("Çukurova'nın ırgatlarını, Toros'un eşkıyalarını, göçebelerini ve balıkçılarını dünya edebiyatına taşıdı.")
-V("wax", "in", focus=(0.5, 0.35), zoom=1.35)
+L("İnce Memed ve Çukurova romanları bugün hâlâ dünyanın dört bir yanında okunuyor.")
+V("wax", "in", focus=(0.42, 0.25), zoom=1.35)
 L("Onun destanı ise her yeni okurla birlikte yeniden anlatılmaya devam ediyor.", pause=1.6)
 END()
 L("Siz Yaşar Kemal'in hangi kitabını okudunuz? Bize yazmayı unutmayın. İzlediğiniz için teşekkürler.", pause=1.5)
@@ -182,7 +192,7 @@ PAUSE_SCALE = 0.42
 CLIP_TAIL = 0.06
 CHAPTER_SEC = 3.8
 TITLE_SEC = 5.0
-CROP = {}
+CROP = {"wax": (0.38, 0.10, 0.18, 0.25), "cukurova1974": (0.0, 0.0, 0.07, 0.0)}
 PRONOUNCE = {}
 
 MAP = {
@@ -197,7 +207,7 @@ MAP = {
     "curve": -0.12,
 }
 
-THUMB = {"image": "wax", "crop": (0.25, 0.05, 0.5), "line1": "YAŞAR KEMAL",
+THUMB = {"image": "wax", "crop": (0.12, 0.03, 0.6), "line1": "YAŞAR KEMAL",
          "line2": ["KEKEME ÇOCUK", "DÜNYAYA SESLENDİ"], "tagline": "İnce Memed'in yazarının hayatı"}
 
 YOUTUBE = {
@@ -226,15 +236,15 @@ SHORTS = [
      "title": "Yaşar Kemal 4 yaşında babasının öldürülüşünü gördü… 😢",
      "desc": "Kekemeliği yalnızca türkü söylerken kayboluyordu.",
      "tags": ["#YaşarKemal", "#İnceMemed", "#edebiyat", "#tarih"]},
-    {"id": "okul_yolu", "lines": (15, 16), "hook": "Okumak için her gün *kilometrelerce* yürüdü",
+    {"id": "okul_yolu", "lines": (16, 17), "hook": "Okumak için her gün *kilometrelerce* yürüdü",
      "title": "Okumak için her gün kilometrelerce yürüyen çocuk: Yaşar Kemal 📚",
      "desc": "Köyde okul yoktu; komşu köyün okuluna yürüyerek gitti.",
      "tags": ["#YaşarKemal", "#edebiyat", "#eğitim"]},
-    {"id": "irgat", "lines": (18, 19), "hook": "Pamuk tarlasındaki ırgatlar *romanlarının kahramanı* oldu",
+    {"id": "irgat", "lines": (19, 21), "hook": "Pamuk tarlasındaki ırgatlar *romanlarının kahramanı* oldu",
      "title": "Pamuk tarlasında çalışan çocuk dünya yazarı oldu 🌾 | Yaşar Kemal",
      "desc": "Çukurova'nın en ağır işlerinden dünya edebiyatına.",
      "tags": ["#YaşarKemal", "#Çukurova", "#edebiyat"]},
-    {"id": "ince_memed", "lines": (30, 32), "hook": "İnce Memed *böyle* doğdu",
+    {"id": "ince_memed", "lines": (35, 38), "hook": "İnce Memed *böyle* doğdu",
      "title": "İnce Memed nasıl doğdu? 🏔️ | Yaşar Kemal",
      "desc": "Toros dağlarının ince, zayıf çocuğu Memed'in dünyaya yayılan hikâyesi.",
      "tags": ["#YaşarKemal", "#İnceMemed", "#edebiyat"]},
