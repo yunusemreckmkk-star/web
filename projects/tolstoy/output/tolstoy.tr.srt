@@ -17,650 +17,653 @@ Karısı uyanmasın diye fısıltıyla
 konuşuyor, birkaç parça eşya topluyor.
 
 5
-00:00:15,794 --> 00:00:19,232
-Ve doktoruyla birlikte,
+00:00:15,769 --> 00:00:18,982
+Sonra doktoruyla birlikte
 gizlice evden kaçıyor.
 
 6
-00:00:19,390 --> 00:00:22,478
+00:00:19,140 --> 00:00:22,228
 Bu adam, dünyanın en
 ünlü yazarlarından biri.
 
 7
-00:00:22,691 --> 00:00:26,828
+00:00:22,441 --> 00:00:26,578
 Bir kont. Büyük bir servete
 ve milyonlarca okura sahip.
 
 8
-00:00:26,987 --> 00:00:29,587
+00:00:26,737 --> 00:00:29,337
 Ama artık hiçbiri onu mutlu etmiyor.
 
 9
-00:00:29,812 --> 00:00:33,349
+00:00:29,562 --> 00:00:33,099
 Kalan günlerini, sade bir
 köylü gibi yaşamak istiyor.
 
 10
-00:00:33,509 --> 00:00:37,884
+00:00:33,259 --> 00:00:37,634
 Birkaç gün sonra trende zatürreye
 yakalanıyor ve küçük bir istasyonda,
 
 11
-00:00:37,996 --> 00:00:40,008
+00:00:37,746 --> 00:00:39,758
 Astapovo'da trenden indiriliyor.
 
 12
-00:00:40,168 --> 00:00:43,992
+00:00:39,918 --> 00:00:43,742
 Ve bütün dünyanın gözü bu küçük
 istasyon binasına çevriliyor.
 
 13
-00:00:44,180 --> 00:00:47,468
-Gazeteciler, fotoğrafçılar,
-kameramanlar...
+00:00:43,968 --> 00:00:48,142
+İstasyona gazeteciler, fotoğrafçılar
+ve kameramanlar akın ediyor.
 
 14
-00:00:47,627 --> 00:00:49,414
+00:00:48,302 --> 00:00:50,089
 Bu adam Lev Tolstoy.
 
 15
-00:00:49,627 --> 00:00:52,677
+00:00:50,302 --> 00:00:53,352
 Savaş ve Barış'ın, Anna
 Karenina'nın yazarı.
 
 16
-00:00:52,914 --> 00:00:57,689
+00:00:53,589 --> 00:00:58,364
 Ve bu, onun kendi romanlarından bile
 daha çalkantılı hayatının hikâyesi.
 
 17
-00:01:06,711 --> 00:01:10,861
+00:01:07,386 --> 00:01:11,536
 Hikâye 1828'de, aynı malikânede başlıyor.
 
 18
-00:01:11,099 --> 00:01:15,754
+00:01:11,774 --> 00:01:16,429
 Lev Nikolayeviç Tolstoy, köklü bir soylu
 ailenin dördüncü oğlu olarak dünyaya
 
 19
-00:01:15,774 --> 00:01:16,436
+00:01:16,449 --> 00:01:17,111
 geliyor.
 
 20
-00:01:16,595 --> 00:01:19,608
+00:01:17,270 --> 00:01:20,283
 Annesi o henüz iki yaşına basmadan ölüyor.
 
 21
-00:01:19,833 --> 00:01:24,420
+00:01:20,508 --> 00:01:25,095
 Dokuz yaşında da babasını kaybediyor
 ve akrabaları tarafından büyütülüyor.
 
 22
-00:01:24,579 --> 00:01:27,767
+00:01:25,254 --> 00:01:28,442
 Ağabeyi Nikolay, küçük
 kardeşlerine bir sır anlatıyor:
 
 23
-00:01:28,242 --> 00:01:31,504
+00:01:28,916 --> 00:01:32,179
 Bahçedeki bir uçurumun kenarına
 yeşil bir değnek gömülü.
 
 24
-00:01:31,717 --> 00:01:35,229
+00:01:32,392 --> 00:01:35,904
 Üzerinde, bütün insanları
 mutlu edecek sır yazılı.
 
 25
-00:01:35,388 --> 00:01:38,475
+00:01:36,063 --> 00:01:39,150
 Küçük Lev duygusal,
 çabuk ağlayan bir çocuk.
 
 26
-00:01:38,701 --> 00:01:41,488
+00:01:39,376 --> 00:01:42,163
 Kardeşleri ona ağlak Lyova diye takılıyor.
 
 27
-00:01:41,647 --> 00:01:44,935
+00:01:42,322 --> 00:01:45,610
 Ama yeşil değnek hikâyesine
 hayatı boyunca inanacak.
 
 28
-00:01:45,094 --> 00:01:48,944
+00:01:45,769 --> 00:01:49,619
 Kazan Üniversitesi'ne giriyor
 ama diploma almadan bırakıyor.
 
 29
-00:01:49,131 --> 00:01:53,219
-Kumar oynuyor, borçlanıyor,
-eğlence hayatında kayboluyor.
+00:01:49,831 --> 00:01:54,019
+Sonra kumara başlıyor, borçlanıyor
+ve eğlence hayatına dalıyor.
 
 30
-00:01:53,378 --> 00:01:57,903
+00:01:54,178 --> 00:01:58,703
 Bir yandan da günlüğüne kendini düzeltmek
 için uzun kurallar listeleri yazıyor.
 
 31
-00:01:58,140 --> 00:02:00,378
+00:01:58,940 --> 00:02:01,178
 Ve neredeyse hepsini çiğniyor.
 
 32
-00:02:00,537 --> 00:02:04,524
+00:02:01,337 --> 00:02:05,324
 Kumar borçları yüzünden, yıllar
 sonra doğduğu evi bile satacak.
 
 33
-00:02:04,737 --> 00:02:07,124
+00:02:05,537 --> 00:02:07,924
 Ev sökülüp başka bir köye taşınacak.
 
 34
-00:02:11,083 --> 00:02:15,708
+00:02:11,883 --> 00:02:16,508
 1851'de ağabeyiyle birlikte Kafkasya'ya
 gidiyor ve orduya katılıyor.
 
 35
-00:02:15,921 --> 00:02:19,333
+00:02:16,721 --> 00:02:20,133
 Dağlarda, çatışmaların
 arasında ilk kitabını yazıyor:
 
 36
-00:02:19,746 --> 00:02:20,533
+00:02:20,546 --> 00:02:21,333
 Çocukluk.
 
 37
-00:02:20,692 --> 00:02:24,367
+00:02:21,492 --> 00:02:25,167
 Kitabı yalnızca adının baş
 harfleriyle bir dergiye gönderiyor.
 
 38
-00:02:24,592 --> 00:02:28,572
+00:02:25,392 --> 00:02:29,372
 Yayımlanınca Rus edebiyat çevreleri
 bu gizemli yazarın kim olduğunu merak
 
 39
-00:02:28,592 --> 00:02:29,217
+00:02:29,392 --> 00:02:30,017
 ediyor.
 
 40
-00:02:29,376 --> 00:02:30,964
+00:02:30,176 --> 00:02:31,764
 Kırım Savaşı patlıyor.
 
 41
-00:02:31,189 --> 00:02:35,764
+00:02:31,989 --> 00:02:36,564
 Tolstoy, kuşatma altındaki Sivastopol'da
 bir topçu subayı olarak savaşıyor.
 
 42
-00:02:35,923 --> 00:02:39,173
+00:02:36,723 --> 00:02:39,973
 Gördüğü dehşeti Sivastopol
 Hikâyeleri'nde anlatıyor.
 
 43
-00:02:39,385 --> 00:02:43,753
+00:02:40,185 --> 00:02:44,553
 Savaşın kahramanlık değil, kan ve çamur
 olduğunu gösteren bu yazılar Rusya'yı
 
 44
-00:02:43,773 --> 00:02:44,635
+00:02:44,573 --> 00:02:45,435
 sarsıyor.
 
 45
-00:02:44,794 --> 00:02:48,232
+00:02:45,594 --> 00:02:49,032
 Savaştan sonra Petersburg'a
 ünlü bir yazar olarak dönüyor.
 
 46
-00:02:48,457 --> 00:02:53,124
+00:02:49,257 --> 00:02:53,924
 Turgenyev gibi büyük isimlerle aynı
 masaya oturuyor; ama kavgacı ve aykırı
 
 47
-00:02:53,144 --> 00:02:54,869
+00:02:53,944 --> 00:02:55,669
 tavırlarıyla herkesi yoruyor.
 
 48
-00:02:58,828 --> 00:03:01,566
+00:02:59,628 --> 00:03:02,366
 1857'de Avrupa'yı geziyor.
 
 49
-00:03:01,803 --> 00:03:06,391
+00:03:02,603 --> 00:03:07,191
 Paris'te halka açık bir giyotin idamını
 izliyor ve derinden sarsılıyor.
 
 50
-00:03:06,616 --> 00:03:09,253
+00:03:07,416 --> 00:03:10,053
 Hiçbir devlete hizmet
 etmeyeceğini yazıyor.
 
 51
-00:03:09,412 --> 00:03:13,717
+00:03:10,212 --> 00:03:14,517
 Yasnaya Polyana'ya dönünce köylü
 çocukları için bir okul açıyor ve onlar
 
 52
-00:03:13,737 --> 00:03:15,850
+00:03:14,537 --> 00:03:16,650
 için kendi ders kitaplarını yazıyor.
 
 53
-00:03:16,009 --> 00:03:21,271
+00:03:16,809 --> 00:03:22,071
 1862'de, kendisinden on altı yaş
 küçük Sofya Andreyevna ile evleniyor.
 
 54
-00:03:21,484 --> 00:03:24,746
-Sofya on sekiz, Tolstoy otuz dört yaşında.
+00:03:22,284 --> 00:03:25,359
+Gelin on sekiz, damat otuz dört yaşında.
 
 55
-00:03:24,905 --> 00:03:27,493
+00:03:25,518 --> 00:03:28,105
 Düğünden önce ona günlüklerini okutuyor.
 
 56
-00:03:27,705 --> 00:03:31,118
+00:03:28,318 --> 00:03:31,730
 Geçmişindeki bütün ilişkileri,
 bütün günahları...
 
 57
-00:03:31,330 --> 00:03:34,743
+00:03:31,943 --> 00:03:35,355
 Genç Sofya yıkılıyor;
 ama onunla evleniyor.
 
 58
-00:03:34,902 --> 00:03:39,877
+00:03:35,514 --> 00:03:40,489
 Bu, edebiyat tarihinin en tutkulu ve en
 fırtınalı evliliklerinden biri olacak.
 
 59
-00:03:40,102 --> 00:03:42,402
+00:03:40,714 --> 00:03:43,014
 On üç çocukları dünyaya gelecek.
 
 60
-00:03:46,361 --> 00:03:49,736
+00:03:46,973 --> 00:03:50,348
 Evliliğin mutlu ilk yıllarında
 Tolstoy dev bir romana başlıyor:
 
 61
-00:03:50,123 --> 00:03:54,278
+00:03:50,736 --> 00:03:54,891
 Napolyon'un Rusya'yı işgalini ve beş
 soylu ailenin hayatını anlatan Savaş
 
 62
-00:03:54,298 --> 00:03:55,011
+00:03:54,911 --> 00:03:55,623
 ve Barış.
 
 63
-00:03:55,170 --> 00:03:58,395
+00:03:55,782 --> 00:03:59,007
 Beş yüzden fazla karakter, binlerce sayfa.
 
 64
-00:03:58,620 --> 00:04:01,882
+00:03:59,232 --> 00:04:02,495
 Tolstoy bazı bölümleri
 defalarca baştan yazıyor.
 
 65
-00:04:02,041 --> 00:04:07,109
+00:04:02,654 --> 00:04:07,659
 Sofya ise her gece, onun okunması neredeyse
 imkânsız el yazısını mum ışığında
 
 66
-00:04:07,129 --> 00:04:10,054
-temize çekiyor. Hem de defalarca.
+00:04:07,679 --> 00:04:09,416
+defalarca temize çekiyor.
 
 67
-00:04:10,213 --> 00:04:14,625
+00:04:09,575 --> 00:04:13,988
 Moskova'nın yangını, Borodino
 Savaşı, Nataşa'nın ilk balosu...
 
 68
-00:04:14,850 --> 00:04:19,330
+00:04:14,213 --> 00:04:18,693
 Roman, savaşın en büyük sahnelerinden
 insan kalbinin en küçük kıpırtılarına
 
 69
-00:04:19,350 --> 00:04:20,950
+00:04:18,713 --> 00:04:20,312
 kadar her şeyi anlatıyor.
 
 70
-00:04:21,109 --> 00:04:26,339
+00:04:20,472 --> 00:04:25,702
 1869'da tamamlandığında, dünya edebiyatının
 belki de en büyük romanı ortaya
 
 71
-00:04:26,359 --> 00:04:31,497
+00:04:25,722 --> 00:04:30,859
 çıkıyor. Tolstoy ise ilginç bir şekilde,
 bunun bir roman olmadığını söyleyecek.
 
 72
-00:04:35,456 --> 00:04:37,568
+00:04:34,818 --> 00:04:36,930
 Ardından ikinci başyapıtı geliyor:
 
 73
-00:04:37,868 --> 00:04:43,193
+00:04:37,231 --> 00:04:42,555
 Anna Karenina. Kocasını ve oğlunu bir aşk
 uğruna bırakan bir kadının trajedisi.
 
 74
-00:04:43,352 --> 00:04:46,277
+00:04:42,715 --> 00:04:45,639
 Romanın fikri gerçek
 bir trajediden doğuyor.
 
 75
-00:04:46,515 --> 00:04:50,527
+00:04:45,877 --> 00:04:49,890
 1872'de, Yasnaya Polyana
 yakınlarında genç bir kadın,
 
 76
-00:04:50,665 --> 00:04:53,552
+00:04:50,027 --> 00:04:52,915
 terk edildiği için kendini
 bir trenin altına atıyor.
 
 77
-00:04:53,777 --> 00:04:57,565
+00:04:53,140 --> 00:04:56,927
 Tolstoy, kadının cansız bedenini
 kendi gözleriyle görüyor.
 
 78
-00:04:57,724 --> 00:05:01,699
+00:04:57,086 --> 00:05:01,061
 Roman, edebiyatın en ünlü ilk
 cümlelerinden biriyle açılıyor:
 
 79
-00:05:01,858 --> 00:05:06,600
+00:05:01,220 --> 00:05:05,963
 Bütün mutlu aileler birbirine benzer;
 her mutsuz ailenin ise kendine özgü
 
 80
-00:05:06,620 --> 00:05:07,995
+00:05:05,983 --> 00:05:07,358
 bir mutsuzluğu vardır.
 
 81
-00:05:08,385 --> 00:05:11,885
+00:05:07,748 --> 00:05:11,248
 Ama tam zirvedeyken Tolstoy
 derin bir bunalıma düşüyor.
 
 82
-00:05:12,098 --> 00:05:16,773
+00:05:11,460 --> 00:05:16,135
 Elli yaşında, şöhretin, servetin ve
 kalabalık bir ailenin ortasında,
 
 83
-00:05:16,898 --> 00:05:18,648
+00:05:16,260 --> 00:05:18,010
 hayatın anlamını sorguluyor.
 
 84
-00:05:18,807 --> 00:05:21,919
+00:05:18,169 --> 00:05:21,281
 Kendine zarar vermekten
 korktuğu için ipleri saklıyor,
 
 85
-00:05:22,269 --> 00:05:24,181
+00:05:21,632 --> 00:05:23,544
 ava tüfekle çıkmayı bırakıyor.
 
 86
-00:05:24,341 --> 00:05:28,228
+00:05:23,703 --> 00:05:27,591
 Bu sorgulamadan, ölümle yüzleşen
 bir adamın hikâyesi doğuyor:
 
 87
-00:05:28,653 --> 00:05:30,153
+00:05:28,016 --> 00:05:29,515
 İvan İlyiç'in Ölümü.
 
 88
-00:05:34,112 --> 00:05:38,612
+00:05:33,475 --> 00:05:37,974
 Tolstoy cevabı, kilisenin dışında,
 İsa'nın öğütlerinin özünde buluyor:
 
 89
-00:05:39,025 --> 00:05:42,230
+00:05:38,387 --> 00:05:41,592
 Kötülüğe şiddetle karşılık
 vermemek, sade yaşamak,
 
 90
-00:05:42,250 --> 00:05:43,712
+00:05:41,612 --> 00:05:43,075
 başkaları için çalışmak.
 
 91
-00:05:43,871 --> 00:05:46,409
+00:05:43,234 --> 00:05:45,771
 Bir kont olmasına rağmen
 köylü gibi giyiniyor,
 
 92
-00:05:46,621 --> 00:05:49,871
+00:05:45,984 --> 00:05:49,233
 tarlada çift sürüyor, kendi
 ayakkabılarını dikiyor.
 
 93
-00:05:50,059 --> 00:05:51,771
-Et yemeyi bırakıyor.
+00:05:49,446 --> 00:05:51,433
+Etten tamamen vazgeçiyor.
 
 94
-00:05:51,996 --> 00:05:55,096
+00:05:51,659 --> 00:05:54,759
 Altmış yedi yaşında bisiklete
 binmeyi bile öğreniyor.
 
 95
-00:05:55,255 --> 00:05:58,043
+00:05:54,918 --> 00:05:57,705
 Sade insanlar için kısa öyküler yazıyor.
 
 96
-00:05:58,280 --> 00:06:02,630
+00:05:57,943 --> 00:06:02,293
 Bunlardan biri, bugün Türkiye'de
 de çok sevilen İnsan Ne İle Yaşar.
 
 97
-00:06:02,789 --> 00:06:06,064
+00:06:02,452 --> 00:06:05,727
 Bu fikirler Rus Ortodoks
 Kilisesi'ni öfkelendiriyor.
 
 98
-00:06:06,289 --> 00:06:09,664
+00:06:05,952 --> 00:06:09,327
 1901'de Tolstoy kiliseden aforoz ediliyor.
 
 99
-00:06:09,902 --> 00:06:14,939
+00:06:09,564 --> 00:06:14,602
 Nobel Edebiyat Ödülü'ne defalarca aday
 gösteriliyor; ama hiç kazanmıyor.
 
 100
-00:06:15,098 --> 00:06:17,848
+00:06:14,761 --> 00:06:17,511
 En büyük çatışma ise
 evin içinde yaşanıyor.
 
 101
-00:06:18,073 --> 00:06:20,986
+00:06:17,736 --> 00:06:20,648
 Tolstoy eserlerinin telif
 haklarından vazgeçmek,
 
 102
-00:06:21,086 --> 00:06:22,798
+00:06:20,748 --> 00:06:22,461
 servetini dağıtmak istiyor.
 
 103
-00:06:23,023 --> 00:06:27,336
+00:06:22,686 --> 00:06:26,998
 Kalabalık bir aileyi geçindirmeye
 çalışan Sofya ise buna karşı çıkıyor.
 
 104
-00:06:27,495 --> 00:06:32,412
+00:06:27,157 --> 00:06:32,075
 Kırk yılı aşkın evlilikleri, kıskançlık,
 kavgalar ve gizlice tutulan günlüklerle
 
 105
-00:06:32,432 --> 00:06:33,982
+00:06:32,095 --> 00:06:33,645
 dolu bir savaşa dönüşüyor.
 
 106
-00:06:34,141 --> 00:06:37,554
+00:06:33,804 --> 00:06:37,216
 Bu yıllarda Tolstoy,
 Rusya'nın yaşayan efsanesi.
 
 107
-00:06:37,766 --> 00:06:41,316
+00:06:37,429 --> 00:06:40,979
 Çehov ve Gorki gibi genç
 yazarlar onu ziyarete geliyor.
 
 108
-00:06:41,475 --> 00:06:45,843
+00:06:41,138 --> 00:06:45,505
 Uzak Güney Afrika'da ise bir avukat,
 onun şiddetsizlik fikirlerinden ilham
 
 109
-00:06:45,863 --> 00:06:48,125
+00:06:45,525 --> 00:06:47,788
 alıyor ve ona mektuplar yazıyor.
 
 110
-00:06:48,325 --> 00:06:50,550
-Adı: Mohandas Gandi.
+00:06:48,013 --> 00:06:50,300
+Bu avukatın adı Mohandas Gandi.
 
 111
-00:06:50,709 --> 00:06:54,622
+00:06:50,459 --> 00:06:54,372
 Gandi, Güney Afrika'da kurduğu
 çiftliğe Tolstoy'un adını veriyor.
 
 112
-00:06:58,581 --> 00:07:02,543
+00:06:58,331 --> 00:07:02,293
 Ekim 1910. Tolstoy seksen iki yaşında.
 
 113
-00:07:02,756 --> 00:07:05,681
+00:07:02,506 --> 00:07:05,431
 Evdeki gerginlik artık
 dayanılmaz hale gelmiş.
 
 114
-00:07:05,840 --> 00:07:10,952
+00:07:05,590 --> 00:07:10,702
 28 Ekim gecesi, Sofya'nın çalışma odasında
 kâğıtlarını karıştırdığını duyuyor.
 
 115
-00:07:11,177 --> 00:07:13,490
+00:07:10,927 --> 00:07:13,240
 Ve o gece gitmeye karar veriyor.
 
 116
-00:07:13,649 --> 00:07:15,986
+00:07:13,399 --> 00:07:15,736
 Karısına bir veda mektubu bırakıyor:
 
 117
-00:07:16,145 --> 00:07:18,458
+00:07:15,895 --> 00:07:18,208
 Benim yaşımdaki yaşlıların
 yaptığını yapıyorum:
 
 118
-00:07:18,695 --> 00:07:22,775
+00:07:18,445 --> 00:07:22,525
 hayatımın son günlerini yalnızlık ve
 sessizlik içinde geçirmek için dünyevi
 
 119
-00:07:22,795 --> 00:07:24,070
+00:07:22,545 --> 00:07:23,820
 hayattan ayrılıyorum.
 
 120
-00:07:24,460 --> 00:07:26,685
+00:07:24,210 --> 00:07:26,435
 Önce Optina Manastırı'na gidiyor.
 
 121
-00:07:26,898 --> 00:07:30,723
+00:07:26,648 --> 00:07:30,473
 Sonra güneye, üçüncü sınıf bir
 vagonda yola devam ediyor.
 
 122
-00:07:30,882 --> 00:07:35,337
+00:07:30,632 --> 00:07:35,087
 Ama trende ağır hastalanıyor ve
 Astapovo istasyon şefinin evinde yatağa
 
 123
-00:07:35,357 --> 00:07:36,082
+00:07:35,107 --> 00:07:35,832
 düşüyor.
 
 124
-00:07:36,241 --> 00:07:40,491
+00:07:35,991 --> 00:07:40,241
 Haberi alan Sofya istasyona
 koşuyor; ama içeri alınmıyor.
 
 125
-00:07:40,716 --> 00:07:43,328
+00:07:40,466 --> 00:07:43,078
 Kocasını ancak pencereden görebiliyor.
 
 126
-00:07:43,487 --> 00:07:47,487
+00:07:43,237 --> 00:07:47,237
 7 Kasım 1910'da Lev Tolstoy
 hayata gözlerini yumuyor.
 
 127
-00:07:47,700 --> 00:07:50,300
+00:07:47,450 --> 00:07:50,050
 Son sözlerinden birinin
 şu olduğu anlatılır:
 
 128
-00:07:50,562 --> 00:07:52,262
+00:07:50,312 --> 00:07:52,012
 Hakikati... çok seviyorum.
 
 129
-00:07:52,421 --> 00:07:56,271
+00:07:52,171 --> 00:07:56,021
 Cenazesine binlerce köylü,
 öğrenci ve okur katılıyor.
 
 130
-00:07:56,496 --> 00:07:58,584
+00:07:56,246 --> 00:07:58,334
 Hiçbir dinî tören yapılmıyor.
 
 131
-00:07:58,743 --> 00:08:03,423
+00:07:58,493 --> 00:08:03,173
 Yasnaya Polyana'daki ormanda, çocukken
 yeşil değneğin gömülü olduğuna inandığı
 
 132
-00:08:03,443 --> 00:08:05,343
+00:08:03,193 --> 00:08:05,093
 o uçurumun kenarına gömülüyor.
 
 133
-00:08:05,502 --> 00:08:08,289
+00:08:05,252 --> 00:08:08,039
 Mezarında ne bir taş var, ne bir haç.
 
 134
-00:08:08,502 --> 00:08:11,264
+00:08:08,252 --> 00:08:11,014
 Sadece otlarla kaplı küçük bir tümsek.
 
 135
-00:08:11,423 --> 00:08:15,853
+00:08:11,173 --> 00:08:15,603
 Bugün Savaş ve Barış ile Anna Karenina,
 gelmiş geçmiş en büyük romanlar
 
 136
-00:08:15,873 --> 00:08:17,536
+00:08:15,623 --> 00:08:17,286
 listelerinin hep zirvesinde.
 
 137
-00:08:17,695 --> 00:08:21,932
+00:08:17,445 --> 00:08:21,682
 Şiddetsizlik fikri ise Gandi'den
 Martin Luther King'e uzanan bir yolda,
 
 138
-00:08:22,045 --> 00:08:23,770
+00:08:21,795 --> 00:08:23,520
 dünyanın kaderini değiştirdi.
 
 139
-00:08:23,929 --> 00:08:27,554
+00:08:23,679 --> 00:08:27,304
 Bütün insanları mutlu edecek
 sırrı aramakla geçen bir ömür...
 
 140
-00:08:27,791 --> 00:08:31,766
+00:08:27,541 --> 00:08:31,516
 Belki de o sırrı, kendi kaleminden
 çıkan şu cümle anlatıyor:
 
 141
-00:08:31,925 --> 00:08:34,763
+00:08:31,675 --> 00:08:34,513
 Anladım ki insanlar
 kendilerini düşünmekle değil,
 
 142
-00:08:34,838 --> 00:08:36,250
+00:08:34,588 --> 00:08:36,000
 sevgiyle yaşarlar.
 
 143
-00:08:36,892 --> 00:08:39,455
+00:08:36,642 --> 00:08:39,205
 Siz Tolstoy'un hangi kitabını okudunuz?
 
 144
-00:08:39,642 --> 00:08:43,530
-Yorumlarda yazın. İzlediğiniz
-için teşekkürler.
+00:08:39,417 --> 00:08:41,180
+Bize yazmayı unutmayın.
+
+145
+00:08:41,405 --> 00:08:43,517
+İzlediğiniz için teşekkürler.
 
