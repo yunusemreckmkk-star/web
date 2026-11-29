@@ -74,7 +74,7 @@ L("1943'te ilk kitabı yayımlanıyor: Çukurova'da ve Toroslar'da derlediği a�
 L("Bu kitapla, kaybolmak üzere olan sözlü halk edebiyatının hazinelerini kayda geçiriyor.")
 V("kadirli_village", "in", focus=(0.6, 0.5), zoom=1.3)
 CAP("Kadirli")
-L("Ardından Kadirli'de arzuhalcilik yapıyor. Okuma yazma bilmeyen köylülerin derdini dinleyip dilekçelerini yazıyor.")
+L("Ardından Kadirli'de arzuhalcilik yapıyor; okuma yazma bilmeyen köylüler için dilekçe yazıyor ve onların dertlerini dinliyor.")
 L("Bu yıllar ona insanların en gizli dertlerini, umutlarını ve korkularını öğretiyor.")
 SFX("chains", gain=0.5)
 L("1950'de komünizm propagandası yaptığı suçlamasıyla tutuklanıyor ve bir süre hapiste kalıyor.")
@@ -114,7 +114,7 @@ COUNTER("40+ DİL")
 L("Roman zamanla kırktan fazla dile çevriliyor ve Yaşar Kemal'i dünyanın dört bir yanında tanınan bir yazar yapıyor.")
 V("ustinov", "in", focus=(0.5, 0.3))
 L("1984'te ünlü oyuncu Peter Ustinov, romanı sinemaya uyarlıyor. İnce Memed, Türk edebiyatının dünyada en çok okunan romanlarından biri haline geliyor.")
-L("Yaşar Kemal, Memed'in hikâyesini otuz yılı aşkın bir sürede dört ciltte tamamlıyor. Son cilt 1987'de yayımlanıyor.")
+L("Yaşar Kemal, Memed'in hikâyesini otuz yılı aşkın bir sürede, 1987'de yayımlanan dördüncü cildiyle tamamlıyor.")
 
 # ---------------------------------------------------------------- BÖLÜM V
 CH("V", "Çukurova Destanı", "1960 – 1980")
@@ -124,7 +124,7 @@ L("Yaşar Kemal artık durmadan yazıyor. Orta Direk, Yer Demir Gök Bakır ve �
 V("agri", "right")
 L("Ağrı Dağı Efsanesi'nde bir halk destanını yeniden yazıyor. Binboğalar Efsanesi'nde ise yerleşik hayata zorlanan göçebe Yörüklerin dramını anlatıyor.")
 V("yoruk_caravan", "left")
-L("Onun romanlarında Çukurova'nın ovası, dağı, böceği, çiçeği bile birer karakter gibi yaşıyor. Bazı eleştirmenler onu Homeros'a benzetiyor.")
+L("Onun romanlarında Çukurova'nın ovası, dağları, kuşları ve çiçekleri bile birer karakter gibi yaşıyor. Bazı eleştirmenler onu Homeros'a benzetiyor.")
 MUSIC("arrest")
 V("nomads_taurus", "in", focus=(0.5, 0.5))
 L("Siyasetten de uzak durmuyor. Türkiye İşçi Partisi'ne katılıyor; 1971 muhtırasından sonra bir süre tutuklu kalıyor.")
@@ -183,7 +183,7 @@ L("Siz Yaşar Kemal'in hangi kitabını okudunuz? Bize yazmayı unutmayın. İzl
 
 
 # ---------------------------------------------------------------- proje ayarları
-TITLE = {"name": "YAŞAR KEMAL", "subtitle": "Çukurova'nın Destancısı", "years": "1923 – 2015", "image": "wax"}
+TITLE = {"name": "YAŞAR KEMAL", "subtitle": "Çukurova'nın Destancısı", "years": "1923 – 2015", "image": "cotton1972"}
 END = {"name": "YAŞAR KEMAL", "years": "1923 – 2015"}
 NARRATOR_VOICE = "en-AU-WilliamMultilingualNeural"
 PRONOUNCE_WITH_MULTILINGUAL = True
@@ -192,7 +192,7 @@ PAUSE_SCALE = 0.42
 CLIP_TAIL = 0.06
 CHAPTER_SEC = 3.8
 TITLE_SEC = 5.0
-CROP = {"wax": (0.38, 0.10, 0.18, 0.25), "cukurova1974": (0.0, 0.0, 0.07, 0.0)}
+CROP = {"wax": (0.38, 0.106, 0.18, 0.25), "cukurova1974": (0.0, 0.0, 0.07, 0.0)}
 PRONOUNCE = {}
 
 MAP = {
@@ -207,7 +207,7 @@ MAP = {
     "curve": -0.12,
 }
 
-THUMB = {"image": "wax", "crop": (0.12, 0.03, 0.6), "line1": "YAŞAR KEMAL",
+THUMB = {"image": "wax", "crop": (0.0, 0.03, 0.6), "line1": "YAŞAR KEMAL",
          "line2": ["KEKEME ÇOCUK", "DÜNYAYA SESLENDİ"], "tagline": "İnce Memed'in yazarının hayatı"}
 
 YOUTUBE = {
