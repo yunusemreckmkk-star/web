@@ -1,7 +1,7 @@
 # -*- coding: utf-8 -*-
 """Lev Tolstoy belgeseli: senaryo ve kurgu planı (yardımcılar: tools/beats.py).
 
-Anlatıcı: William (çok dilli). Rusça isimler Türkçe yazımla verildi; ses Türkçe metni Türkçe okur.
+Anlatıcı: William (çok dilli). Rusça isimler Türkçe yazımla verildi; İngilizce okunan kelimeler PRONOUNCE ile Türkçe yazıma çevrildi.
 """
 from beats import *  # noqa: F401,F403
 
@@ -13,7 +13,7 @@ SIL(0.6)
 V("yasnaya", "in", focus=(0.5, 0.5))
 CAP("Yasnaya Polyana, Rusya · 28 Ekim 1910")
 L("28 Ekim 1910, gece yarısı. Rusya'da, Yasnaya Polyana adlı malikânede, seksen iki yaşında bir adam karanlıkta yatağından kalkıyor.")
-L("Karısı uyanmasın diye fısıltıyla konuşuyor, birkaç parça eşya topluyor. Ve doktoruyla birlikte, gizlice evden kaçıyor.")
+L("Karısı uyanmasın diye fısıltıyla konuşuyor, birkaç parça eşya topluyor. Sonra doktoruyla birlikte gizlice evden kaçıyor.")
 V("prokudin", "in", focus=(0.5, 0.3))
 L("Bu adam, dünyanın en ünlü yazarlarından biri. Bir kont. Büyük bir servete ve milyonlarca okura sahip.")
 L("Ama artık hiçbiri onu mutlu etmiyor. Kalan günlerini, sade bir köylü gibi yaşamak istiyor.")
@@ -21,7 +21,7 @@ SFX("train", gain=0.7)
 V("astapovo_station", "right")
 L("Birkaç gün sonra trende zatürreye yakalanıyor ve küçük bir istasyonda, Astapovo'da trenden indiriliyor.")
 V("astapovo_house", "in", focus=(0.5, 0.5))
-L("Ve bütün dünyanın gözü bu küçük istasyon binasına çevriliyor. Gazeteciler, fotoğrafçılar, kameramanlar...")
+L("Ve bütün dünyanın gözü bu küçük istasyon binasına çevriliyor. İstasyona gazeteciler, fotoğrafçılar ve kameramanlar akın ediyor.")
 FX("snow", on=False)
 MUSIC("reveal")
 V("kramskoi", "in", focus=(0.5, 0.3))
@@ -42,7 +42,7 @@ L("Ama yeşil değnek hikâyesine hayatı boyunca inanacak.")
 MUSIC("dark")
 V("lev1848", "in", focus=(0.5, 0.3))
 CAP("Kazan · 1844")
-L("Kazan Üniversitesi'ne giriyor ama diploma almadan bırakıyor. Kumar oynuyor, borçlanıyor, eğlence hayatında kayboluyor.")
+L("Kazan Üniversitesi'ne giriyor ama diploma almadan bırakıyor. Sonra kumara başlıyor, borçlanıyor ve eğlence hayatına dalıyor.")
 L("Bir yandan da günlüğüne kendini düzeltmek için uzun kurallar listeleri yazıyor. Ve neredeyse hepsini çiğniyor.")
 L("Kumar borçları yüzünden, yıllar sonra doğduğu evi bile satacak. Ev sökülüp başka bir köye taşınacak.")
 
@@ -181,6 +181,7 @@ L("Siz Tolstoy'un hangi kitabını okudunuz? Yorumlarda yazın. İzlediğiniz i�
 TITLE = {"name": "LEV TOLSTOY", "subtitle": "Hakikati Arayan Adam", "years": "1828 – 1910", "image": "kramskoi"}
 END = {"name": "LEV TOLSTOY", "years": "1828 – 1910"}
 NARRATOR_VOICE = "en-AU-WilliamMultilingualNeural"
+PRONOUNCE_WITH_MULTILINGUAL = True  # William Türkçe yazımı Türkçe okusun
 BURN_SUBS = True
 PAUSE_SCALE = 0.42
 CLIP_TAIL = 0.06
