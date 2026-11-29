@@ -74,7 +74,7 @@ L("Yasnaya Polyana'ya dönünce köylü çocukları için bir okul açıyor ve o
 MUSIC("love")
 V("sofya1862", "in", focus=(0.5, 0.35))
 CAP("1862")
-L("1862'de, kendisinden on altı yaş küçük Sofya Andreyevna ile evleniyor. Sofya on sekiz, Tolstoy otuz dört yaşında.")
+L("1862'de, kendisinden on altı yaş küçük Sofya Andreyevna ile evleniyor. Gelin on sekiz, damat otuz dört yaşında.")
 L("Düğünden önce ona günlüklerini okutuyor. Geçmişindeki bütün ilişkileri, bütün günahları... Genç Sofya yıkılıyor; ama onunla evleniyor.")
 V("sofya_lev1862", "in", focus=(0.5, 0.35))
 L("Bu, edebiyat tarihinin en tutkulu ve en fırtınalı evliliklerinden biri olacak. On üç çocukları dünyaya gelecek.")
