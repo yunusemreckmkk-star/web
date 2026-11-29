@@ -1,0 +1,213 @@
+<title>Yaşar Kemal Belgeseli</title>
+<link rel="artifact-thumbnail" href="thumbnail.jpg">
+<meta name="claude:viewport-fit-sides" content="cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,800&family=Inter:wght@400;500;600&display=swap">
+<style>
+/* Layout: one narrow column, the poster on top, the big download first, then Shorts and the texts to paste. */
+:root {
+  --bg: #f1f4f1;        /* cotton at dawn */
+  --surface: #ffffff;
+  --ink: #1b2320;
+  --muted: #5b6862;
+  --line: #d6ddd8;
+  --accent: #1f6a64;    /* Ceyhan river */
+  --accent-ink: #ffffff;
+  --ochre: #a8741a;     /* Çukurova soil */
+  --ok: #2f7d4a;
+  --err: #b3372b;
+  --display: "Bricolage Grotesque", "Segoe UI", system-ui, sans-serif;
+  --body: "Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme: dark) {
+  :root:not([data-theme="light"]) {
+    --bg: #111614; --surface: #19201d; --ink: #e5ebe7; --muted: #9aa8a1; --line: #2c3632;
+    --accent: #5fb0a8; --accent-ink: #0e1513; --ochre: #d9a648; --ok: #6cc28a; --err: #ef7b6e; color-scheme: dark;
+  }
+}
+:root[data-theme="dark"] {
+  --bg: #111614; --surface: #19201d; --ink: #e5ebe7; --muted: #9aa8a1; --line: #2c3632;
+  --accent: #5fb0a8; --accent-ink: #0e1513; --ochre: #d9a648; --ok: #6cc28a; --err: #ef7b6e; color-scheme: dark;
+}
+body { background: var(--bg); color: var(--ink); font: 15px/1.55 var(--body); }
+.wrap { max-width: 720px; margin: 0 auto; padding-block: 24px 56px;
+  padding-left: max(16px, env(safe-area-inset-left, 0px)); padding-right: max(16px, env(safe-area-inset-right, 0px));
+  display: grid; gap: 28px; }
+.eyebrow { font: 600 12px/1 var(--body); letter-spacing: .12em; text-transform: uppercase; color: var(--ochre); }
+h1 { font: 800 clamp(30px, 7vw, 46px)/1.05 var(--display); margin: 8px 0 6px; text-wrap: balance; letter-spacing: -.01em; }
+h2 { font: 600 20px/1.2 var(--display); margin: 0 0 12px; }
+.sub { color: var(--muted); margin: 0; }
+.poster { width: 100%; max-width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 10px; display: block; background: var(--line); }
+.main { background: var(--surface); border: 1px solid var(--line); border-radius: 12px; padding: 20px; display: grid; gap: 14px; }
+.facts { display: flex; flex-wrap: wrap; gap: 8px 18px; color: var(--muted); font-size: 14px; font-variant-numeric: tabular-nums; }
+.facts b { color: var(--ink); font-weight: 600; }
+button { font: 600 16px/1.2 var(--body); border-radius: 10px; cursor: pointer; border: 0; }
+button:focus-visible { outline: 3px solid var(--ochre); outline-offset: 2px; }
+.big { background: var(--accent); color: var(--accent-ink); padding: 16px 20px; width: 100%; }
+.big:disabled { opacity: .6; cursor: progress; }
+.bar { height: 8px; border-radius: 99px; background: var(--line); overflow: hidden; }
+.bar > i { display: block; height: 100%; width: 0; background: var(--accent); transition: width .2s; }
+.status { min-height: 1.4em; margin: 0; font-size: 14px; color: var(--muted); font-variant-numeric: tabular-nums; }
+.status.ok { color: var(--ok); } .status.err { color: var(--err); }
+.shorts { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px; }
+@media (max-width: 520px) { .shorts { grid-template-columns: minmax(0, 1fr); } }
+.short { border: 1px solid var(--line); border-radius: 10px; padding: 14px; display: grid; gap: 10px; background: var(--surface); min-width: 0; }
+.short p { margin: 0; font-weight: 500; }
+.short small { color: var(--muted); font-variant-numeric: tabular-nums; }
+.ghost { background: transparent; color: var(--accent); border: 1.5px solid var(--accent); padding: 10px 14px; }
+.ghost:disabled { opacity: .6; }
+.texts { display: grid; gap: 18px; }
+.textbox { border: 1px solid var(--line); border-radius: 10px; background: var(--surface); }
+.textbox header { display: flex; justify-content: space-between; align-items: center; gap: 12px; padding: 10px 14px; border-bottom: 1px solid var(--line); }
+.textbox header span { font-weight: 600; }
+.textbox pre { margin: 0; padding: 14px; white-space: pre-wrap; word-break: break-word; font: 13px/1.55 var(--body); max-height: 260px; overflow: auto; }
+.copy { background: var(--bg); color: var(--ink); border: 1px solid var(--line); padding: 7px 12px; font-size: 14px; }
+.note { color: var(--muted); font-size: 13px; margin: 0; }
+@media (prefers-reduced-motion: reduce) { .bar > i { transition: none; } }
+</style>
+
+<div class="wrap">
+  <header>
+    <div class="eyebrow">Yazarım Kimdir · Belgesel</div>
+    <h1 id="title">Yaşar Kemal</h1>
+    <p class="sub" id="subtitle">Kekeme bir köy çocuğundan dünya edebiyatına</p>
+  </header>
+
+  <img class="poster" src="thumbnail.jpg" alt="Yaşar Kemal belgeselinin kapak görseli">
+
+  <section class="main" aria-labelledby="dl-h">
+    <h2 id="dl-h">Belgeseli indir</h2>
+    <div class="facts" id="facts"></div>
+    <button class="big" id="dl-main" type="button">Videoyu indir</button>
+    <div class="bar" aria-hidden="true"><i id="bar-main"></i></div>
+    <p class="status" id="st-main" role="status"></p>
+    <p class="note">Video parçalar hâlinde indirilir ve telefonda tek bir MP4 dosyası olarak kaydedilir. İndirme bitene kadar sayfayı açık tut.</p>
+  </section>
+
+  <section aria-labelledby="sh-h">
+    <h2 id="sh-h">Shorts</h2>
+    <div class="shorts" id="shorts"></div>
+  </section>
+
+  <section class="texts" aria-labelledby="tx-h">
+    <h2 id="tx-h">YouTube'a yapıştırılacak metinler</h2>
+    <div class="textbox">
+      <header><span>Başlık ve açıklama</span><button class="copy" type="button" data-copy="desc">Kopyala</button></header>
+      <pre id="desc">Yükleniyor…</pre>
+    </div>
+    <div class="textbox">
+      <header><span>Shorts başlıkları</span><button class="copy" type="button" data-copy="shorts-txt">Kopyala</button></header>
+      <pre id="shorts-txt">Yükleniyor…</pre>
+    </div>
+  </section>
+</div>
+
+<script>
+const $ = (id) => document.getElementById(id);
+const mb = (n) => (n / 1048576).toFixed(n > 104857600 ? 0 : 1).replace(".", ",") + " MB";
+let manifest = null;
+let downloadsApi = undefined;   // undefined: not asked yet, null: unavailable
+
+async function getDownloads() {
+  if (downloadsApi !== undefined) return downloadsApi;
+  try { downloadsApi = window.claude ? await window.claude.use("downloads") : null; } catch (e) { downloadsApi = null; }
+  return downloadsApi;
+}
+
+function setStatus(el, text, kind) {
+  el.textContent = text;
+  el.className = "status" + (kind ? " " + kind : "");
+}
+
+async function fetchParts(item, onProgress) {
+  const blobs = [];
+  let done = 0;
+  for (const part of item.parts) {
+    let res = null;
+    for (let attempt = 0; attempt < 3 && !(res && res.ok); attempt++) {
+      try { res = await fetch(part.path); } catch (e) { res = null; }
+    }
+    if (!res || !res.ok) throw new Error("part");
+    const b = await res.blob();
+    blobs.push(b);
+    done += part.size;
+    onProgress(done / item.size);
+  }
+  return new Blob(blobs, { type: "video/mp4" });
+}
+
+async function download(item, btn, bar, status) {
+  btn.disabled = true;
+  setStatus(status, "Hazırlanıyor…");
+  try {
+    const blob = await fetchParts(item, (f) => {
+      if (bar) bar.style.width = Math.round(f * 100) + "%";
+      setStatus(status, "İndiriliyor: %" + Math.round(f * 100) + " (" + mb(f * item.size) + " / " + mb(item.size) + ")");
+    });
+    const api = await getDownloads();
+    if (!api) { setStatus(status, "Bu görünümde dosya kaydedilemiyor. Sayfayı claude.ai üzerinden tarayıcıda aç.", "err"); return; }
+    setStatus(status, "Kaydetme onayı bekleniyor…");
+    await api.save({ filename: item.filename, data: blob });
+    setStatus(status, "Kaydedildi: " + item.filename, "ok");
+  } catch (e) {
+    const code = e && e.code;
+    const msg = {
+      declined: "Kaydetme iptal edildi. Tekrar denemek için butona bas.",
+      too_large: "Dosya bu uygulama için çok büyük. Sayfayı tarayıcıda aç.",
+      host_unavailable: "Bu uygulama dosya kaydedemiyor. Sayfayı telefonun tarayıcısında claude.ai üzerinden aç.",
+      rate_limited: "Başka bir kaydetme onayı açık. Birkaç saniye sonra tekrar dene.",
+    }[code] || (e && e.message === "part" ? "Bağlantı kesildi. Tekrar dene." : "İndirilemedi. Tekrar dene.");
+    setStatus(status, msg, "err");
+  } finally {
+    btn.disabled = false;
+  }
+}
+
+async function copyText(id, btn) {
+  const text = $(id).textContent;
+  try {
+    await navigator.clipboard.writeText(text);
+    btn.textContent = "Kopyalandı";
+  } catch (e) {
+    const r = document.createRange(); r.selectNodeContents($(id));
+    const s = getSelection(); s.removeAllRanges(); s.addRange(r);
+    btn.textContent = "Seçildi, kopyala";
+  }
+  setTimeout(() => { btn.textContent = "Kopyala"; }, 2200);
+}
+
+document.querySelectorAll("[data-copy]").forEach((b) => b.addEventListener("click", () => copyText(b.dataset.copy, b)));
+
+(async function init() {
+  try {
+    manifest = await (await fetch("manifest.json")).json();
+  } catch (e) {
+    setStatus($("st-main"), "Dosya listesi yüklenemedi. Sayfayı yenile.", "err");
+    return;
+  }
+  const v = manifest.video;
+  [["Süre", v.duration], ["Çözünürlük", v.resolution], ["Boyut", mb(v.size)]].forEach(([k, val]) => {
+    const s = document.createElement("span");
+    const b = document.createElement("b"); b.textContent = val;
+    s.append(k + ": ", b);
+    $("facts").append(s);
+  });
+  $("dl-main").textContent = "Videoyu indir (" + mb(v.size) + ")";
+  $("dl-main").addEventListener("click", () => download(v, $("dl-main"), $("bar-main"), $("st-main")));
+
+  manifest.shorts.forEach((s) => {
+    const card = document.createElement("div"); card.className = "short";
+    const p = document.createElement("p"); p.textContent = s.label;
+    const sm = document.createElement("small"); sm.textContent = s.duration + " · " + mb(s.size);
+    const btn = document.createElement("button"); btn.className = "ghost"; btn.type = "button"; btn.textContent = "İndir";
+    const st = document.createElement("p"); st.className = "status"; st.setAttribute("role", "status");
+    btn.addEventListener("click", () => download(s, btn, null, st));
+    card.append(p, sm, btn, st);
+    $("shorts").append(card);
+  });
+
+  for (const [id, file] of [["desc", "youtube_aciklama.txt"], ["shorts-txt", "shorts_basliklar.txt"]]) {
+    try { $(id).textContent = await (await fetch(file)).text(); } catch (e) { $(id).textContent = "Metin yüklenemedi."; }
+  }
+})();
+</script>

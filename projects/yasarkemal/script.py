@@ -218,7 +218,7 @@ YOUTUBE = {
         "Pamuk tarlalarında ırgat kâtipliğinden arzuhalciliğe, Cumhuriyet gazetesinin röportajlarından kırktan fazla "
         "dile çevrilen İnce Memed'e, mahkeme salonlarından Frankfurt'taki Barış Ödülü'ne... Yaşar Kemal'in destansı hayatı.",
         "Not: Yaşar Kemal'in özgür lisanslı bir fotoğrafı bulunmadığından, yüzü Yılmaz Büyükerşen Balmumu Heykeller "
-        "Müzesi'ndeki heykeliyle gösterilmiştir.",
+        "Müzesi'ndeki heykeliyle gösterilmiştir (fotoğrafta arka plandaki kitap kapakları kaldırılmıştır).",
     ],
     "opening": "Giriş: Camideki cinayet",
     "closing": "Kapanış: Yaşar Kemal'in mirası",
