@@ -338,6 +338,11 @@ CUES = {
                       piano='chord', pulse='ostinato', timp=True, timp_every=2, melody=True, choir=0.0),
     'festive':   dict(prog=['C', 'F', 'G', 'C', 'Am', 'F', 'D7', 'G'], cd=2.7, pad=0.045, bright=1900,
                       piano='waltz', melody='celesta', choir=0.0),
+    # quiet beds for poetry readings
+    'gazel':     dict(prog=['Dm', 'Gm', 'A7', 'Dm', 'Bb', 'Gm', 'A7', 'Dm'], cd=4.4, pad=0.06, bright=1150,
+                      piano='sparse', cello=True, choir=0.0),
+    'yayla':     dict(prog=['Em', 'D', 'C', 'B7', 'Em', 'Am', 'B7', 'Em'], cd=4.8, pad=0.055, bright=1300, drone=40,
+                      piano='sparse', choir=0.05, vowel='o'),
     'finale':    dict(prog=['D', 'A', 'Bm', 'G', 'D', 'A', 'G', 'A', 'Bm', 'G', 'D', 'A'], cd=4.4, pad=0.09,
                       bright=2000, piano='arp', melody=True, choir=0.08, build=True, cello=True),
 }
