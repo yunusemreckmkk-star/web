@@ -204,7 +204,7 @@ def meta(quotes):
         flat = q["text"].replace("\n", " / ")
         tag = "#" + q["author"].replace(" ", "")
         lines += [f"=== {q['id']}.mp4",
-                  f"BAŞLIK: {q['author']} – {q['source']} | {flat[:60] + ('…' if len(flat) > 60 else '')}",
+                  "BAŞLIK: " + q.get("title", f"{q['author']} – {q['source']} | {flat[:50]}…"),
                   "AÇIKLAMA:",
                   f"“{q['text']}”",
                   f"— {q['author']}, {q['source']}",
