@@ -206,5 +206,333 @@
   "source": "https://commons.wikimedia.org/wiki/File:Sabahattin_Ali_and_his_wife,_Aliye_Ali.jpg",
   "width": 1605,
   "height": 1031
+ },
+ "lermontov": {
+  "title": "File:Mikhail lermontov.jpg",
+  "artist": "Petr Zabolotskiy",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Mikhail_lermontov.jpg",
+  "width": 1590,
+  "height": 2048
+ },
+ "pushkin_tropinin": {
+  "title": "File:AleksandrPushkin.jpg",
+  "artist": "Vasily Andreevich Tropinin",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:AleksandrPushkin.jpg",
+  "width": 890,
+  "height": 1080
+ },
+ "stendhal": {
+  "title": "File:Stendhal.jpg",
+  "artist": "Olof Johan Södermark",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Stendhal.jpg",
+  "width": 2197,
+  "height": 2817
+ },
+ "verne": {
+  "title": "File:Félix Nadar 1820-1910 portraits Jules Verne (restoration).jpg",
+  "artist": "Nadar",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Nadar_1820-1910_portraits_Jules_Verne_(restoration).jpg",
+  "width": 1508,
+  "height": 2111
+ },
+ "moliere": {
+  "title": "File:Pierre Mignard - Portrait de Jean-Baptiste Poquelin dit Molière (1622-1673) - Google Art Project (cropped).jpg",
+  "artist": "Pierre Mignard I",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Pierre_Mignard_-_Portrait_de_Jean-Baptiste_Poquelin_dit_Moli%C3%A8re_(1622-1673)_-_Google_Art_Project_(cropped).jpg",
+  "width": 3716,
+  "height": 4214
+ },
+ "voltaire": {
+  "title": "File:Atelier de Nicolas de Largillière, portrait de Voltaire, détail (musée Carnavalet) -002.jpg",
+  "artist": "Nicolas de Largillière",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Atelier_de_Nicolas_de_Largilli%C3%A8re,_portrait_de_Voltaire,_d%C3%A9tail_(mus%C3%A9e_Carnavalet)_-002.jpg",
+  "width": 4000,
+  "height": 5000
+ },
+ "pascal": {
+  "title": "File:Blaise Pascal Versailles.JPG",
+  "artist": "unknown; a copy of the painting of François II Quesnel, which was made for Gérard Edelinck en 1691[réf. nécessaire].",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Blaise_Pascal_Versailles.JPG",
+  "width": 2365,
+  "height": 2817
+ },
+ "rimbaud": {
+  "title": "File:Rimbaud vers 1871 retirage Carjat.jpg",
+  "artist": "Unknown authorUnknown author",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Rimbaud_vers_1871_retirage_Carjat.jpg",
+  "width": 943,
+  "height": 1600
+ },
+ "zola": {
+  "title": "File:Émile Zola, par Nadar, btv1b53144583n f1, cropped.jpg",
+  "artist": "Nadar",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:%C3%89mile_Zola,_par_Nadar,_btv1b53144583n_f1,_cropped.jpg",
+  "width": 2409,
+  "height": 3382
+ },
+ "maupassant": {
+  "title": "File:Maupassant par Nadar.jpg",
+  "artist": "Nadar",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Maupassant_par_Nadar.jpg",
+  "width": 2404,
+  "height": 3385
+ },
+ "goethe2": {
+  "title": "File:Goethe, Kügelgen, 1810.jpg",
+  "artist": "Gerhard von Kügelgen",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Goethe,_K%C3%BCgelgen,_1810.jpg",
+  "width": 1675,
+  "height": 2351
+ },
+ "schiller": {
+  "title": "File:Schiller edit1.jpg",
+  "artist": "Jos. Koehler, publisher",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Schiller_edit1.jpg",
+  "width": 3311,
+  "height": 4717
+ },
+ "heine": {
+  "title": "File:Heinrich Heine-Oppenheim.jpg",
+  "artist": "Moritz Daniel Oppenheim",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Heinrich_Heine-Oppenheim.jpg",
+  "width": 1445,
+  "height": 1832
+ },
+ "holderlin": {
+  "title": "File:FK Hiemer - Friedrich Hölderlin (Pastell 1792).jpg",
+  "artist": "Franz Carl Hiemer",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:FK_Hiemer_-_Friedrich_H%C3%B6lderlin_(Pastell_1792).jpg",
+  "width": 1200,
+  "height": 1604
+ },
+ "nietzsche2": {
+  "title": "File:Nietzsche187a.jpg",
+  "artist": "Friedrich Hermann Hartmann",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Nietzsche187a.jpg",
+  "width": 1464,
+  "height": 1986
+ },
+ "kafka3": {
+  "title": "File:Franz Kafka (1906).jpg",
+  "artist": "Atelier Jacobi, possibly Sigismund Jacobi (1860–1935)",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Franz_Kafka_(1906).jpg",
+  "width": 2554,
+  "height": 4096
+ },
+ "rilke2": {
+  "title": "File:Leonid Pasternak - Portrait drawing of Rainer Maria Rilke.jpg",
+  "artist": "Leonid Pasternak",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Leonid_Pasternak_-_Portrait_drawing_of_Rainer_Maria_Rilke.jpg",
+  "width": 3436,
+  "height": 4338
+ },
+ "shakespeare2": {
+  "title": "File:Martin Droeshout - William Shakespeare - B1998.14.518 - Yale Center for British Art.jpg",
+  "artist": "Martin Droeshout",
+  "license": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Martin_Droeshout_-_William_Shakespeare_-_B1998.14.518_-_Yale_Center_for_British_Art.jpg",
+  "width": 1613,
+  "height": 1920
+ },
+ "byron": {
+  "title": "File:Lord Byron by Thomas Phillips.jpg",
+  "artist": "Internet Archive Book Images",
+  "license": "No restrictions",
+  "source": "https://commons.wikimedia.org/wiki/File:Lord_Byron_by_Thomas_Phillips.jpg",
+  "width": 1708,
+  "height": 2084
+ },
+ "keats": {
+  "title": "File:John Keats, portrait by Joseph Severn.jpg",
+  "artist": "Joseph Severn",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:John_Keats,_portrait_by_Joseph_Severn.jpg",
+  "width": 940,
+  "height": 1270
+ },
+ "blake": {
+  "title": "File:William Blake by Thomas Phillips.jpg",
+  "artist": "Thomas Phillips",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:William_Blake_by_Thomas_Phillips.jpg",
+  "width": 1196,
+  "height": 1536
+ },
+ "dickens2": {
+  "title": "File:Charles Dickens 1858.jpg",
+  "artist": "Charles Baugniet",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Charles_Dickens_1858.jpg",
+  "width": 1251,
+  "height": 1400
+ },
+ "poe2": {
+  "title": "File:Edgar A. Poe - NARA - 528345 (cropped).jpg",
+  "artist": "Mathew Benjamin Brady",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Edgar_A._Poe_-_NARA_-_528345_(cropped).jpg",
+  "width": 2052,
+  "height": 2536
+ },
+ "thoreau": {
+  "title": "File:Benjamin D. Maxham - Henry David Thoreau - Restored.jpg",
+  "artist": "Benjamin D. Maxham active 1848 - 1858",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Benjamin_D._Maxham_-_Henry_David_Thoreau_-_Restored.jpg",
+  "width": 2484,
+  "height": 3327
+ },
+ "mary_shelley": {
+  "title": "File:RothwellMaryShelley.jpg",
+  "artist": "Richard Rothwell",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:RothwellMaryShelley.jpg",
+  "width": 1228,
+  "height": 1496
+ },
+ "kipling": {
+  "title": "File:Rudyard Kipling three quarter length portrait (cropped).jpg",
+  "artist": "Bourne & Shepherd",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Rudyard_Kipling_three_quarter_length_portrait_(cropped).jpg",
+  "width": 896,
+  "height": 1310
+ },
+ "doyle": {
+  "title": "File:1913 Arthur Conan Doyle (cropped).jpg",
+  "artist": "Bain News Service, publisher",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:1913_Arthur_Conan_Doyle_(cropped).jpg",
+  "width": 1912,
+  "height": 2550
+ },
+ "woolf2": {
+  "title": "File:Woolf by Beresford b.jpg",
+  "artist": "George Charles Beresford",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Woolf_by_Beresford_b.jpg",
+  "width": 2400,
+  "height": 3360
+ },
+ "dante": {
+  "title": "File:Dante Alighieri's portrait by Sandro Botticelli.jpg",
+  "artist": "After Sandro Botticelli",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Dante_Alighieri%27s_portrait_by_Sandro_Botticelli.jpg",
+  "width": 850,
+  "height": 1296
+ },
+ "pessoa": {
+  "title": "File:Pessoa chapeu.jpg",
+  "artist": "Template:Cavalão",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Pessoa_chapeu.jpg",
+  "width": 1084,
+  "height": 1513
+ },
+ "kierkegaard": {
+  "title": "File:Kierkegaard portrait.jpg",
+  "artist": "Luplau Janssen",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Kierkegaard_portrait.jpg",
+  "width": 1178,
+  "height": 1729
+ },
+ "tagore": {
+  "title": "File:Rabindranath Tagore.jpg",
+  "artist": "Unknown authorUnknown author",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Rabindranath_Tagore.jpg",
+  "width": 1936,
+  "height": 2695
+ },
+ "namikkemal": {
+  "title": "File:Namık Kemal-6.jpg",
+  "artist": "Charles Reutlinger",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Nam%C4%B1k_Kemal-6.jpg",
+  "width": 1891,
+  "height": 3000
+ },
+ "hugo3": {
+  "title": "File:Victor Hugo in 1873.jpg",
+  "artist": "Étienne Carjat",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Victor_Hugo_in_1873.jpg",
+  "width": 4148,
+  "height": 5462
+ },
+ "montaigne": {
+  "title": "File:Michel de Montaigne 1.jpg",
+  "artist": "Antoine Maurin / François-Séraphin Delpech",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Michel_de_Montaigne_1.jpg",
+  "width": 616,
+  "height": 672
+ },
+ "proust": {
+  "title": "File:Otto Wegener Proust vers 1895 bis.jpg",
+  "artist": "Otto Wegener",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Otto_Wegener_Proust_vers_1895_bis.jpg",
+  "width": 768,
+  "height": 956
+ },
+ "cervantes": {
+  "title": "File:Cervantes Jáuregui.jpg",
+  "artist": "Attributed to Juan de Jáuregui",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Cervantes_J%C3%A1uregui.jpg",
+  "width": 1443,
+  "height": 1893
+ },
+ "hasim": {
+  "title": "File:Ahmet Haşim.jpg",
+  "artist": "Unknown authorUnknown author",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Ahmet_Ha%C5%9Fim.jpg",
+  "width": 696,
+  "height": 713
+ },
+ "akif": {
+  "title": "File:Mehmet akif.jpg",
+  "artist": "Unknown authorUnknown author",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Mehmet_akif.jpg",
+  "width": 422,
+  "height": 356
+ },
+ "keats2": {
+  "title": "File:Portrait of John Keats drawn by Joseph Severn and etched by W. B. Scott.jpg",
+  "artist": "John Keats",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Portrait_of_John_Keats_drawn_by_Joseph_Severn_and_etched_by_W._B._Scott.jpg",
+  "width": 1641,
+  "height": 1641
+ },
+ "namikkemal2": {
+  "title": "File:Namik kemal2.jpg",
+  "artist": "Unknown authorUnknown author",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Namik_kemal2.jpg",
+  "width": 1220,
+  "height": 2043
  }
 }
