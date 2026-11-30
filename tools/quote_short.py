@@ -31,6 +31,7 @@ DARK = (58, 42, 28)
 TEXT_X0, TEXT_X1 = 86, 884          # clear of the Shorts buttons on the right
 TEXT_CY = 1020                      # centre of the quote block
 ZOOM = 1.07
+HANDLE = cfg("HANDLE", "@yazarimkimdir")   # the channel handle under the quote
 
 
 def font(path, size):
@@ -128,8 +129,7 @@ def layout(q):
     src = tr_upper(q["source"])
     sw = fs.getlength(src) + 2.2 * (len(src) - 1)
     items.append(dict(kind="source", text=src, font=fs, xy=(TEXT_X1 - sw, ya + 66), fill=BRONZE, track=2.2))
-    brand = "YAZARIM KİMDİR"
-    items.append(dict(kind="brand", text=brand, font=font(F_CAPS, 24), xy=(TEXT_X0, ya + 68), fill=BRONZE, track=3.0))
+    items.append(dict(kind="brand", text=HANDLE, font=font(F_CAPS, 31), xy=(TEXT_X0, ya + 62), fill=BRONZE))
     box = (TEXT_X0 - 60, y - 70, TEXT_X1 + 60, ya + 66 + 30 + 60)
     return items, box
 

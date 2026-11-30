@@ -7,6 +7,7 @@ Every author here is in the public domain.
 image: path under projects/   crop: (centre x, centre y, width) as fractions of the image; the 9:16 window is cut there
 """
 BEATS = []
+HANDLE = "@yazarimkimdir"     # shown under every quote; change here and re-render if the handle differs
 
 QUOTES = [
     dict(id="dostoyevski_cehennem", title="Cehennem nedir? | Dostoyevski, Karamazov Kardeşler", author="Fyodor Dostoyevski", source="Karamazov Kardeşler",
