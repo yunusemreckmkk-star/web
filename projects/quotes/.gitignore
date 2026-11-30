@@ -1,0 +1,5 @@
+build/
+assets/img/
+output/*.mp4
+output/*.png
+__pycache__/
