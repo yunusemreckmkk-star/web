@@ -31,7 +31,7 @@ DARK = (58, 42, 28)
 TEXT_X0, TEXT_X1 = 86, 884          # clear of the Shorts buttons on the right
 TEXT_CY = 1020                      # centre of the quote block
 ZOOM = 1.07
-HANDLE = cfg("HANDLE", "@yazarimkimdir")   # the channel handle under the quote
+HANDLE = cfg("HANDLE", "@yazarımkimdir")   # the channel handle under the quote
 
 
 def font(path, size):
