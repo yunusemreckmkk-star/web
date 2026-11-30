@@ -35,7 +35,7 @@ POEMS = [
      "yt_desc": "Sabahattin Ali'nin hapishane yıllarından kalan şiirlerinden biri.",
      "tags": ["#SabahattinAli", "#şiir", "#edebiyat", "#HapishaneŞarkısı"]},
     {"id": "kiyamadigim", "title": "Kıyamadığım", "subtitle": "",
-     "image": "portrait", "cue": "exile", "focus": 0.3,
+     "image": "portrait", "cue": "exile", "focus": 0.3, "shift": 400,
      "stanzas": [
          ["Hey bir zaman bakıp bakıp", "Seyrine doyamadığım!", "Şimdi gurbette bırakıp", "Sesini duyamadığım!"],
          ["Evde kapanıp kaldın mı?", "Seyrana çıkıp güldün mü?", "Başkalarının oldun mu?", "\"Benimsin!\" diyemediğim!"],

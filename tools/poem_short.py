@@ -212,6 +212,16 @@ def background(poem):
     vig = 1 - 0.45 * np.clip(np.sqrt(xx ** 2 * 0.7 + yy ** 2) - 0.35, 0, 1)
     band = 1 - 0.30 * np.exp(-((yy - 0.02) / 0.42) ** 2)  # extra shade behind the stanza
     g = g * (vig * band)[..., None]
+    shift = int(poem.get("shift", 0) * 1.12)     # push the picture down (e.g. to keep a face clear of the title)
+    if shift:
+        ov = 160                                  # rows over which the filler fades into the picture
+        band = cv2.resize(cv2.GaussianBlur(g[30:150], (0, 0), 12), (g.shape[1], shift + ov),
+                          interpolation=cv2.INTER_LINEAR) * np.linspace(0.3, 0.6, shift + ov)[:, None, None]
+        moved = np.concatenate([band[:shift], g[:-shift]], axis=0)
+        a = np.linspace(0.0, 1.0, ov)[:, None, None]
+        ramp_img = np.linspace(0.6, 1.0, ov)[:, None, None]
+        moved[shift:shift + ov] = band[shift:] * (1 - a) + moved[shift:shift + ov] * ramp_img * a
+        g = moved
     return np.clip(g, 0, 255).astype(np.uint8)
 
 
