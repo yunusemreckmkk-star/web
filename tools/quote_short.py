@@ -228,6 +228,7 @@ def meta(quotes, name="alinti_shorts_basliklar.txt"):
                   "AÇIKLAMA:",
                   f"“{q['text']}”",
                   f"— {q['author']}, {q['source']}",
+                  *([q["note"]] if q.get("note") else []),
                   "",
                   ("Çeviri: Yazarım Kimdir (özgün metinden). " if q.get("original") else "")
                   + "Portre: Wikimedia Commons, kamu malı.",
