@@ -1,0 +1,74 @@
+{
+ "shakespeare": {
+  "title": "File:Shakespeare.jpg",
+  "artist": "Attributed to John Taylor",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Shakespeare.jpg",
+  "width": 2400,
+  "height": 3059
+ },
+ "woolf": {
+  "title": "File:George Charles Beresford - Virginia Woolf in 1902 - Restoration.jpg",
+  "artist": "George Charles Beresford / Adam Cuerden",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:George_Charles_Beresford_-_Virginia_Woolf_in_1902_-_Restoration.jpg",
+  "width": 2924,
+  "height": 3994
+ },
+ "gibran": {
+  "title": "File:Kahlil Gibran with Book MET DP257140.jpg",
+  "artist": "F. Holland Day",
+  "license": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:Kahlil_Gibran_with_Book_MET_DP257140.jpg",
+  "width": 2626,
+  "height": 3538
+ },
+ "poe": {
+  "title": "File:Edgar Allan Poe, circa 1849, restored, squared off.jpg",
+  "artist": "Unknown authorUnknown author; Restored by Yann Forget and Adam Cuerden",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Edgar_Allan_Poe,_circa_1849,_restored,_squared_off.jpg",
+  "width": 1556,
+  "height": 2188
+ },
+ "rilke": {
+  "title": "File:Oskar Zwintscher Rainer Maria Rilke.jpg",
+  "artist": "Oskar Zwintscher",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Oskar_Zwintscher_Rainer_Maria_Rilke.jpg",
+  "width": 1332,
+  "height": 1988
+ },
+ "dickens": {
+  "title": "File:Charles Dickens by Gurney, 1867.jpg",
+  "artist": "Jeremiah Gurney & Sons, 707 Broadway, NY",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Charles_Dickens_by_Gurney,_1867.jpg",
+  "width": 2308,
+  "height": 3312
+ },
+ "twain": {
+  "title": "File:Mark Twain LCCN2004672770.jpg",
+  "artist": "Miscellaneous Items in High Demand, PPOC, Library of Congress",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Mark_Twain_LCCN2004672770.jpg",
+  "width": 4568,
+  "height": 5532
+ },
+ "orhanveli": {
+  "title": "File:Orhan Veli Kanık.jpg",
+  "artist": "Unknown authorUnknown author",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Orhan_Veli_Kan%C4%B1k.jpg",
+  "width": 991,
+  "height": 1290
+ },
+ "chekhov": {
+  "title": "File:Osip Braz - Anton Chekhov, 1898.jpg",
+  "artist": "Osip Braz",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Osip_Braz_-_Anton_Chekhov,_1898.jpg",
+  "width": 1588,
+  "height": 1977
+ }
+}

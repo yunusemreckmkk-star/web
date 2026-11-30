@@ -42,24 +42,41 @@ def tr_upper(s):
 
 
 # ---------------------------------------------------------------- picture
-def portrait(q):
-    """The 9:16 window from the source image, toned sepia and faded, at ZOOM x the frame size."""
-    im = Image.open(os.path.join(REPO, "projects", q["image"])).convert("L")
-    iw, ih = im.size
-    cx, cy, wf = q["crop"]
-    cw = wf * iw
-    ch = cw * H / W
-    if ch > ih:
-        ch = ih
-        cw = ch * W / H
-    x0 = min(max(cx * iw - cw / 2, 0), iw - cw)
-    y0 = min(max(cy * ih - ch / 2, 0), ih - ch)
-    bw, bh = int(W * ZOOM), int(H * ZOOM)
-    g = np.asarray(im.crop((int(x0), int(y0), int(x0 + cw), int(y0 + ch))).resize((bw, bh), Image.LANCZOS),
-                   np.float32) / 255.0
+def _levels(g):
     lo, hi = np.percentile(g, 1), np.percentile(g, 99)
     g = np.clip((g - lo) / max(hi - lo, 1e-3), 0, 1)
-    g = g ** 0.8                                                     # open the shadows a little
+    return g ** 0.8                                                  # open the shadows a little
+
+
+def portrait(q):
+    """The 9:16 window from the source image, toned sepia and faded, at ZOOM x the frame size.
+
+    A photo too close for a 9:16 window (the face fills it) takes "pad": it is scaled to the frame width,
+    its top edge put at that fraction of the frame height, and its lower edge fades into the paper."""
+    im = Image.open(os.path.join(REPO, "projects", q["image"])).convert("L")
+    iw, ih = im.size
+    bw, bh = int(W * ZOOM), int(H * ZOOM)
+    if "pad" in q:
+        ph_h = int(ih * bw / iw)
+        ph = _levels(np.asarray(im.resize((bw, ph_h), Image.LANCZOS), np.float32) / 255.0)
+        top = int(q["pad"] * bh)
+        g = np.ones((bh, bw), np.float32)
+        a, b = max(top, 0), min(top + ph_h, bh)
+        g[a:b] = ph[a - top:b - top]
+        w = np.clip((top + ph_h - np.arange(bh, dtype=np.float32)) / (0.2 * bh), 0, 1)
+        w = (w * w * (3 - 2 * w))[:, None]
+        g = g * w + (1 - w)
+    else:
+        cx, cy, wf = q["crop"]
+        cw = wf * iw
+        ch = cw * H / W
+        if ch > ih:
+            ch = ih
+            cw = ch * W / H
+        x0 = min(max(cx * iw - cw / 2, 0), iw - cw)
+        y0 = min(max(cy * ih - ch / 2, 0), ih - ch)
+        g = _levels(np.asarray(im.crop((int(x0), int(y0), int(x0 + cw), int(y0 + ch))).resize((bw, bh), Image.LANCZOS),
+                               np.float32) / 255.0)
     dark, light = np.array(DARK, np.float32), np.array(PAPER, np.float32)
     rgb = dark + (light - dark) * g[..., None]
     rgb = rgb * (1 - q.get("fade", 0.42)) + light * q.get("fade", 0.42)    # the washed-out photo look
@@ -89,14 +106,17 @@ def layout(q):
     """Lines of the quote with their boxes, plus the author block and the haze rectangle."""
     width = TEXT_X1 - TEXT_X0
     poem = "\n" in q["text"]
+    verses = len(q["text"].split("\n"))
     for size in range(66, 40, -2):
         f = font(F_ITAL if poem else F_TEXT, size)
         lines = wrap(q["text"], f, width)
+        if poem and len(lines) > verses and size > 54:
+            continue                      # a verse keeps its own line while the type can still shrink
         if len(lines) <= 7 and max(f.getlength(l) for l in lines) <= width:
             break
     lh = int(size * 1.36)
     block_h = lh * len(lines)
-    y = TEXT_CY - block_h // 2
+    y = q.get("text_cy", TEXT_CY) - block_h // 2
     items = []
     for k, l in enumerate(lines):
         items.append(dict(kind="line", text=l, font=f, xy=(TEXT_X0, y + k * lh), fill=INK, k=k))
@@ -198,7 +218,7 @@ def render(q, still=False):
     return path
 
 
-def meta(quotes):
+def meta(quotes, name="alinti_shorts_basliklar.txt"):
     lines = []
     for q in quotes:
         flat = q["text"].replace("\n", " / ")
@@ -213,21 +233,26 @@ def meta(quotes):
                   + "Portre: Wikimedia Commons, kamu malı.",
                   f"{tag} #edebiyat #alıntı #kitap #anlamlısözler #shorts",
                   ""]
-    path = os.path.join(OUT, "alinti_shorts_basliklar.txt")
+    path = os.path.join(OUT, name)
     open(path, "w").write("\n".join(lines))
     return path
 
 
 def main():
-    ids = [a for a in sys.argv[1:] if not a.startswith("--")]
-    quotes = [q for q in script.QUOTES if not ids or q["id"] in ids]
+    """Ids on the command line pick quotes; --batch N picks one batch (quotes without "batch" are batch 1)."""
+    args = sys.argv[1:]
+    batch = int(args[args.index("--batch") + 1]) if "--batch" in args else None
+    ids = [a for a in args if not a.startswith("--") and not (batch and a == str(batch))]
+    in_batch = [q for q in script.QUOTES if batch is None or q.get("batch", 1) == batch]
+    quotes = [q for q in in_batch if not ids or q["id"] in ids]
     for q in quotes:
         if not os.path.exists(os.path.join(REPO, "projects", q["image"])):
             print("görsel yok, atlandı:", q["id"], q["image"])
             continue
-        print("ok", render(q, still="--still" in sys.argv), flush=True)
-    if "--still" not in sys.argv:
-        print(meta(script.QUOTES))
+        print("ok", render(q, still="--still" in args), flush=True)
+    if "--still" not in args:
+        name = "alinti_shorts_basliklar.txt" if batch in (None, 1) else f"alinti_shorts_basliklar_{batch}.txt"
+        print(meta(in_batch if batch else [q for q in script.QUOTES if q.get("batch", 1) == 1], name))
 
 
 if __name__ == "__main__":

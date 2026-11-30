@@ -22,4 +22,4 @@ def search(q, n=8):
 
 for q in sys.argv[1:]:
     print("==", q)
-    search(q); time.sleep(1)
+    search(q); time.sleep(2.5)
