@@ -28,6 +28,9 @@ SR = synth.SR
 OUT = os.path.join(ROOT, "output", "shorts")
 TTS_DIR = os.path.join(ROOT, "build", "poem_tts")
 VOICE = os.environ.get("NARRATOR_VOICE") or cfg("NARRATOR_VOICE", "en-AU-WilliamMultilingualNeural")
+# Turkish voice used for a whole poem when the multilingual narrator cannot read every stanza in Turkish
+FALLBACK = dict(voice=cfg("FALLBACK_VOICE", "tr-TR-AhmetNeural"), rate=cfg("FALLBACK_RATE", "-6%"), pitch="-2Hz")
+PRIMARY = dict(voice=VOICE, rate="+0%", pitch="+0Hz")
 PROXY = os.environ.get("HTTPS_PROXY") or None
 
 GOLD = (226, 186, 104)
@@ -41,19 +44,22 @@ F_SANS = render.F_SUB
 
 
 # ------------------------------------------------------------------ narration
-def _sha(text):
-    return hashlib.sha1((VOICE + "|" + text).encode()).hexdigest()[:16]
+def _sha(text, v=None):
+    v = v or PRIMARY
+    key = text if v is PRIMARY or v == PRIMARY else json.dumps([text, v], sort_keys=True)
+    return hashlib.sha1((v["voice"] + "|" + key).encode()).hexdigest()[:16]
 
 
-async def _synth_one(text):
+async def _synth_one(text, v):
     import edge_tts
-    h = _sha(text)
+    h = _sha(text, v)
     mp3, js = os.path.join(TTS_DIR, h + ".mp3"), os.path.join(TTS_DIR, h + ".json")
     if os.path.exists(mp3) and os.path.exists(js):
         return mp3, json.load(open(js))
     for attempt in range(8):
         try:
-            c = edge_tts.Communicate(text, VOICE, proxy=PROXY, boundary="WordBoundary")
+            c = edge_tts.Communicate(text, v["voice"], rate=v["rate"], pitch=v["pitch"], proxy=PROXY,
+                                     boundary="WordBoundary")
             audio, words = bytearray(), []
             async for ch in c.stream():
                 if ch["type"] == "audio":
@@ -71,8 +77,17 @@ async def _synth_one(text):
     raise RuntimeError("tts failed: " + text)
 
 
-def synth_text(text):
-    return asyncio.run(_synth_one(text))
+def synth_text(text, v=None):
+    v = v or PRIMARY
+    for attempt in range(4):
+        try:
+            return asyncio.run(_synth_one(text, v))
+        except RuntimeError:
+            if attempt == 3:
+                raise
+            print("  servis yanıt vermiyor, 90 sn bekleniyor", flush=True)
+            import time
+            time.sleep(90)
 
 
 def _end(line, last):
@@ -108,14 +123,14 @@ def clean_clip(mp3, words):
     return not qa_pron.check_clip(mp3, words)
 
 
-def stanza_clips(lines, check=True):
+def stanza_clips(lines, check=True, v=None):
     """Pick the first cut of the stanza whose clips all read as Turkish."""
     best = None
     for k, v in enumerate(variants(lines)):
         clips = []
         ok = True
         for text, idx in v:
-            mp3, words = synth_text(text)
+            mp3, words = synth_text(text, v)
             good = clean_clip(mp3, words) if check else True
             clips.append({"text": text, "lines": idx, "mp3": mp3, "words": words, "clean": good})
             ok = ok and good
@@ -158,12 +173,12 @@ def load_audio(mp3):
 
 
 # ------------------------------------------------------------------ timeline
-def build_timeline(poem, check=True):
+def build_timeline(poem, check=True, v=None):
     stanzas = poem["stanzas"]
     t = INTRO
     ev = {"stanzas": [], "clips": []}
     for si, lines in enumerate(stanzas):
-        clips, how = stanza_clips(lines, check)
+        clips, how = stanza_clips(lines, check, v)
         st = {"t0": t, "lines": []}
         for ci, c in enumerate(clips):
             dur = len(load_audio(c["mp3"])) / SR
@@ -183,6 +198,7 @@ def build_timeline(poem, check=True):
     ev["poem_end"] = t - STANZA_GAP
     ev["end_card"] = ev["poem_end"] + OUTRO_HOLD
     ev["total"] = ev["end_card"] + END_CARD
+    ev["voice"] = (v or PRIMARY)["voice"]
     return ev
 
 
@@ -332,9 +348,9 @@ def render_video(poem, ev, out_mp4, wav):
     total = ev["total"]
     nf = int(total * FPS)
     rng = np.random.default_rng(7)
-    grain = [rng.normal(0, 5.5, (H // 2, W // 2, 1)).astype(np.float32) for _ in range(6)]
+    grain = [rng.normal(0, 3.2, (H // 2, W // 2, 1)).astype(np.float32) for _ in range(6)]
     cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
-           "-i", "-", "-i", wav, "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-preset", "medium", "-crf", "20",
+           "-i", "-", "-i", wav, "-map", "0:v", "-map", "1:a", "-c:v", "libx264", "-preset", "medium", "-crf", "23",
            "-pix_fmt", "yuv420p", "-c:a", "aac", "-b:a", "160k", "-shortest", "-movflags", "+faststart", out_mp4]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
     for f in range(nf):
@@ -342,7 +358,7 @@ def render_video(poem, ev, out_mp4, wav):
         fr = bg_frame(big, t, total)
         g = cv2.resize(grain[f % 6], (W, H), interpolation=cv2.INTER_LINEAR)[..., None]
         fr = np.clip(fr.astype(np.float32) + g, 0, 255).astype(np.uint8)
-        head_a = min(1.0, t / 0.8) * (1 - np.clip((t - ev["end_card"]) / 0.5, 0, 1))
+        head_a = min(1.0, t / 0.8) * (1 - np.clip((t - ev["end_card"] + 0.7) / 0.5, 0, 1))
         fr = over(fr, head, head_a)
         for si, st in enumerate(ev["stanzas"]):
             last = si == len(ev["stanzas"]) - 1
@@ -360,8 +376,8 @@ def render_video(poem, ev, out_mp4, wav):
             if active >= 0:
                 read = active
             fr = over(fr, painter.layer(si, active, read), alpha)
-        if t > ev["end_card"] - 0.3:
-            fr = over(fr, endl, min(1.0, (t - ev["end_card"] + 0.3) / 0.5))
+        if t > ev["end_card"] - 0.15:
+            fr = over(fr, endl, min(1.0, (t - ev["end_card"] + 0.15) / 0.5))
         # progress hairline
         prog = min(1.0, t / max(ev["poem_end"], 1))
         fr[1772:1775, 90:90 + int((W - 180) * prog)] = GOLD
@@ -418,10 +434,15 @@ def main():
     todo = [p for p in poems if not want or p["id"] in want]
     for p in todo:
         print("==", p["id"], flush=True)
-        ev = build_timeline(p, check="--no-check" not in sys.argv)
+        check = "--no-check" not in sys.argv
+        forced = p.get("voice") == "fallback"
+        ev = build_timeline(p, check and not forced, FALLBACK if forced else None)
+        if not forced and any(s["cut"] < 0 for s in ev["stanzas"]):
+            print("   William bu şiirin her dörtlüğünü Türkçe okuyamadı; şiirin tamamı Türkçe sesle okunuyor", flush=True)
+            ev = build_timeline(p, False, FALLBACK)
         json.dump(ev, open(os.path.join(ROOT, "build", p["id"] + "_timeline.json"), "w"), ensure_ascii=False, indent=1)
         dirty = [i for i, s in enumerate(ev["stanzas"]) if s["cut"] < 0]
-        print(f"   süre {ev['total']:.1f} sn, kesimler {[s['cut'] for s in ev['stanzas']]}"
+        print(f"   ses {ev['voice']}, süre {ev['total']:.1f} sn, kesimler {[s['cut'] for s in ev['stanzas']]}"
               + (f", TEMİZLENEMEYEN dörtlükler: {dirty}" if dirty else ""), flush=True)
         if "--tts-only" in sys.argv:
             continue

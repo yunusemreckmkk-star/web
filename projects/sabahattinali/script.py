@@ -23,7 +23,7 @@ POEMS = [
      "yt_desc": "Sabahattin Ali'nin Sinop Cezaevi'nde yazdığı Hapishane Şarkısı 5, bugün Aldırma Gönül adıyla biliniyor.",
      "tags": ["#SabahattinAli", "#AldırmaGönül", "#şiir", "#edebiyat"]},
     {"id": "hapishane_sarkisi_1", "title": "Hapishane Şarkısı", "subtitle": "1",
-     "image": "cell_doors", "cue": "grief", "focus": 0.42,
+     "image": "cell_doors", "cue": "grief", "focus": 0.42, "voice": "fallback",  # William 1. ve 5. dörtlüğü Türkçe okuyamıyor
      "stanzas": [
          ["Göklerde kartal gibiydim.", "Kanatlarımdan vuruldum;", "Mor çiçekli dal gibiydim,", "Bahar vaktinde kırıldım."],
          ["Yar olmadı bana devir,", "Her günüm bir başka zehir;", "Hapishanelerde demir", "Parmaklıklara sarıldım."],
