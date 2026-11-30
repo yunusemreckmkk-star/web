@@ -111,7 +111,7 @@ def layout(q):
     for size in range(66, 40, -2):
         f = font(F_ITAL if poem else F_TEXT, size)
         lines = wrap(q["text"], f, width)
-        if poem and len(lines) > verses and size > 54:
+        if poem and len(lines) > verses and size > 46:
             continue                      # a verse keeps its own line while the type can still shrink
         if len(lines) <= 7 and max(f.getlength(l) for l in lines) <= width:
             break

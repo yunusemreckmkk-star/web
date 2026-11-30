@@ -70,5 +70,141 @@
   "source": "https://commons.wikimedia.org/wiki/File:Osip_Braz_-_Anton_Chekhov,_1898.jpg",
   "width": 1588,
   "height": 1977
+ },
+ "dostoyevski2": {
+  "title": "File:Dostoevskij 1876.jpg",
+  "artist": "Досс (Иоганн) Николай Федорович (1835-1881)",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Dostoevskij_1876.jpg",
+  "width": 731,
+  "height": 1064
+ },
+ "tolstoy_repin": {
+  "title": "File:Ilya Efimovich Repin (1844-1930) - Portrait of Leo Tolstoy (1887).jpg",
+  "artist": "Ilya Repin",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Ilya_Efimovich_Repin_(1844-1930)_-_Portrait_of_Leo_Tolstoy_(1887).jpg",
+  "width": 1200,
+  "height": 1711
+ },
+ "kafka2": {
+  "title": "File:Franz Kafka 1917.jpg",
+  "artist": "Unknown photographer",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Franz_Kafka_1917.jpg",
+  "width": 1362,
+  "height": 1848
+ },
+ "chekhov2": {
+  "title": "File:Anton-Chekov 1889.JPG",
+  "artist": "unknown; derivative work by Brücke-Osteuropa",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Anton-Chekov_1889.JPG",
+  "width": 1872,
+  "height": 2862
+ },
+ "turgenev": {
+  "title": "File:Félix Nadar 1820-1910 portraits Yvan Tourgueniev.jpg",
+  "artist": "Nadar",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:F%C3%A9lix_Nadar_1820-1910_portraits_Yvan_Tourgueniev.jpg",
+  "width": 1551,
+  "height": 2106
+ },
+ "gorky": {
+  "title": "File:Maxim Gorky LOC Restored edit1.jpg",
+  "artist": "Herman Mishkin",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Maxim_Gorky_LOC_Restored_edit1.jpg",
+  "width": 2579,
+  "height": 3756
+ },
+ "hugo2": {
+  "title": "File:Victor Hugo by Étienne Carjat 1876 - full.jpg",
+  "artist": "Étienne Carjat",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Victor_Hugo_by_%C3%89tienne_Carjat_1876_-_full.jpg",
+  "width": 2140,
+  "height": 2632
+ },
+ "balzac": {
+  "title": "File:Balzac by Bisson daguerrotype original.jpg",
+  "artist": "Louis-Auguste Bisson",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Balzac_by_Bisson_daguerrotype_original.jpg",
+  "width": 1800,
+  "height": 2168
+ },
+ "flaubert": {
+  "title": "File:Atelier Nadar - Gustave Flaubert (1821-1880), Schriftsteller (Zeno Fotografie).jpg",
+  "artist": "Atelier Nadar",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Atelier_Nadar_-_Gustave_Flaubert_(1821-1880),_Schriftsteller_(Zeno_Fotografie).jpg",
+  "width": 1256,
+  "height": 1659
+ },
+ "baudelaire": {
+  "title": "File:Étienne Carjat, Portrait of Charles Baudelaire, circa 1862.jpg",
+  "artist": "Étienne Carjat",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:%C3%89tienne_Carjat,_Portrait_of_Charles_Baudelaire,_circa_1862.jpg",
+  "width": 2851,
+  "height": 3600
+ },
+ "rousseau": {
+  "title": "File:Jean-Jacques Rousseau (painted portrait).jpg",
+  "artist": "Maurice Quentin de La Tour",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Jean-Jacques_Rousseau_(painted_portrait).jpg",
+  "width": 1448,
+  "height": 2016
+ },
+ "goethe": {
+  "title": "File:Goethe (Stieler 1828).jpg",
+  "artist": "Joseph Karl Stieler",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Goethe_(Stieler_1828).jpg",
+  "width": 1972,
+  "height": 2432
+ },
+ "bronte_sisters": {
+  "title": "File:The Brontë Sisters by Patrick Branwell Brontë restored.jpg",
+  "artist": "Branwell Brontë",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Bront%C3%AB_Sisters_by_Patrick_Branwell_Bront%C3%AB_restored.jpg",
+  "width": 2400,
+  "height": 2908
+ },
+ "charlotte_bronte": {
+  "title": "File:Charlotte Brontë by Richmond c1850 crop.jpg",
+  "artist": "",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Charlotte_Bront%C3%AB_by_Richmond_c1850_crop.jpg",
+  "width": 1894,
+  "height": 3203
+ },
+ "dickinson": {
+  "title": "File:Emily Dickinson daguerreotype (Restored).jpg",
+  "artist": "Unknown authorUnknown author",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Emily_Dickinson_daguerreotype_(Restored).jpg",
+  "width": 617,
+  "height": 765
+ },
+ "whitman": {
+  "title": "File:Walt Whitman - George Collins Cox.jpg",
+  "artist": "George Collins Cox / Adam Cuerden",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Walt_Whitman_-_George_Collins_Cox.jpg",
+  "width": 1983,
+  "height": 2456
+ },
+ "sali_wife": {
+  "title": "File:Sabahattin Ali and his wife, Aliye Ali.jpg",
+  "artist": "Unknown authorUnknown author",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Sabahattin_Ali_and_his_wife,_Aliye_Ali.jpg",
+  "width": 1605,
+  "height": 1031
  }
 }
