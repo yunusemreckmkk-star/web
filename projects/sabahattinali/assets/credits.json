@@ -1,0 +1,74 @@
+{
+ "sinop_wall": {
+  "title": "File:Sinop Castle southern wall 9165.jpg",
+  "artist": "Dosseman",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Sinop_Castle_southern_wall_9165.jpg",
+  "width": 3008,
+  "height": 2000
+ },
+ "sinop_castle": {
+  "title": "File:Sinop-Castle.jpg",
+  "artist": "Ertly",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Sinop-Castle.jpg",
+  "width": 3296,
+  "height": 2472
+ },
+ "sinop_gate": {
+  "title": "File:Sinop Prison gate 9397.jpg",
+  "artist": "Dosseman",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Sinop_Prison_gate_9397.jpg",
+  "width": 2000,
+  "height": 3008
+ },
+ "kogus": {
+  "title": "File:Sabahattin Ali'nin koğuşu.JPG",
+  "artist": "User:CharismaniacThe original uploader was Charismaniac at Turkish Wikipedia.",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Sabahattin_Ali%27nin_ko%C4%9Fu%C5%9Fu.JPG",
+  "width": 4421,
+  "height": 3072
+ },
+ "cell_doors": {
+  "title": "File:Sinop Prison cell doors 9404.jpg",
+  "artist": "Dosseman",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Sinop_Prison_cell_doors_9404.jpg",
+  "width": 3008,
+  "height": 2000
+ },
+ "bosphorus": {
+  "title": "File:Old palaces of Turkish royalty along the banks of the Bosphorus, Turkey LCCN2004672932.jpg",
+  "artist": "Underwood & Underwood, photographer",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Old_palaces_of_Turkish_royalty_along_the_banks_of_the_Bosphorus,_Turkey_LCCN2004672932.jpg",
+  "width": 4775,
+  "height": 3055
+ },
+ "taurus1973": {
+  "title": "File:Taurus 07 04 1973 Ulukışla.jpg",
+  "artist": "Volker Höhfeld",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Taurus_07_04_1973_Uluk%C4%B1%C5%9Fla.jpg",
+  "width": 2656,
+  "height": 1775
+ },
+ "taurus_snow": {
+  "title": "File:Taurus mountains - Toros Dağları 08.jpg",
+  "artist": "Zeynel Cebeci",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Taurus_mountains_-_Toros_Da%C4%9Flar%C4%B1_08.jpg",
+  "width": 5472,
+  "height": 3648
+ },
+ "portrait": {
+  "title": "File:Sabahattin Ali, date and location unknown.jpg",
+  "artist": "Unknown authorUnknown author",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Sabahattin_Ali,_date_and_location_unknown.jpg",
+  "width": 1150,
+  "height": 807
+ }
+}
