@@ -126,10 +126,10 @@ def clean_clip(mp3, words):
 def stanza_clips(lines, check=True, v=None):
     """Pick the first cut of the stanza whose clips all read as Turkish."""
     best = None
-    for k, v in enumerate(variants(lines)):
+    for k, cut in enumerate(variants(lines)):
         clips = []
         ok = True
-        for text, idx in v:
+        for text, idx in cut:
             mp3, words = synth_text(text, v)
             good = clean_clip(mp3, words) if check else True
             clips.append({"text": text, "lines": idx, "mp3": mp3, "words": words, "clean": good})
