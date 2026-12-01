@@ -57,7 +57,7 @@ L("Ama anlatılanlara göre o, yoksul köylülere suyu geceleri gizlice nasıl a
 V("adana_taskopru", "in", focus=(0.5, 0.5))
 CAP("Adana Halkevi · 1942")
 L("1942'de Adana Halkevi'nin Ramazanoğlu kütüphanesinde memur olarak işe giriyor ve raflardaki kitapları tek tek okuyor.")
-L("Balzac'ı, Dostoyevski'yi, Gogol'ü, Çehov'u bu yıllarda tanıyor.")
+L("Bu yıllarda Balzac, Dostoyevski, Gogol ve Çehov gibi büyük yazarları tanıyor.")
 L("Alexandre Dumas'nın Kamelyalı Kadın'ını defalarca okuyor. Romanlarının sürükleyici olmasını bir ilke haline getirdiğini söyleyecek.")
 MUSIC("rise")
 V("abidin", "in", focus=(0.5, 0.3))
