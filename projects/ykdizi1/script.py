@@ -69,6 +69,9 @@ Q("Yalnız türkü söylerken kekemeliğim geçiyordu. Hiç kekelemiyordum. Kita
   "Yaşar Kemal", voice="author")
 L("Köy köy dolaşan halk ozanlarını dinliyor. Duyduğu destanları ezberliyor ve kendisi de söylemeye başlıyor.")
 L("Köroğlu'nun destanlarıyla, Karacaoğlan'ın şiirleriyle büyüyor. Yıllar sonra dilinde en çok Karacaoğlan'ın etkisinde kaldığını söyleyecek.")
+L("Çıkardığı türküler, Âşık Kemal adıyla çevre köylere yayılıyor.")
+Q("Bir gün köye Toroslardan iki gözden de yoksun Âşık Ali geldi. Onunla bir gece sabaha kadar çakıştık… 'Sen bu yaşta bu kadarsan sonunda Karacaoğlan gibi olacaksın' dedi.",
+  "Yaşar Kemal", voice="author")
 L("Okula başladığında, yaşlı halk şairleriyle atışabilecek kadar ustalaşmış.")
 Q("Okulda, düğünlerde, bayramlarda beni hep Âşık Mecit'le atıştırırlardı. Âşık Mecit'le, Kadirli'de bir kahvede bir gece sabaha kadar atıştığımı şimdi iyice anımsıyorum.",
   "Yaşar Kemal", voice="author")
@@ -90,10 +93,18 @@ V("cukurova1974", "right")
 L("Kemal sekiz yaşındayken köye bir çerçi geliyor. Kadınların borçlarını bir deftere yazıyor.")
 L("Kemal o işaretlerin ne olduğunu soruyor. Bunun yazı olduğunu öğrenince, söylediği türküleri de böyle saklayabileceğini düşünüyor.")
 L("Ama köyde okul yok. Dokuz yaşında komşu Burhanlı köyünün okuluna gidiyor ve okuma yazmayı üç ayda öğreniyor.")
-V("adana_ulucami", "in", focus=(0.5, 0.4))
-CAP("Adana · 1930'lar")
+Q("Ben, dedim, okumaya geldim. Olur, dedi öğretmen. Ama senin ayakkabın, kafa kâğıdın var mı? Yok. Kalem defter? O da yok…",
+  "Yaşar Kemal", voice="author")
+V("kadirli_village", "in", focus=(0.5, 0.5))
+CAP("Kadirli")
 L("Okumak artık onun için bir tutku. Beşinci sınıfta ilk romanını okuyor: Fransız yazar Alphonse Daudet'nin bir romanı.")
 L("Ardından halk hikâyesi Kerem ile Aslı'yı okuyor.")
+L("Aynı yıl büyük bir acı yaşıyor: saz derslerini aldığı sınıf arkadaşı Âşık Mecit ölüyor.")
+Q("Babamın ölümünden sonra en büyük acımla karşılaştım.", "Yaşar Kemal", voice="author")
+V("adana_ulucami", "in", focus=(0.5, 0.4))
+CAP("Adana · 1930'lar")
+L("İlkokulu bitirince ortaokula gitmek istiyor. Öğretmeni onun için kasabanın zenginlerinden para topluyor ama Kemal bunu kabul etmiyor.")
+L("Elindeki tosunu satıp Adana'ya gidiyor. Belçikalıların kurduğu bir çırçır fabrikasında çalışıyor; kalacak yeri olmadığı için de fabrikaya yerleşiyor.")
 L("Ortaokulda bir sınavı kazanıp yatılı okumaya başlıyor. Ama üç ay okula gitmeyince yatılılık hakkını kaybediyor.")
 L("Son sınıfta okulu bırakıp çalışmaya başlıyor.")
 MUSIC("rise")
@@ -166,7 +177,7 @@ YOUTUBE = {
 }
 
 SHORTS = [
-    {"id": "turku_ve_kekemelik", "lines": (22, 25), "hook": "Türkü söylerken *hiç kekelemiyordu*",
+    {"id": "turku_ve_kekemelik", "lines": (21, 27), "hook": "Türkü söylerken *hiç kekelemiyordu*",
      "title": "Yaşar Kemal türkü söylerken hiç kekelemiyordu 🎶 | Mini dizi, Bölüm 1",
      "desc": "Babasının ölümünden sonra kekeme olan çocuk, sesini türkülerde buldu.",
      "tags": ["#YaşarKemal", "#edebiyat", "#türkü", "#minidizi"]},

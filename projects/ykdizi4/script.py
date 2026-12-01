@@ -29,6 +29,10 @@ L("1970'lerde Yaşar Kemal, Anadolu'nun efsanelerine dönüyor.")
 L("Ağrıdağı Efsanesi'nde bir halk destanını yeniden anlatıyor. Binboğalar Efsanesi'nde ise yerleşik hayata zorlanan göçebe Yörüklerin dramını yazıyor.")
 V("yoruk_caravan", "left")
 L("Demirciler Çarşısı Cinayeti ve Yusufçuk Yusuf ile Çukurova'nın ağalarını anlatan yeni bir seriye başlıyor.")
+L("Serinin iki kitabı da aynı cümleyle açılıyor:")
+Q("O iyi insanlar, o güzel atlara bindiler, çekip gittiler.", "Yaşar Kemal", voice="author")
+V("anavarza_castle", "in", focus=(0.5, 0.5))
+L("Üçlemenin son kitabı olması planlanan Anavarza ise hiç yayımlanmıyor.")
 L("Demirciler Çarşısı Cinayeti, 1974'te Madaralı Roman Ödülü'nü kazanıyor.")
 MUSIC("triumph")
 V("stockholm", "in", focus=(0.5, 0.5))
@@ -42,12 +46,17 @@ V("goteborg", "in", focus=(0.5, 0.5))
 CAP("İsveç · 1970'lerin sonu")
 L("1970'lerin sonunda Türkiye'de siyasi cinayetler artınca bir süre İsveç'e gidiyor ve orada yaklaşık iki yıl yaşıyor.")
 L("Teneke romanından uyarlanan oyun, Göteborg'da neredeyse bir yıl sahnede kalıyor.")
+L("1978'de Paris'te yeni bir romana başlıyor. İsveç'e gidince, yazdığı kırk sayfayı yırtıyor ve romanı yeniden yazıyor.")
+V("van_nomads", "right")
+L("Bu roman, 1980'de çıkan Yağmurcuk Kuşu. Birinci Dünya Savaşı'nda Van'dan Adana'ya göç eden bir ailenin hikâyesini anlatıyor.")
+L("Kimsecik üçlemesinin ilk kitabı olan bu roman, yazarın kendi hayat hikâyesi olarak görülüyor.")
 MUSIC("love")
 V("fishing_boats", "right")
 CAP("İstanbul")
 L("1978'de İstanbul'un balıkçılarını anlatan Deniz Küstü yayımlanıyor.")
 L("Aynı yıl çıkan Kuşlar da Gitti'de ise İstanbul'da kuş tutup satan çocukların hikâyesini anlatıyor.")
 L("Bazı romanları filme de çekiliyor. Yılanı Öldürseler 1981'de, Yer Demir Gök Bakır 1987'de beyaz perdeye geliyor.")
+L("Zamanla sekiz eseri tiyatro sahnesine, on iki eseri sinemaya uyarlanacak.")
 
 # ---------------------------------------------------------------- BÖLÜM II
 CH("II", "Kalemin Bedeli", "1984 – 1997")
@@ -58,6 +67,7 @@ L("1984'te Fransa onu Légion d'honneur nişanının komutanlık rütbesiyle onu
 V("ustinov", "in", focus=(0.5, 0.3))
 L("Aynı yıl İnce Memed'in üçüncü cildi çıkıyor. Ünlü oyuncu Peter Ustinov da romanı sinemaya uyarlıyor.")
 L("1987'de dördüncü cilt yayımlanıyor ve İnce Memed'in hikâyesi otuz iki yıl sonra tamamlanıyor.")
+L("Başta beş cilt olarak tasarlanan seri, dört ciltte tamamlanıyor.")
 L("1989'da, darbeden sonra kapanan Türk PEN Kulübü'nü yeniden açıyor ve başkanı oluyor.")
 L("Aynı yıl Fransa'nın Sanat ve Edebiyat Nişanı'nı alıyor. 1991'de Strazburg Üniversitesi ona fahri doktora veriyor.")
 MUSIC("dark")
@@ -90,6 +100,7 @@ CAP("Marmara Denizi")
 L("Ömrünün son yıllarını, Marmara'da bir adada geçen Bir Ada Hikâyesi adlı dört ciltlik romanına veriyor.")
 L("Dizinin son cildi Çıplak Deniz Çıplak Ada, 2012'de yayımlanıyor. Yaşar Kemal o sırada neredeyse doksan yaşında.")
 L("2010'da şiirlerini Bugünlere Bahar İndi adıyla topluyor. 2013'te son romanı Tek Kanatlı Bir Kuş çıkıyor.")
+L("Aslında 1969'da yazdığı bu romanı, ancak kırk dört yıl sonra yayımlamaya karar veriyor.")
 L("2008'de Cumhurbaşkanlığı Kültür ve Sanat Büyük Ödülü'nü alıyor; 2009'da da Çukurova Üniversitesi ona fahri doktora veriyor.")
 L("2011'de Fransa, onu Légion d'honneur nişanının büyük subay rütbesine yükseltiyor.")
 MUSIC("death")
@@ -155,7 +166,7 @@ YOUTUBE = {
 }
 
 SHORTS = [
-    {"id": "nobel", "lines": (9, 11), "hook": "\"Ölene kadar da *aday* olacağım\"",
+    {"id": "nobel", "lines": (12, 14), "hook": "\"Ölene kadar da *aday* olacağım\"",
      "title": "Nobel'e aday gösterilen ilk Türk yazar: \"Ölene kadar da aday olacağım\" 🏅 | Yaşar Kemal",
      "desc": "1973'te aday gösterildi, 1974'te son beş aday arasına girdi.",
      "tags": ["#YaşarKemal", "#Nobel", "#edebiyat", "#minidizi"]},

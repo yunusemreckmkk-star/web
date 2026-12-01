@@ -29,16 +29,35 @@ CH("I", "Yaşar Kemal Doğuyor", "1951 – 1955")
 MUSIC("adventure")
 V("galata1950", "up")
 CAP("İstanbul · 1951")
-L("1951'de İstanbul'a geliyor ve Cumhuriyet gazetesinde çalışmaya başlıyor.")
-L("Gazetede yazılarını yeni bir adla imzalıyor: Yaşar Kemal.")
+L("Bu yolculuktan birkaç ay önce, İstanbul'da parasız bir genç. Bebek öyküsünü, Arif Dino aracılığıyla Cumhuriyet gazetesinin sahibi Nadir Nadi'ye ulaştırmış.")
+L("Nadir Nadi'nin ona bir mektup yazacağını öğreniyor. Mektup, Maya Galerisi'ne gelecek.")
+L("Kemal haftada bir iki kez galeriye uğruyor. Orada Sait Faik ve Sabahattin Eyüboğlu gibi isimlerle tanışıyor.")
+Q("Nadir Beyden gelen mektubu elime alınca neredeyse sevincimden uçacaktım.", "Yaşar Kemal", voice="author")
+V("karakoy", "left")
+L("Nadir Nadi, onu görüşmek için gazeteye davet ediyor. Ama kapıdaki görevli kötü haberi veriyor: Nadir Bey Avrupa'ya gitmiş.")
+L("Sonraki gidişlerinde de kapıdan çevriliyor. Sonunda nedenini anlıyor: üstü başı yüzünden içeri alınmıyor.")
+L("Gazetenin karşısındaki bir dükkândan Nadir Nadi'yi telefonla arıyor ve olanları anlatıyor.")
+L("Nadir Nadi ona çok güzel bir dili olduğunu söylüyor. Bebek gazetede tefrika edilecek; üstelik ona röportaj yazarlığı teklif ediliyor.")
+L("İlk görev yeri: Diyarbakır.")
+V("abidin", "in", focus=(0.5, 0.3))
+CAP("Abidin Dino")
+L("Yola çıkmadan önce Ankara'ya, Abidin Dino'nun yanına gidiyor. Dino'nun tavsiyesiyle yazılarını yeni bir adla imzalamaya karar veriyor: Yaşar Kemal.")
+V("diyarbakir", "right")
+CAP("Diyarbakır · 1951")
+L("Diyarbakır'da tarihi surların çevresini geziyor. Dört sayfalık röportajını dört günde bitirip gazeteye yolluyor.")
+V("van_castle", "in", focus=(0.5, 0.5))
+CAP("Van")
+L("Diyarbakır'dan sonra Van'a gidiyor. Röportajlarının yayımlanıp yayımlanmadığını bile bilmiyor.")
+L("Van'da bindiği bir vapurda, bir yüzbaşının elindeki Cumhuriyet gazetesini istiyor. Röportajları Anadolu Notları başlığıyla yayımlanmış.")
+L("İstanbul'a döndüğünde röportajlarının ses getirdiğini, artık birçok kişinin onu tanıdığını görüyor.")
 V("typewriter", "in", focus=(0.5, 0.5))
 SFX("pen", gain=0.5)
 L("Gazete için röportajlar hazırlıyor. Anadolu'yu köy köy dolaşıyor; yoksulluğu, kuraklığı ve unutulmuş insanları anlatıyor.")
 L("Yanan Ormanlarda Elli Gün, Çukurova Yana Yana, Dünyanın En Büyük Çiftliğinde Yedi Gün… Bu röportajlar okurları derinden etkiliyor.")
 V("peribacalari", "in", focus=(0.5, 0.5))
 L("Dünyanın En Büyük Çiftliğinde Yedi Gün ile 1955'te Gazeteciler Cemiyeti'nin ödülünü kazanıyor. Kapadokya'yı anlattığı Peri Bacaları da bu yılların ürünü.")
-L("1952'de ilk öykü kitabı Sarı Sıcak yayımlanıyor. İçindeki Bebek öyküsü de daha önce bu gazetede tefrika edilmiş.")
 L("Gazetedeki yazılarını yıllar sonra Taş Çatlasa ve Baldaki Tuz adlı kitaplarda toplayacak.")
+L("1952'de ilk öykü kitabı Sarı Sıcak yayımlanıyor. İçindeki Bebek öyküsü de daha önce bu gazetede tefrika edilmiş.")
 MUSIC("love")
 V("karakoy", "right")
 L("Aynı yıl hayatının kadınıyla evleniyor: Thilda Serrero.")
@@ -55,6 +74,7 @@ V("taurus_tufanbeyli", "right")
 CAP("Toroslar")
 L("Yaşar Kemal bir romana 1947'de başlamış ama yarım bırakmış.")
 L("Bu romanı yazmasının nedeni, eşkıya olan amcasının oğlunun dağda vurulması.")
+L("Bir ayrıntı daha: Bu hikâye önce bir film senaryosu olarak kaleme alınıyor. Senaryoyu isteyenlerle anlaşamayınca Yaşar Kemal onu roman olarak yazıyor.")
 L("1953 ve 1954'te romanı sonunda bitiriyor. Roman, Cumhuriyet gazetesinde tefrika ediliyor.")
 MUSIC("triumph")
 V("taurus1973", "in", focus=(0.5, 0.5))
@@ -66,6 +86,7 @@ L("Ama sıradan bir eşkıya değil. Ağaların zulmüne karşı yoksul köylül
 L("Romandaki pek çok hikâye, Yaşar Kemal'in çocukluğunda dinlediklerinden geliyor. Ünlü Çakırdikeni hikâyesini ona Kadirli'den Remzi Bey anlatmış.")
 V("taurus_clouds", "left")
 L("1955'te İnce Memed kitap olarak yayımlanıyor ve büyük bir olay oluyor. 1956'da Varlık Roman Armağanı'nı kazanıyor.")
+L("İlk çevirisi 1957'de Bulgarca yapılıyor. 1959'da ise Nâzım Hikmet onu Rusçaya çeviriyor.")
 L("Roman, İngilizcede Memed, My Hawk adıyla yayımlanıyor ve Yaşar Kemal'e uluslararası bir ün kazandırıyor.")
 L("İnce Memed'i bitirdikten sadece bir ay sonra yeni bir romana başlıyor: Teneke. Çukurova'nın çeltik ağalarını anlatan bu roman da 1955'te çıkıyor.")
 Q("İki romanı arka arkaya okursak, o romanları ayrı ayrı yazarların yazdığını sanırız.", "Yaşar Kemal", voice="author")
@@ -120,9 +141,10 @@ THUMB = {"image": "wax", "crop": (0.0, 0.03, 0.6), "line1": "YAŞAR KEMAL",
 YOUTUBE = {
     "title": "Yaşar Kemal | Bölüm 3: İnce Memed (Mini Dizi)",
     "intro": [
-        "Akdamar Kilisesi'nin yıkımını durdurmaya yardım eden genç gazeteci, İstanbul'da yeni bir isim aldı: "
-        "Yaşar Kemal. Mini dizinin üçüncü bölümünde Cumhuriyet gazetesindeki röportajları, Thilda ile evliliği, "
-        "İnce Memed'in doğuşunu ve Dağın Öte Yüzü üçlemesini anlatıyoruz.",
+        "Nadir Nadi'nin bir mektubu hayatını değiştirdi: Cumhuriyet gazetesine röportaj yazarı olarak giren genç Kemal, "
+        "Abidin Dino'nun tavsiyesiyle yeni bir isim aldı: Yaşar Kemal. Mini dizinin üçüncü bölümünde Anadolu röportajlarını, "
+        "Akdamar Kilisesi'nin yıkımını durdurmaya yardım edişini, Thilda ile evliliğini, İnce Memed'in doğuşunu ve "
+        "Dağın Öte Yüzü üçlemesini anlatıyoruz.",
         "Bölümler: 1 Kekeme Çocuk · 2 Ağıtların Peşinde · 3 İnce Memed · 4 Ölene Kadar Aday.",
         "Not: Yaşar Kemal'in özgür lisanslı bir fotoğrafı bulunmadığından, yüzü Yılmaz Büyükerşen Balmumu Heykeller "
         "Müzesi'ndeki heykeliyle gösterilmiştir (fotoğrafta arka plandaki kitap kapakları kaldırılmıştır).",
@@ -139,8 +161,8 @@ YOUTUBE = {
 }
 
 SHORTS = [
-    {"id": "akdamar", "lines": (0, 4), "hook": "Akdamar Kilisesi'nin yıkımını *durdurdu*",
+    {"id": "akdamar", "lines": (0, 5), "hook": "Bin yıllık kilisenin *yıkımını* durdurmaya yardım etti",
      "title": "Yaşar Kemal, Akdamar Kilisesi'nin yıkılmasını durdurmaya yardım etti ⛪ | Bölüm 3",
-     "desc": "1951'de Van Gölü'nde gördüğü manzara karşısında harekete geçen genç gazeteci.",
+     "desc": "1951'de Van Gölü'nde gördüğü manzara karşısında harekete geçen genç yazar.",
      "tags": ["#YaşarKemal", "#Akdamar", "#tarih", "#minidizi"]},
 ]

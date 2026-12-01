@@ -398,5 +398,21 @@
   "source": "https://commons.wikimedia.org/wiki/File:Historisk_Museum_Oslo_Norway_FRIDTJOF_NANSEN%27S_Medals_and_Decorations._LEGION_OF_HONOUR_(Ordre_national_de_la_L%C3%A9gion_d%27honneur)_Commander_(commandeur)_1897_(2021-11-11)_IMG_6556.jpg",
   "width": 3024,
   "height": 4032
+ },
+ "topkapi": {
+  "title": "File:Bab-ı Hümayun (3).jpg",
+  "artist": "Canercangul",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Bab-%C4%B1_H%C3%BCmayun_(3).jpg",
+  "width": 2400,
+  "height": 1600
+ },
+ "diyarbakir": {
+  "title": "File:Diyarbakır old walls 2559.jpg",
+  "artist": "Dosseman",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Diyarbak%C4%B1r_old_walls_2559.jpg",
+  "width": 3008,
+  "height": 2000
  }
 }
