@@ -44,9 +44,13 @@ L("Göç yolunda Sadık Efendi ölmek üzere olan bir çocuk buluyor. Onu yanın
 V("hemite_castle2", "in", focus=(0.5, 0.5))
 CAP("Hemite · Osmaniye")
 L("Sonunda Ceyhan Nehri'nin kıyısındaki Hemite köyüne yerleşiyorlar. Altmış hanelik bir Türkmen köyü burası.")
-L("Köyde Kürtçe konuşan tek aile onlar. Evde Kürtçe, köyde Türkçe konuşuluyor.")
+L("Köyde Kürtçe konuşan tek aile onlar.")
+Q("Köyde bizimkilerden başka Kürtçe konuşan hiç kimse yoktu. Ben kendimi bildiğimde Kürtçe sadece bizim evin içinde konuşuluyordu.",
+  "Yaşar Kemal", voice="author")
 V("ceyhan_gokcedam2", "left")
-L("Kemal 1923'te bu köyde doğuyor. Annesi Nigâr Hanım o sırada on yedi yaşında, babası ise elli yaşını geçmiş.")
+L("Kemal 1923'te bu köyde doğuyor. Annesinin adı Nigâr.")
+Q("Ben doğduğumda babam çok yaşlı, belki elli yaşın üstündeydi, anam da çok gençti. On yedi yaşında.",
+  "Yaşar Kemal", voice="author")
 L("Nüfus kâğıdında doğum yılı 1926 yazıyor. Kendisi ise köylülerin yayladan döndüğü bir sonbahar günü doğduğunu anlatacak.")
 
 # ---------------------------------------------------------------- BÖLÜM II
@@ -56,15 +60,22 @@ V("kadirli_village", "right")
 L("Kemal üç buçuk yaşındayken bir kurban kesimi sırasında kayan bir bıçak sağ gözüne saplanıyor. Sağ gözü bir daha hiç görmeyecek.")
 L("Bir yıl sonra da babası camide öldürülüyor.")
 L("Babası öldükten sonra aile bir anda köyün en yoksul ailelerinden biri oluyor. Annesi bir süre sonra Kemal'in amcası Tahir Efendi ile evleniyor.")
+L("Bir zamanlar varlıklı olan aile artık yoksul. Kemal, yoksulluğun ne demek olduğunu çok küçük yaşta öğreniyor.")
 L("Kemal ise kekelemeye başlıyor. Bir cümleyi bitirmek bile ona çok zor geliyor.")
 MUSIC("yayla")
 V("kadirli_highland", "in", focus=(0.5, 0.5))
-L("Ama tuhaf bir şey oluyor. Türkü söylediğinde kekemeliği tamamen kayboluyor.")
+L("Ama tuhaf bir şey oluyor.")
+Q("Yalnız türkü söylerken kekemeliğim geçiyordu. Hiç kekelemiyordum. Kitap okurken de, okur yazar olduktan sonra, hiç kekelemedim.",
+  "Yaşar Kemal", voice="author")
 L("Köy köy dolaşan halk ozanlarını dinliyor. Duyduğu destanları ezberliyor ve kendisi de söylemeye başlıyor.")
+L("Köroğlu'nun destanlarıyla, Karacaoğlan'ın şiirleriyle büyüyor. Yıllar sonra dilinde en çok Karacaoğlan'ın etkisinde kaldığını söyleyecek.")
 L("Okula başladığında, yaşlı halk şairleriyle atışabilecek kadar ustalaşmış.")
-L("Bir gece Kadirli'de bir kahvede, Âşık Mecit'le sabaha kadar atışıyor.")
+Q("Okulda, düğünlerde, bayramlarda beni hep Âşık Mecit'le atıştırırlardı. Âşık Mecit'le, Kadirli'de bir kahvede bir gece sabaha kadar atıştığımı şimdi iyice anımsıyorum.",
+  "Yaşar Kemal", voice="author")
 V("taurus_karaisali", "right")
 L("Ama annesi buna karşı. Tek oğlunun bir âşık olup diyar diyar dolaşmasından, onu kaybetmekten korkuyor.")
+Q("Anam âşık olacağım da diyar diyar dolaşacağım diye saza, âşıklığa düşman olmuştu. Onun tek çocuğuydum ve gözünden ayırmıyordu beni.",
+  "Yaşar Kemal", voice="author")
 L("Bir gün, babasını yıllarca koruyan bir eşkıyanın öldürüldüğü haberi geliyor. Kemal o gece sabaha kadar bir ağıt yakıyor.")
 L("Annesi o ağıtı dinliyor ve çok beğeniyor. Yaşar Kemal'in deyişiyle, artık annesini de yenmiştir.")
 V("taurus_tufanbeyli", "in", focus=(0.5, 0.5))
