@@ -44,6 +44,8 @@ VOICES = {
     "narrator_slow": _v(NARRATOR, "-12%", "-4Hz"),
     "letter":        _v(NARRATOR, "-13%", "-5Hz"),
     "anna":          _v(SECOND, "-10%", "-1Hz"),
+    # the author's own words (Q beats with voice="author"): a native Turkish voice, so quotes never drift
+    "author":        _v(cfg("AUTHOR_VOICE", "tr-TR-AhmetNeural"), "-8%", "-3Hz"),
 }
 
 

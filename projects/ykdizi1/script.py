@@ -20,7 +20,7 @@ L("Birden içeri biri giriyor. Bu, Sadık Efendi'nin yıllar önce ölümden kur
 L("Elinde bir hançer var.")
 L("Küçük Kemal, babasının namazın ortasında hançerlenişini kendi gözleriyle görüyor.")
 Q("Ben babamın camide, o, namaz kılarken yanındaydım… Ardından da kekeme oldum ve on iki yaşıma kadar zor konuştum.",
-  "Yaşar Kemal")
+  "Yaşar Kemal", voice="author")
 MUSIC("reveal")
 V("wax", "in", focus=(0.42, 0.25))
 L("O kekeme çocuk büyüyünce bütün bir halkın sesi olacak.")
@@ -94,7 +94,7 @@ CAP("1939")
 L("1939'da, henüz on altı yaşındayken, Seyhan adlı ilk şiiri bir dergide yayımlanıyor.")
 V("quixote", "in", focus=(0.5, 0.4))
 L("On yedi yaşında ise hayatını değiştiren bir kitapla karşılaşıyor: Cervantes'in Don Kişot'u.")
-Q("Don Kişot'u okuyunca yeni bir dünya buldum. Günlerce etkisinde kaldım.", "Yaşar Kemal")
+Q("Don Kişot'u okuyunca yeni bir dünya buldum. Günlerce etkisinde kaldım.", "Yaşar Kemal", voice="author")
 V("taurus_clouds", "right")
 L("Okulu bırakan bu genç, şimdi elinde bir defterle Çukurova'nın köylerine doğru yola çıkıyor.")
 

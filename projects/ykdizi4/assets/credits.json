@@ -318,5 +318,85 @@
   "source": "https://commons.wikimedia.org/wiki/File:General_view_of_Zincirlikuyu_Cemetery.jpg",
   "width": 6016,
   "height": 4000
+ },
+ "van_castle": {
+  "title": "File:Van castle, Turkey.jpg",
+  "artist": "Alexandros.Papadopoulos from flickr.com",
+  "license": "CC BY-SA 2.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Van_castle,_Turkey.jpg",
+  "width": 3648,
+  "height": 2736
+ },
+ "quixote": {
+  "title": "File:Don Quixote and Sancho Panza by Gustave Dore (92687408).jpg",
+  "artist": "Gustave Doré",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Don_Quixote_and_Sancho_Panza_by_Gustave_Dore_(92687408).jpg",
+  "width": 1348,
+  "height": 1364
+ },
+ "kozan_castle": {
+  "title": "File:Kozan Kalesi 02.JPG",
+  "artist": "Zeynel Cebeci",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Kozan_Kalesi_02.JPG",
+  "width": 2250,
+  "height": 1459
+ },
+ "kayseri": {
+  "title": "File:Fortress of Kayseri 01.jpg",
+  "artist": "Bernard Gagnon",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Fortress_of_Kayseri_01.jpg",
+  "width": 4267,
+  "height": 2805
+ },
+ "akdamar": {
+  "title": "File:Akdamar Monastery (i.e., Sourp Khatch, Church of the Holy Cross) in Van LCCN2002697894.jpg",
+  "artist": "Miscellaneous Items in High Demand, PPOC, Library of Congress",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Akdamar_Monastery_(i.e.,_Sourp_Khatch,_Church_of_the_Holy_Cross)_in_Van_LCCN2002697894.jpg",
+  "width": 5945,
+  "height": 4760
+ },
+ "akdamar2": {
+  "title": "File:Lake Van and cathedral of the Holy Cross.jpg",
+  "artist": "Armenak Margarian",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Lake_Van_and_cathedral_of_the_Holy_Cross.jpg",
+  "width": 4949,
+  "height": 3299
+ },
+ "peribacalari": {
+  "title": "File:Göreme Valley in Cappadocia edit1.jpg",
+  "artist": "Brocken Inaglory",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:G%C3%B6reme_Valley_in_Cappadocia_edit1.jpg",
+  "width": 2200,
+  "height": 1371
+ },
+ "stockholm": {
+  "title": "File:Börshuset January 2015.jpg",
+  "artist": "Arild Vågen",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:B%C3%B6rshuset_January_2015.jpg",
+  "width": 4484,
+  "height": 2993
+ },
+ "goteborg": {
+  "title": "File:Stadsteatern.jpg",
+  "artist": "EVL, Erik of Gothenburg",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Stadsteatern.jpg",
+  "width": 2553,
+  "height": 1405
+ },
+ "legion": {
+  "title": "File:Historisk Museum Oslo Norway FRIDTJOF NANSEN'S Medals and Decorations. LEGION OF HONOUR (Ordre national de la Légion d'honneur) Commander (commandeur) 1897 (2021-11-11) IMG 6556.jpg",
+  "artist": "Wolfmann",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Historisk_Museum_Oslo_Norway_FRIDTJOF_NANSEN%27S_Medals_and_Decorations._LEGION_OF_HONOUR_(Ordre_national_de_la_L%C3%A9gion_d%27honneur)_Commander_(commandeur)_1897_(2021-11-11)_IMG_6556.jpg",
+  "width": 3024,
+  "height": 4032
  }
 }

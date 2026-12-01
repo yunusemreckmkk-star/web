@@ -63,7 +63,7 @@ L("Romandaki pek çok hikâye, Yaşar Kemal'in çocukluğunda dinlediklerinden g
 V("taurus_clouds", "left")
 L("1955'te İnce Memed kitap olarak yayımlanıyor ve büyük bir olay oluyor. 1956'da Varlık Roman Armağanı'nı kazanıyor.")
 L("İnce Memed'i bitirdikten sadece bir ay sonra yeni bir romana başlıyor: Teneke. Çukurova'nın çeltik ağalarını anlatan bu roman da 1955'te çıkıyor.")
-Q("İki romanı arka arkaya okursak, o romanları ayrı ayrı yazarların yazdığını sanırız.", "Yaşar Kemal")
+Q("İki romanı arka arkaya okursak, o romanları ayrı ayrı yazarların yazdığını sanırız.", "Yaşar Kemal", voice="author")
 COUNTER("40+ DİL")
 L("İnce Memed zamanla kırktan fazla dile çevriliyor. 2017'de yüz kişilik bir jüri, onu Türk edebiyatının en iyi romanı seçiyor.")
 
