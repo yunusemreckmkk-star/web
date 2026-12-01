@@ -86,7 +86,7 @@ CAP("Kozan Cezaevi · 1950")
 L("1950'de komünizm propagandası suçlamasıyla tutuklanıyor ve Kozan Cezaevi'ne gönderiliyor.")
 L("Bir yıl sonra, 1951'de serbest bırakılıyor.")
 V("misis_bridge", "in", focus=(0.5, 0.5))
-L("Hapisten çıktığında Çukurova ona dar gelmeye başlamış. Artık yazmak, sesini daha geniş bir dünyaya duyurmak istiyor.")
+L("Hapisten çıktığında Çukurova ona dar geliyor. Artık yazmak, sesini daha geniş bir dünyaya duyurmak istiyor.")
 
 # ---------------------------------------------------------------- KAPANIŞ
 MUSIC("tension")
