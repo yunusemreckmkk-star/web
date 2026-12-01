@@ -4,6 +4,7 @@ Kullanım:
     python3 make_shorts.py                # tüm videolar
     python3 make_shorts.py anlatamiyorum  # tek video
     python3 make_shorts.py --preview      # sadece önizleme kareleri (PNG)
+    python3 make_shorts.py --set=alintilar  # alintilar.py içindeki seti üret
 """
 import math
 import subprocess
@@ -14,13 +15,17 @@ from pathlib import Path
 import numpy as np
 from PIL import Image, ImageChops, ImageDraw, ImageFilter, ImageFont
 
+import importlib
+
 import synth
-from videos import VIDEOS
+
+SET = next((a.split("=", 1)[1] for a in sys.argv[1:] if a.startswith("--set=")), "videos")
+VIDEOS = importlib.import_module(SET).VIDEOS
 
 W, H, FPS = 1080, 1920, 30
 ROOT = Path(__file__).parent
 FONT_DIR = ROOT / "fonts"
-OUT = ROOT / "output"
+OUT = ROOT / "output" / ("" if SET == "videos" else SET)
 TEXT_CENTER_Y = 860       # Shorts arayüzünün altta kapladığı alanın üstünde kal
 MAX_TEXT_W = 800
 
@@ -153,17 +158,17 @@ def author_el(theme, author, work, y, t_in, t_end):
     return El(canvas, (W - w) / 2, y - pa, t_in, 1.2, dy=14, t_out=t_end, fade_out=0.9)
 
 
-def fit_font(theme, lines, start, stop=38):
+def fit_font(theme, lines, start, stop=38, max_w=MAX_TEXT_W):
     for size in range(start, stop - 1, -2):
         f = font(theme["font"], size, theme.get("weight", 400))
-        if all(f.getlength(plain(l)) <= MAX_TEXT_W for l in lines):
+        if all(f.getlength(plain(l)) <= max_w for l in lines):
             return f, size
     return font(theme["font"], stop, theme.get("weight", 400)), stop
 
 
 def build_poem(v, theme):
     stanzas = v["stanzas"]
-    f, size = fit_font(theme, [l for st in stanzas for l in st], v.get("size", 64))
+    f, size = fit_font(theme, [l for st in stanzas for l in st], v.get("size", 64), max_w=v.get("max_w", MAX_TEXT_W))
     lh = int(size * 1.52)
     max_h = max(len(st) for st in stanzas) * lh
     shadow = theme["shadow"]
@@ -509,7 +514,31 @@ class WhiteNightBG:
         return f
 
 
-BACKGROUNDS = {"rain": RainBG, "paper": PaperBG, "gold": GoldBG, "whitenight": WhiteNightBG}
+class PageBG:
+    """Tek, sabit görsel: kitap sayfası (cilt gölgesi + sayfa kenarları)."""
+
+    def __init__(self, dur, rng):
+        paper = PaperBG(dur, rng)
+        tw, th = paper.tex.size
+        img = paper.tex.crop(((tw - W) // 2, (th - H) // 2, (tw - W) // 2 + W, (th - H) // 2 + H))
+        img = ImageChops.add(img.convert("RGB"), paper.light).convert("RGBA")
+        xs = np.arange(W, dtype=np.float32)
+        spine = np.clip(1 - xs / 170, 0, 1) ** 2.2 * 120 + np.clip(1 - xs / 26, 0, 1) * 60
+        sh = np.zeros((H, W, 4), np.uint8)
+        sh[..., :3] = (60, 40, 22)
+        sh[..., 3] = np.clip(spine, 0, 255).astype(np.uint8)[None, :]
+        img.alpha_composite(Image.fromarray(sh, "RGBA"))
+        d = ImageDraw.Draw(img)
+        for k in range(7):  # sağ kenarda üst üste sayfa çizgileri
+            x = W - 6 - k * 5
+            d.line([(x, 0), (x, H)], fill=(150, 120, 85, 70 - k * 8), width=1)
+        self.img = img
+
+    def render(self, t, frame_idx):
+        return self.img.copy()
+
+
+BACKGROUNDS = {"rain": RainBG, "paper": PaperBG, "gold": GoldBG, "whitenight": WhiteNightBG, "page": PageBG}
 
 THEMES = {
     "rain": dict(font="lora", weight=420, text=(238, 242, 250), accent=(150, 196, 255), muted=(170, 186, 210),
@@ -524,6 +553,9 @@ THEMES = {
     "whitenight": dict(font="cormorant-i", weight=600, text=(255, 251, 255), accent=(255, 178, 198), muted=(236, 220, 238),
                        author_font="cormorant-i", author_weight=700, work_font="lora-i", shadow=((20, 10, 40), 12, 0.75),
                        vignette=0.4, grain=7, quote_alpha=0.45),
+    "page": dict(font="playfair-i", weight=420, text=(38, 28, 20), accent=(138, 74, 34), muted=(96, 76, 58),
+                 author_font="playfair", author_weight=600, work_font="garamond-i", shadow=((255, 248, 230), 6, 0.6),
+                 vignette=0.22, grain=0, quote_alpha=0.30),
 }
 
 
@@ -563,7 +595,7 @@ class Short:
         self.els.append(author_el(self.theme, v["author"], v["work"], author_y, v.get("author_at", 1.8), total - 1.2))
         self.bg = BACKGROUNDS[v["theme"]](total, rng)
         self.vig = vignette_layer(self.theme["vignette"])
-        self.grain = grain_frames(self.theme["grain"], rng)
+        self.grain = grain_frames(self.theme["grain"], rng) if self.theme["grain"] else None
 
     def frame(self, i):
         t = i / FPS
@@ -572,6 +604,8 @@ class Short:
         for el in self.els:
             el.draw(f, t)
         rgb = f.convert("RGB")
+        if not self.grain:
+            return rgb
         pos, neg = self.grain[i % len(self.grain)]
         return ImageChops.subtract(ImageChops.add(rgb, pos), neg)
 
@@ -580,18 +614,26 @@ def render(slug):
     v = next(x for x in VIDEOS if x["slug"] == slug)
     s = Short(v)
     n = int(math.ceil(s.total * FPS))
+    silent = v.get("music") is None
     wav = OUT / f"{slug}.wav"
-    synth.write_wav(wav, synth.TRACKS[v["music"]](n / FPS))
+    if not silent:
+        synth.write_wav(wav, synth.TRACKS[v["music"]](n / FPS))
     mp4 = OUT / f"{slug}.mp4"
-    cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS),
-           "-i", "-", "-i", str(wav), "-c:v", "libx264", "-preset", "medium", "-crf", "20", "-maxrate", "10M", "-bufsize", "20M", "-pix_fmt", "yuv420p",
-           "-threads", "2", "-c:a", "aac", "-b:a", "192k", "-movflags", "+faststart", "-shortest", str(mp4)]
+    cmd = ["ffmpeg", "-y", "-loglevel", "error", "-f", "rawvideo", "-pix_fmt", "rgb24", "-s", f"{W}x{H}", "-r", str(FPS), "-i", "-"]
+    cmd += ["-an"] if silent else ["-i", str(wav), "-c:a", "aac", "-b:a", "192k", "-shortest"]
+    cmd += ["-c:v", "libx264", "-preset", "medium", "-crf", "20", "-maxrate", "10M", "-bufsize", "20M",
+            "-pix_fmt", "yuv420p", "-threads", "2", "-movflags", "+faststart", str(mp4)]
     p = subprocess.Popen(cmd, stdin=subprocess.PIPE)
+    still_i = int((s.total - 1.5) * FPS)  # tüm metnin göründüğü an
     for i in range(n):
-        p.stdin.write(s.frame(i).tobytes())
+        fr = s.frame(i)
+        if i == still_i:
+            fr.save(OUT / f"{slug}.png", optimize=True)
+        p.stdin.write(fr.tobytes())
     p.stdin.close()
     p.wait()
-    wav.unlink()
+    if not silent:
+        wav.unlink()
     print(f"{mp4.name}: {s.total:.1f} sn, {n} kare", flush=True)
     return mp4
 
@@ -614,7 +656,7 @@ def preview(slug, times=None):
 if __name__ == "__main__":
     args = [a for a in sys.argv[1:] if not a.startswith("--")]
     slugs = args or [v["slug"] for v in VIDEOS]
-    OUT.mkdir(exist_ok=True)
+    OUT.mkdir(parents=True, exist_ok=True)
     if "--preview" in sys.argv:
         for sl in slugs:
             preview(sl)
