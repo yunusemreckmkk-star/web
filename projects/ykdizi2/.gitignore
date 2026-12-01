@@ -1,0 +1,5 @@
+build/
+output/*.mp4
+output/**/*.mp4
+output/*.wav
+__pycache__/

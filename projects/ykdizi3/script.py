@@ -1,0 +1,137 @@
+# -*- coding: utf-8 -*-
+"""Yaşar Kemal mini dizisi, Bölüm 3: İnce Memed (1951 – 1971).
+
+Kaynak: Türkçe ve İngilizce Wikipedia (Yaşar Kemal maddesi ve bibliyografyası), yazarın aktarılan sözleri.
+"""
+from beats import *  # noqa: F401,F403
+
+# ---------------------------------------------------------------- SOĞUK AÇILIŞ
+MUSIC("tension")
+SFX("waves", gain=0.4)
+SIL(0.5)
+V("akdamar", "in", focus=(0.5, 0.5))
+CAP("Akdamar Adası, Van Gölü · 1951")
+L("1951, Van Gölü. Genç Kemal, ailesinin otuz altı yıl önce terk etmek zorunda kaldığı topraklarda.")
+L("Göldeki Akdamar Adası'na geçiyor. Adada bin yıllık bir kilise var: Akdamar Kilisesi.")
+SFX("heartbeat", gain=0.6)
+V("akdamar2", "in", focus=(0.5, 0.45))
+L("Ama gördüğü manzara onu sarsıyor. Kilisenin yıkılmasına başlanmış.")
+L("Hemen harekete geçiyor. Tanıdıklarına haber veriyor ve yıkımın durdurulmasına yardım ediyor.")
+L("Kilise ayakta kalıyor ve yıllar sonra restore edilerek yeniden ziyaretçilere açılıyor.")
+MUSIC("reveal")
+V("wax", "in", focus=(0.42, 0.25))
+L("O sırada adını kimsenin bilmediği genç bir yazar. Ama birkaç yıl içinde bütün Türkiye onu tanıyacak.")
+L("Üçüncü bölüm: İnce Memed.", pause=0.8)
+TITLE()
+
+# ---------------------------------------------------------------- BÖLÜM I
+CH("I", "Yaşar Kemal Doğuyor", "1951 – 1955")
+MUSIC("adventure")
+V("galata1950", "up")
+CAP("İstanbul · 1951")
+L("1951'de İstanbul'a geliyor ve Cumhuriyet gazetesinde çalışmaya başlıyor.")
+L("Gazetede yazılarını yeni bir adla imzalıyor: Yaşar Kemal.")
+V("typewriter", "in", focus=(0.5, 0.5))
+SFX("pen", gain=0.5)
+L("Röportajlar yazıyor. Anadolu'yu köy köy dolaşıyor; yoksulluğu, kuraklığı ve unutulmuş insanları anlatıyor.")
+L("Yanan Ormanlarda Elli Gün, Çukurova Yana Yana, Dünyanın En Büyük Çiftliğinde Yedi Gün… Bu röportajlar okurları derinden etkiliyor.")
+V("peribacalari", "in", focus=(0.5, 0.5))
+L("Dünyanın En Büyük Çiftliğinde Yedi Gün ile 1955'te Gazeteciler Cemiyeti'nin ödülünü kazanıyor. Kapadokya'yı anlattığı Peri Bacaları da bu yılların ürünü.")
+L("1952'de ilk öykü kitabı Sarı Sıcak yayımlanıyor.")
+MUSIC("love")
+V("karakoy", "right")
+L("Aynı yıl hayatının kadınıyla evleniyor: Thilda Serrero.")
+L("Thilda, İstanbul'un köklü bir Sefarad Yahudi ailesinden geliyor. Dedesi, Sultan İkinci Abdülhamit'in başhekimi Jak Mandil Paşa.")
+V("weirs", "in", focus=(0.5, 0.5))
+L("Thilda, eşinin on yedi kitabını İngilizceye çevirecek ve ömür boyu onun en büyük destekçisi olacak.")
+L("Evlilikleri neredeyse elli yıl sürecek. Bir oğulları oluyor: Raşit.")
+
+# ---------------------------------------------------------------- BÖLÜM II
+CH("II", "İnce Memed", "1953 – 1956")
+MUSIC("tension")
+V("taurus_tufanbeyli", "right")
+CAP("Toroslar")
+L("Yaşar Kemal bir romana 1947'de başlamış ama yarım bırakmış.")
+L("Bu romanı yazmasının nedeni, eşkıya olan amcasının oğlunun dağda vurulması.")
+L("1953 ve 1954'te romanı sonunda bitiriyor. Roman, Cumhuriyet gazetesinde tefrika ediliyor.")
+MUSIC("triumph")
+V("taurus1973", "in", focus=(0.5, 0.5))
+SFX("gallop", gain=0.5)
+L("Kahramanı, Toroslar'ın yoksul bir köyünden ince, çelimsiz bir çocuk: Memed.")
+L("Köyünü ezen zalim Abdi Ağa'ya başkaldırıyor, dağa çıkıyor ve eşkıya oluyor.")
+L("Romandaki pek çok hikâye, Yaşar Kemal'in çocukluğunda dinlediklerinden geliyor. Ünlü Çakırdikeni hikâyesini ona Kadirli'den Remzi Bey anlatmış.")
+V("taurus_clouds", "left")
+L("1955'te İnce Memed kitap olarak yayımlanıyor ve büyük bir olay oluyor. 1956'da Varlık Roman Armağanı'nı kazanıyor.")
+L("İnce Memed'i bitirdikten sadece bir ay sonra yeni bir romana başlıyor: Teneke. Çukurova'nın çeltik ağalarını anlatan bu roman da 1955'te çıkıyor.")
+Q("İki romanı arka arkaya okursak, o romanları ayrı ayrı yazarların yazdığını sanırız.", "Yaşar Kemal")
+COUNTER("40+ DİL")
+L("İnce Memed zamanla kırktan fazla dile çevriliyor. 2017'de yüz kişilik bir jüri, onu Türk edebiyatının en iyi romanı seçiyor.")
+
+# ---------------------------------------------------------------- BÖLÜM III
+CH("III", "Dağın Öte Yüzü", "1960 – 1971")
+MUSIC("hope")
+V("workers1984", "right")
+L("1960'larda Yaşar Kemal'in en verimli yılları başlıyor. Orta Direk, Yer Demir Gök Bakır ve Ölmez Otu romanlarıyla Dağın Öte Yüzü üçlemesini yazıyor.")
+L("Bu romanlar, Toros köylülerinin her yıl pamuk toplamak için Çukurova'ya inişini anlatıyor.")
+V("camp1972", "in", focus=(0.5, 0.5))
+L("Yer Demir Gök Bakır'dan uyarlanan oyun, 1966'da Fransa'daki Nancy Tiyatro Festivali'nde birincilik ödülü kazanıyor.")
+V("typewriter2", "in", focus=(0.5, 0.5))
+L("1963'te Cumhuriyet gazetesinden ayrılıyor ve kendini tamamen romanlarına veriyor.")
+MUSIC("arrest")
+V("nomads_taurus", "right")
+L("Siyasetten de uzak durmuyor. 1962'de Türkiye İşçi Partisi'ne katılıyor ve partinin yöneticilerinden biri oluyor.")
+L("1967'de arkadaşlarıyla birlikte Ant dergisini kuruyor.")
+L("1969'da İnce Memed'in ikinci cildi yayımlanıyor.")
+L("Ama 12 Mart 1971 muhtırasının ardından solcu yayınlara baskı başlıyor ve Ant dergisi kapatılıyor.")
+
+# ---------------------------------------------------------------- KAPANIŞ
+MUSIC("tension")
+V("agri", "in", focus=(0.5, 0.5))
+L("Bir sonraki bölümde: Efsaneler, sürgün yılları, Nobel'in kapısı ve yetmiş bir yaşında girdiği bir mahkeme salonu.", pause=1.4)
+END()
+L("Son bölümü kaçırmamak için kanala abone olun. İzlediğiniz için teşekkürler.", pause=1.5)
+
+
+# ---------------------------------------------------------------- proje ayarları
+TITLE = {"name": "YAŞAR KEMAL", "subtitle": "Bölüm 3 · İnce Memed", "years": "1951 – 1971", "image": "taurus1973"}
+END = {"name": "YAŞAR KEMAL", "years": "Bölüm 3 · İnce Memed"}
+NARRATOR_VOICE = "en-AU-WilliamMultilingualNeural"
+PRONOUNCE_WITH_MULTILINGUAL = True
+BURN_SUBS = True
+PAUSE_SCALE = 0.42
+CLIP_TAIL = 0.06
+CHAPTER_SEC = 3.8
+TITLE_SEC = 5.0
+CROP = {"wax": (0.38, 0.106, 0.18, 0.25), "cukurova1974": (0.0, 0.0, 0.07, 0.0)}
+PRONOUNCE = {}
+
+THUMB = {"image": "wax", "crop": (0.0, 0.03, 0.6), "line1": "YAŞAR KEMAL",
+         "line2": ["BÖLÜM 3", "İNCE MEMED"], "tagline": "Mini dizi · Bir gazeteci nasıl dünya yazarı oldu?"}
+
+YOUTUBE = {
+    "title": "Yaşar Kemal | Bölüm 3: İnce Memed (Mini Dizi)",
+    "intro": [
+        "Akdamar Kilisesi'nin yıkımını durdurmaya yardım eden genç gazeteci, İstanbul'da yeni bir isim aldı: "
+        "Yaşar Kemal. Mini dizinin üçüncü bölümünde Cumhuriyet gazetesindeki röportajları, Thilda ile evliliği, "
+        "İnce Memed'in doğuşunu ve Dağın Öte Yüzü üçlemesini anlatıyoruz.",
+        "Bölümler: 1 Kekeme Çocuk · 2 Ağıtların Peşinde · 3 İnce Memed · 4 Ölene Kadar Aday.",
+        "Not: Yaşar Kemal'in özgür lisanslı bir fotoğrafı bulunmadığından, yüzü Yılmaz Büyükerşen Balmumu Heykeller "
+        "Müzesi'ndeki heykeliyle gösterilmiştir (fotoğrafta arka plandaki kitap kapakları kaldırılmıştır).",
+    ],
+    "opening": "Giriş: Akdamar Adası, 1951",
+    "closing": "Kapanış ve son bölüm",
+    "closing_cue": "tension",
+    "question": "İnce Memed'i okudunuz mu? En sevdiğiniz sahne hangisi? Yorumlarda yazın.",
+    "hashtags": "#YaşarKemal #İnceMemed #MiniDizi #Belgesel #TürkEdebiyatı #Edebiyat",
+    "tags": ["Yaşar Kemal", "İnce Memed", "Yaşar Kemal mini dizi", "Thilda Kemal", "Akdamar Kilisesi", "Teneke",
+             "Orta Direk", "Yer Demir Gök Bakır", "Ölmez Otu", "Cumhuriyet gazetesi", "Türk edebiyatı",
+             "edebiyat belgeseli", "yazarım kimdir"],
+    "file": "yasarkemal_bolum3",
+}
+
+SHORTS = [
+    {"id": "akdamar", "lines": (0, 4), "hook": "Akdamar Kilisesi'nin yıkımını *durdurdu*",
+     "title": "Yaşar Kemal, Akdamar Kilisesi'nin yıkılmasını durdurmaya yardım etti ⛪ | Bölüm 3",
+     "desc": "1951'de Van Gölü'nde gördüğü manzara karşısında harekete geçen genç gazeteci.",
+     "tags": ["#YaşarKemal", "#Akdamar", "#tarih", "#minidizi"]},
+]

@@ -1,0 +1,151 @@
+# -*- coding: utf-8 -*-
+"""Yaşar Kemal mini dizisi, Bölüm 4: Ölene Kadar Aday (1970 – 2015).
+
+Kaynak: Türkçe ve İngilizce Wikipedia (Yaşar Kemal maddesi ve bibliyografyası), yazarın aktarılan sözleri.
+"""
+from beats import *  # noqa: F401,F403
+
+# ---------------------------------------------------------------- SOĞUK AÇILIŞ
+MUSIC("dark")
+SIL(0.5)
+V("typewriter2", "in", focus=(0.5, 0.5))
+CAP("İstanbul · 1995")
+L("1995, İstanbul. Devlet Güvenlik Mahkemesi'nde bir dava görülüyor.")
+L("Duruşmaya yüzlerce kişi gelmiş. Aralarında Adalet Ağaoğlu, Erdal Öz ve Demirtaş Ceyhun gibi yazarlar var.")
+SFX("knock", gain=0.6)
+L("Hepsi tek bir kişi için orada. Sanık, yetmiş bir yaşında bir yazar. Suçu, bir dergide yayımlanan bir makalesi.")
+MUSIC("reveal")
+V("wax", "in", focus=(0.42, 0.25))
+L("Bu yazar, dünyanın en çok okunan Türk yazarlarından biri: Yaşar Kemal.")
+L("Önceki bölümde İnce Memed'in yazarının nasıl ünlendiğini anlattık. Son bölüm: Ölene Kadar Aday.", pause=0.8)
+TITLE()
+
+# ---------------------------------------------------------------- BÖLÜM I
+CH("I", "Efsaneler", "1970 – 1980")
+MUSIC("yayla")
+V("agri", "right")
+CAP("Ağrı Dağı")
+L("1970'lerde Yaşar Kemal, Anadolu'nun efsanelerine dönüyor.")
+L("Ağrıdağı Efsanesi'nde bir halk destanını yeniden anlatıyor. Binboğalar Efsanesi'nde ise yerleşik hayata zorlanan göçebe Yörüklerin dramını yazıyor.")
+V("yoruk_caravan", "left")
+L("Demirciler Çarşısı Cinayeti ve Yusufçuk Yusuf ile Çukurova'nın ağalarını anlatan yeni bir seriye başlıyor.")
+L("Demirciler Çarşısı Cinayeti, 1974'te Madaralı Roman Ödülü'nü kazanıyor.")
+MUSIC("triumph")
+V("stockholm", "in", focus=(0.5, 0.5))
+CAP("Stockholm")
+L("Adı artık Nobel Edebiyat Ödülü için anılıyor. 1973'te ödüle aday gösteriliyor ve ertesi yıl son beş aday arasına giriyor.")
+L("Nobel'e aday gösterilen ilk Türk yazar oluyor. Yıllar sonra bu konuda şöyle diyecek:")
+Q("Ölene kadar da aday olacağım.", "Yaşar Kemal")
+L("1974'te kurulan Türkiye Yazarlar Sendikası'nın ilk genel başkanı oluyor.")
+MUSIC("dark")
+V("goteborg", "in", focus=(0.5, 0.5))
+CAP("İsveç · 1970'lerin sonu")
+L("1970'lerin sonunda Türkiye'de siyasi cinayetler artınca bir süre İsveç'e gidiyor ve orada yaklaşık iki yıl yaşıyor.")
+L("Teneke romanından uyarlanan oyun, Göteborg'da neredeyse bir yıl sahnede kalıyor.")
+MUSIC("love")
+V("fishing_boats", "right")
+CAP("İstanbul")
+L("1978'de İstanbul'un balıkçılarını anlatan Deniz Küstü ve Kuşlar da Gitti yayımlanıyor.")
+
+# ---------------------------------------------------------------- BÖLÜM II
+CH("II", "Kalemin Bedeli", "1984 – 1997")
+MUSIC("triumph")
+V("legion", "in", focus=(0.5, 0.5))
+CAP("Paris · 1984")
+L("1984'te Fransa onu Légion d'honneur nişanının komutanlık rütbesiyle onurlandırıyor.")
+V("ustinov", "in", focus=(0.5, 0.3))
+L("Aynı yıl İnce Memed'in üçüncü cildi çıkıyor. Ünlü oyuncu Peter Ustinov da romanı sinemaya uyarlıyor.")
+L("1987'de dördüncü cilt yayımlanıyor ve İnce Memed'in hikâyesi otuz iki yıl sonra tamamlanıyor.")
+L("1989'da, darbeden sonra kapanan Türk PEN Kulübü'nü yeniden açıyor ve başkanı oluyor.")
+MUSIC("dark")
+V("typewriter", "in", focus=(0.5, 0.5))
+L("1995'in başında Alman Der Spiegel dergisinde Yalanlar Seferi başlıklı bir makalesi yayımlanıyor.")
+L("Makalede, Kürt meselesinde devletin yıllardır süren politikasını sert bir dille eleştiriyor.")
+SFX("knock", gain=0.6)
+L("Bölücülük propagandası suçlamasıyla Devlet Güvenlik Mahkemesi'nde yargılanıyor ve aralık ayında beraat ediyor.")
+L("Ama Index on Censorship dergisindeki bir başka yazısı yüzünden, 1996'da bir yıl sekiz ay hapis cezasına çarptırılıyor. Ceza erteleniyor.")
+L("Yıllar sonra Avrupa İnsan Hakları Mahkemesi, bu davada ifade özgürlüğünün ihlal edildiğine karar veriyor.")
+MUSIC("triumph")
+V("paulskirche", "up")
+CAP("Frankfurt · 1997")
+SFX("applause", gain=0.5)
+L("1997'de Frankfurt'ta, dünyanın en saygın ödüllerinden biri olan Alman Kitapçılar Birliği Barış Ödülü'nü alıyor.")
+L("Onu törende ünlü Alman yazar Günter Grass takdim ediyor.")
+
+# ---------------------------------------------------------------- BÖLÜM III
+CH("III", "Son Destan", "2001 – 2015")
+MUSIC("grief")
+V("ceyhan1984", "right")
+L("2001'de, yaklaşık elli yıl hayatını paylaştığı Thilda'yı kaybediyor.")
+L("2002'de Ayşe Semiha Baban ile evleniyor ve yazmayı hiç bırakmıyor.")
+V("marmara", "in", focus=(0.5, 0.5))
+CAP("Marmara Denizi")
+L("Ömrünün son yıllarını, Marmara'da bir adada geçen Bir Ada Hikâyesi adlı dört ciltlik romanına veriyor.")
+L("Dizinin son cildi Çıplak Deniz Çıplak Ada, 2012'de yayımlanıyor. Yaşar Kemal o sırada neredeyse doksan yaşında.")
+MUSIC("death")
+V("tesvikiye", "in", focus=(0.5, 0.45))
+CAP("İstanbul · 28 Şubat 2015")
+L("Ocak 2015'te solunum yetmezliği nedeniyle hastaneye kaldırılıyor.")
+SFX("bell", gain=0.6)
+L("28 Şubat 2015'te, doksan bir yaşında hayata gözlerini yumuyor.")
+L("Teşvikiye Camii'ndeki cenaze törenine binlerce kişi katılıyor.")
+V("zincirlikuyu", "right")
+L("Zincirlikuyu Mezarlığı'nda, Thilda'nın yanında toprağa veriliyor.")
+
+# ---------------------------------------------------------------- KAPANIŞ
+MUSIC("finale")
+V("cotton1972", "in", focus=(0.5, 0.5), zoom=1.3)
+L("Bir zamanlar camide babasının öldürülüşünü gören o kekeme çocuk, bütün bir halkın sesi oldu.")
+V("taurus_karaisali", "right")
+L("Çukurova'nın ırgatlarını, Toros'un eşkıyalarını, Yörükleri ve balıkçıları dünya edebiyatına taşıdı.")
+V("wax", "in", focus=(0.42, 0.25), zoom=1.35)
+Q("Benim için dünya bin çiçekli bir kültür bahçesidir; bir çiçeğin bile yok olmasını, dünya için büyük bir kayıp sayarım.",
+  "Yaşar Kemal")
+L("Yaşar Kemal'in destanı, her yeni okurla yeniden anlatılmaya devam ediyor.", pause=1.6)
+END()
+L("Bu mini diziyi izlediğiniz için teşekkürler. Siz Yaşar Kemal'in hangi kitabını okudunuz? Yorumlarda bize yazın.", pause=1.5)
+
+
+# ---------------------------------------------------------------- proje ayarları
+TITLE = {"name": "YAŞAR KEMAL", "subtitle": "Bölüm 4 · Ölene Kadar Aday", "years": "1970 – 2015", "image": "agri"}
+END = {"name": "YAŞAR KEMAL", "years": "1923 – 2015"}
+NARRATOR_VOICE = "en-AU-WilliamMultilingualNeural"
+PRONOUNCE_WITH_MULTILINGUAL = True
+BURN_SUBS = True
+PAUSE_SCALE = 0.42
+CLIP_TAIL = 0.06
+CHAPTER_SEC = 3.8
+TITLE_SEC = 5.0
+CROP = {"wax": (0.38, 0.106, 0.18, 0.25), "cukurova1974": (0.0, 0.0, 0.07, 0.0)}
+PRONOUNCE = {}
+
+THUMB = {"image": "wax", "crop": (0.0, 0.03, 0.6), "line1": "YAŞAR KEMAL",
+         "line2": ["BÖLÜM 4", "ÖLENE KADAR ADAY"], "tagline": "Mini dizi · Nobel'den mahkeme salonuna"}
+
+YOUTUBE = {
+    "title": "Yaşar Kemal | Bölüm 4: Ölene Kadar Aday (Mini Dizi, Final)",
+    "intro": [
+        "Nobel'e aday gösterilen ilk Türk yazar, yetmiş bir yaşında Devlet Güvenlik Mahkemesi'nde yargılandı. "
+        "Mini dizinin son bölümünde efsane romanlarını, İsveç yıllarını, Frankfurt'taki Barış Ödülü'nü ve "
+        "Yaşar Kemal'in son destanını anlatıyoruz.",
+        "Bölümler: 1 Kekeme Çocuk · 2 Ağıtların Peşinde · 3 İnce Memed · 4 Ölene Kadar Aday.",
+        "Not: Yaşar Kemal'in özgür lisanslı bir fotoğrafı bulunmadığından, yüzü Yılmaz Büyükerşen Balmumu Heykeller "
+        "Müzesi'ndeki heykeliyle gösterilmiştir (fotoğrafta arka plandaki kitap kapakları kaldırılmıştır).",
+    ],
+    "opening": "Giriş: Devlet Güvenlik Mahkemesi, 1995",
+    "closing": "Kapanış: Yaşar Kemal'in mirası",
+    "closing_cue": "finale",
+    "question": "Siz Yaşar Kemal'in hangi kitabını okudunuz? Yorumlarda yazın.",
+    "hashtags": "#YaşarKemal #MiniDizi #Belgesel #İnceMemed #Nobel #TürkEdebiyatı #Edebiyat",
+    "tags": ["Yaşar Kemal", "Yaşar Kemal hayatı", "Yaşar Kemal mini dizi", "Yaşar Kemal Nobel", "Barış Ödülü",
+             "Günter Grass", "Bir Ada Hikâyesi", "Deniz Küstü", "Binboğalar Efsanesi", "Türk edebiyatı",
+             "edebiyat belgeseli", "yazarım kimdir"],
+    "file": "yasarkemal_bolum4",
+}
+
+SHORTS = [
+    {"id": "nobel", "lines": (9, 11), "hook": "\"Ölene kadar da *aday* olacağım\"",
+     "title": "Nobel'e aday gösterilen ilk Türk yazar: \"Ölene kadar da aday olacağım\" 🏅 | Yaşar Kemal",
+     "desc": "1973'te aday gösterildi, 1974'te son beş aday arasına girdi.",
+     "tags": ["#YaşarKemal", "#Nobel", "#edebiyat", "#minidizi"]},
+]
