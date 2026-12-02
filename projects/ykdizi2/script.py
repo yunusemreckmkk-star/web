@@ -115,7 +115,7 @@ MUSIC("tension")
 V("karakoy", "in", focus=(0.5, 0.6))
 L("Bir sonraki bölümde: İstanbul'a gelen genç Kemal, yeni bir isim alıyor, hayatının aşkını buluyor ve Türk edebiyatının en ünlü eşkıyasını yaratıyor: İnce Memed.", pause=1.4)
 END()
-L("Üçüncü bölümü kaçırmamak için kanala abone olun. İzlediğiniz için teşekkürler.", pause=1.5)
+L("Üçüncü bölümü kaçırmamak için kanala abone olabilirsiniz. İzlediğiniz için teşekkürler.", pause=1.5)
 
 
 # ---------------------------------------------------------------- proje ayarları

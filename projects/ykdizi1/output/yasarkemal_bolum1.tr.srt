@@ -563,11 +563,11 @@ sürgün bir ressamla tanışıyor
 ve ilk kez hapse giriyor.
 
 124
-00:07:00,224 --> 00:07:03,274
-İkinci bölümü kaçırmamak
-için kanala abone olun.
+00:07:00,224 --> 00:07:03,799
+İkinci bölümü kaçırmamak için
+kanala abone olabilirsiniz.
 
 125
-00:07:03,499 --> 00:07:05,611
+00:07:04,024 --> 00:07:06,136
 İzlediğiniz için teşekkürler.
 

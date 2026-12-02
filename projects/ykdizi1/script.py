@@ -125,7 +125,7 @@ MUSIC("tension")
 V("taurus1973", "in", focus=(0.5, 0.5))
 L("Bir sonraki bölümde: Kaybolmak üzere olan ağıtların peşinde köy köy dolaşan bir genç, sürgün bir ressamla tanışıyor ve ilk kez hapse giriyor.", pause=1.4)
 END()
-L("İkinci bölümü kaçırmamak için kanala abone olun. İzlediğiniz için teşekkürler.", pause=1.5)
+L("İkinci bölümü kaçırmamak için kanala abone olabilirsiniz. İzlediğiniz için teşekkürler.", pause=1.5)
 
 
 # ---------------------------------------------------------------- proje ayarları

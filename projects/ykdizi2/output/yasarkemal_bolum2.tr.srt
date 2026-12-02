@@ -464,11 +464,11 @@ edebiyatının en ünlü eşkıyasını yaratıyor:
 İnce Memed.
 
 101
-00:05:58,973 --> 00:06:02,036
-Üçüncü bölümü kaçırmamak
-için kanala abone olun.
+00:05:58,973 --> 00:06:02,523
+Üçüncü bölümü kaçırmamak için
+kanala abone olabilirsiniz.
 
 102
-00:06:02,261 --> 00:06:04,373
+00:06:02,748 --> 00:06:04,861
 İzlediğiniz için teşekkürler.
 

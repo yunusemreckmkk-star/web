@@ -119,7 +119,7 @@ MUSIC("tension")
 V("agri", "in", focus=(0.5, 0.5))
 L("Bir sonraki bölümde: Efsaneler, sürgün yılları, Nobel'in kapısı ve yetmiş bir yaşında girdiği bir mahkeme salonu.", pause=1.4)
 END()
-L("Son bölümü kaçırmamak için kanala abone olun. İzlediğiniz için teşekkürler.", pause=1.5)
+L("Son bölümü kaçırmamak için kanala abone olabilirsiniz. İzlediğiniz için teşekkürler.", pause=1.5)
 
 
 # ---------------------------------------------------------------- proje ayarları
