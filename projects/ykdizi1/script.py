@@ -20,7 +20,7 @@ L("Birden içeri biri giriyor. Bu, Sadık Efendi'nin yıllar önce ölümden kur
 L("Elinde bir hançer var.")
 L("Küçük Kemal, babasının namazın ortasında hançerlenişini kendi gözleriyle görüyor.")
 Q("Ben babamın camide, o, namaz kılarken yanındaydım… Ardından da kekeme oldum ve on iki yaşıma kadar zor konuştum.",
-  "Yaşar Kemal", voice="author")
+  "Yaşar Kemal", voice="narrator")
 MUSIC("reveal")
 V("wax", "in", focus=(0.42, 0.25))
 L("O kekeme çocuk büyüyünce bütün bir halkın sesi olacak.")
@@ -46,11 +46,11 @@ CAP("Hemite · Osmaniye")
 L("Sonunda Ceyhan Nehri'nin kıyısındaki Hemite köyüne yerleşiyorlar. Altmış hanelik bir Türkmen köyü burası.")
 L("Köyde Kürtçe konuşan tek aile onlar.")
 Q("Köyde bizimkilerden başka Kürtçe konuşan hiç kimse yoktu. Ben kendimi bildiğimde Kürtçe sadece bizim evin içinde konuşuluyordu.",
-  "Yaşar Kemal", voice="author")
+  "Yaşar Kemal", voice="narrator")
 V("ceyhan_gokcedam2", "left")
 L("Kemal 1923'te bu köyde doğuyor. Annesinin adı Nigâr.")
 Q("Ben doğduğumda babam çok yaşlı, belki elli yaşın üstündeydi, anam da çok gençti. On yedi yaşında.",
-  "Yaşar Kemal", voice="author")
+  "Yaşar Kemal", voice="narrator")
 L("Nüfus kâğıdında doğum yılı 1926 yazıyor. Kendisi ise köylülerin yayladan döndüğü bir sonbahar günü doğduğunu anlatacak.")
 
 # ---------------------------------------------------------------- BÖLÜM II
@@ -66,19 +66,19 @@ MUSIC("yayla")
 V("kadirli_highland", "in", focus=(0.5, 0.5))
 L("Ama tuhaf bir şey oluyor.")
 Q("Yalnız türkü söylerken kekemeliğim geçiyordu. Hiç kekelemiyordum. Kitap okurken de, okur yazar olduktan sonra, hiç kekelemedim.",
-  "Yaşar Kemal", voice="author")
+  "Yaşar Kemal", voice="narrator")
 L("Köy köy dolaşan halk ozanlarını dinliyor. Duyduğu destanları ezberliyor ve kendisi de söylemeye başlıyor.")
 L("Köroğlu'nun destanlarıyla, Karacaoğlan'ın şiirleriyle büyüyor. Yıllar sonra dilinde en çok Karacaoğlan'ın etkisinde kaldığını söyleyecek.")
 L("Çıkardığı türküler, Âşık Kemal adıyla çevre köylere yayılıyor.")
 Q("Bir gün köye Toroslardan iki gözden de yoksun Âşık Ali geldi. Onunla bir gece sabaha kadar çakıştık… 'Sen bu yaşta bu kadarsan sonunda Karacaoğlan gibi olacaksın' dedi.",
-  "Yaşar Kemal", voice="author")
+  "Yaşar Kemal", voice="narrator")
 L("Okula başladığında, yaşlı halk şairleriyle atışabilecek kadar ustalaşmış.")
 Q("Okulda, düğünlerde, bayramlarda beni hep Âşık Mecit'le atıştırırlardı. Âşık Mecit'le, Kadirli'de bir kahvede bir gece sabaha kadar atıştığımı şimdi iyice anımsıyorum.",
-  "Yaşar Kemal", voice="author")
+  "Yaşar Kemal", voice="narrator")
 V("taurus_karaisali", "right")
 L("Ama annesi buna karşı. Tek oğlunun bir âşık olup diyar diyar dolaşmasından, onu kaybetmekten korkuyor.")
 Q("Anam âşık olacağım da diyar diyar dolaşacağım diye saza, âşıklığa düşman olmuştu. Onun tek çocuğuydum ve gözünden ayırmıyordu beni.",
-  "Yaşar Kemal", voice="author")
+  "Yaşar Kemal", voice="narrator")
 L("Bir gün, babasını yıllarca koruyan bir eşkıyanın öldürüldüğü haberi geliyor. Kemal o gece sabaha kadar bir ağıt yakıyor.")
 L("Annesi o ağıtı dinliyor ve çok beğeniyor. Yaşar Kemal'in deyişiyle, artık annesini de yenmiştir.")
 V("taurus_tufanbeyli", "in", focus=(0.5, 0.5))
@@ -94,13 +94,13 @@ L("Kemal sekiz yaşındayken köye bir çerçi geliyor. Kadınların borçların
 L("Kemal o işaretlerin ne olduğunu soruyor. Bunun yazı olduğunu öğrenince, söylediği türküleri de böyle saklayabileceğini düşünüyor.")
 L("Ama köyde okul yok. Dokuz yaşında komşu Burhanlı köyünün okuluna gidiyor ve okuma yazmayı üç ayda öğreniyor.")
 Q("Ben, dedim, okumaya geldim. Olur, dedi öğretmen. Ama senin ayakkabın, kafa kâğıdın var mı? Yok. Kalem defter? O da yok…",
-  "Yaşar Kemal", voice="author")
+  "Yaşar Kemal", voice="narrator")
 V("kadirli_village", "in", focus=(0.5, 0.5))
 CAP("Kadirli")
 L("Okumak artık onun için bir tutku. Beşinci sınıfta ilk romanını okuyor: Fransız yazar Alphonse Daudet'nin bir romanı.")
 L("Ardından halk hikâyesi Kerem ile Aslı'yı okuyor.")
 L("Aynı yıl büyük bir acı yaşıyor: saz derslerini aldığı sınıf arkadaşı Âşık Mecit ölüyor.")
-Q("Babamın ölümünden sonra en büyük acımla karşılaştım.", "Yaşar Kemal", voice="author")
+Q("Babamın ölümünden sonra en büyük acımla karşılaştım.", "Yaşar Kemal", voice="narrator")
 V("adana_ulucami", "in", focus=(0.5, 0.4))
 CAP("Adana · 1930'lar")
 L("İlkokulu bitirince ortaokula gitmek istiyor. Öğretmeni onun için kasabanın zenginlerinden para topluyor ama Kemal bunu kabul etmiyor.")
@@ -116,7 +116,7 @@ CAP("1939")
 L("1939'da, henüz on altı yaşındayken, Seyhan adlı ilk şiiri bir dergide yayımlanıyor.")
 V("quixote", "in", focus=(0.5, 0.4))
 L("On yedi yaşında ise hayatını değiştiren bir kitapla karşılaşıyor: Cervantes'in Don Kişot'u.")
-Q("Don Kişot'u okuyunca yeni bir dünya buldum. Günlerce etkisinde kaldım.", "Yaşar Kemal", voice="author")
+Q("Don Kişot'u okuyunca yeni bir dünya buldum. Günlerce etkisinde kaldım.", "Yaşar Kemal", voice="narrator")
 V("taurus_clouds", "right")
 L("Okulu bırakan bu genç, şimdi elinde bir defterle Çukurova'nın köylerine doğru yola çıkıyor.")
 
@@ -153,7 +153,7 @@ MAP = {
 }
 
 THUMB = {"image": "wax", "crop": (0.0, 0.03, 0.6), "line1": "YAŞAR KEMAL",
-         "line2": ["BÖLÜM 1", "KEKEME ÇOCUK"], "tagline": "Mini dizi · Babasının öldürülüşünü 4 yaşında gördü"}
+         "line2": ["BÖLÜM 1", "KEKEME ÇOCUK"], "tagline": "Babasının öldürülüşünü 4 yaşında gördü"}
 
 YOUTUBE = {
     "title": "Yaşar Kemal | Bölüm 1: Kekeme Çocuk (Mini Dizi)",

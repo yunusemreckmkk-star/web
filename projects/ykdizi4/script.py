@@ -30,7 +30,7 @@ L("Ağrıdağı Efsanesi'nde bir halk destanını yeniden anlatıyor. Binboğala
 V("yoruk_caravan", "left")
 L("Demirciler Çarşısı Cinayeti ve Yusufçuk Yusuf ile Çukurova'nın ağalarını anlatan yeni bir seriye başlıyor.")
 L("Serinin iki kitabı da aynı cümleyle açılıyor:")
-Q("O iyi insanlar, o güzel atlara bindiler, çekip gittiler.", "Yaşar Kemal", voice="author")
+Q("O iyi insanlar, o güzel atlara bindiler, çekip gittiler.", "Yaşar Kemal", voice="narrator")
 V("anavarza_castle", "in", focus=(0.5, 0.5))
 L("Üçlemenin son kitabı olması planlanan Anavarza ise hiç yayımlanmıyor.")
 L("Demirciler Çarşısı Cinayeti, 1974'te Madaralı Roman Ödülü'nü kazanıyor.")
@@ -39,7 +39,7 @@ V("stockholm", "in", focus=(0.5, 0.5))
 CAP("Stockholm")
 L("Adı artık Nobel Edebiyat Ödülü için anılıyor. 1973'te İsveçli iki edebiyatçı onu ödüle aday gösteriyor. Ertesi yıl son beş aday arasına giriyor.")
 L("Nobel'e aday gösterilen ilk Türk yazar oluyor. Yıllar sonra bu konuda şöyle diyecek:")
-Q("Ölene kadar da aday olacağım.", "Yaşar Kemal", voice="author")
+Q("Ölene kadar da aday olacağım.", "Yaşar Kemal", voice="narrator")
 L("1974'te kurulan Türkiye Yazarlar Sendikası'nın ilk genel başkanı oluyor.")
 MUSIC("dark")
 V("goteborg", "in", focus=(0.5, 0.5))
@@ -127,7 +127,7 @@ V("taurus_karaisali", "right")
 L("Çukurova'nın ırgatlarını, Toros'un eşkıyalarını, Yörükleri ve balıkçıları dünya edebiyatına taşıdı.")
 V("wax", "in", focus=(0.42, 0.25), zoom=1.35)
 Q("Benim için dünya bin çiçekli bir kültür bahçesidir; bir çiçeğin bile yok olmasını, dünya için büyük bir kayıp sayarım.",
-  "Yaşar Kemal", voice="author")
+  "Yaşar Kemal", voice="narrator")
 L("Yaşar Kemal'in destanı, her yeni okurla yeniden anlatılmaya devam ediyor.", pause=1.6)
 END()
 L("Bu mini diziyi izlediğiniz için teşekkürler. Siz Yaşar Kemal'in hangi kitabını okudunuz? Yorumlarda bize yazın.", pause=1.5)
@@ -147,7 +147,7 @@ CROP = {"wax": (0.38, 0.106, 0.18, 0.25), "cukurova1974": (0.0, 0.0, 0.07, 0.0)}
 PRONOUNCE = {}
 
 THUMB = {"image": "wax", "crop": (0.0, 0.03, 0.6), "line1": "YAŞAR KEMAL",
-         "line2": ["BÖLÜM 4", "ÖLENE KADAR ADAY"], "tagline": "Mini dizi · Nobel'den mahkeme salonuna"}
+         "line2": ["BÖLÜM 4", "ÖLENE KADAR ADAY"], "tagline": "Nobel'den mahkeme salonuna"}
 
 YOUTUBE = {
     "title": "Yaşar Kemal | Bölüm 4: Ölene Kadar Aday (Mini Dizi, Final)",

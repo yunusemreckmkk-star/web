@@ -85,7 +85,7 @@ V("kadirli_village", "right")
 CAP("Kadirli")
 L("Askerlikten dönünce Kadirli'de bir arzuhalci tezgâhı açıyor.")
 L("1947'de bir romana başlıyor ama yarım bırakıyor. Bu yarım kalan roman, yıllar sonra İnce Memed olacak.")
-Q("Ben etle kemik nasıl birbirinden ayrılmazsa, sanatımın halktan ayrılmamasını isterim.", "Yaşar Kemal", voice="author")
+Q("Ben etle kemik nasıl birbirinden ayrılmazsa, sanatımın halktan ayrılmamasını isterim.", "Yaşar Kemal", voice="narrator")
 V("anavarza_gate", "in", focus=(0.5, 0.5))
 L("On yedi yaşından beri sosyalist düşüncenin içinde. Bu düşünceler onu yetkililerin hedefi haline getiriyor.")
 L("O yıllarda Çukurova'da toprak ağaları çok güçlü, köylüler ise yoksul ve çaresiz.")
@@ -132,7 +132,7 @@ CROP = {"wax": (0.38, 0.106, 0.18, 0.25), "cukurova1974": (0.0, 0.0, 0.07, 0.0)}
 PRONOUNCE = {}
 
 THUMB = {"image": "wax", "crop": (0.0, 0.03, 0.6), "line1": "YAŞAR KEMAL",
-         "line2": ["BÖLÜM 2", "AĞITLARIN PEŞİNDE"], "tagline": "Mini dizi · Arzuhalcilikten Kozan Cezaevi'ne"}
+         "line2": ["BÖLÜM 2", "AĞITLARIN PEŞİNDE"], "tagline": "Arzuhalcilikten Kozan Cezaevi'ne"}
 
 YOUTUBE = {
     "title": "Yaşar Kemal | Bölüm 2: Ağıtların Peşinde (Mini Dizi)",

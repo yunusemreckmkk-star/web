@@ -32,7 +32,7 @@ CAP("İstanbul · 1951")
 L("Bu yolculuktan birkaç ay önce, İstanbul'da parasız bir genç. Bebek öyküsünü, Arif Dino aracılığıyla Cumhuriyet gazetesinin sahibi Nadir Nadi'ye ulaştırmış.")
 L("Nadir Nadi'nin ona bir mektup yazacağını öğreniyor. Mektup, Maya Galerisi'ne gelecek.")
 L("Kemal haftada bir iki kez galeriye uğruyor. Orada Sait Faik ve Sabahattin Eyüboğlu gibi isimlerle tanışıyor.")
-Q("Nadir Beyden gelen mektubu elime alınca neredeyse sevincimden uçacaktım.", "Yaşar Kemal", voice="author")
+Q("Nadir Beyden gelen mektubu elime alınca neredeyse sevincimden uçacaktım.", "Yaşar Kemal", voice="narrator")
 V("karakoy", "left")
 L("Nadir Nadi, onu görüşmek için gazeteye davet ediyor. Ama kapıdaki görevli kötü haberi veriyor: Nadir Bey Avrupa'ya gitmiş.")
 L("Sonraki gidişlerinde de kapıdan çevriliyor. Sonunda nedenini anlıyor: üstü başı yüzünden içeri alınmıyor.")
@@ -89,7 +89,7 @@ L("1955'te İnce Memed kitap olarak yayımlanıyor ve büyük bir olay oluyor. 1
 L("İlk çevirisi 1957'de Bulgarca yapılıyor. 1959'da ise Nâzım Hikmet onu Rusçaya çeviriyor.")
 L("Roman, İngilizcede Memed, My Hawk adıyla yayımlanıyor ve Yaşar Kemal'e uluslararası bir ün kazandırıyor.")
 L("İnce Memed'i bitirdikten sadece bir ay sonra yeni bir romana başlıyor: Teneke. Çukurova'nın çeltik ağalarını anlatan bu roman da 1955'te çıkıyor.")
-Q("İki romanı arka arkaya okursak, o romanları ayrı ayrı yazarların yazdığını sanırız.", "Yaşar Kemal", voice="author")
+Q("İki romanı arka arkaya okursak, o romanları ayrı ayrı yazarların yazdığını sanırız.", "Yaşar Kemal", voice="narrator")
 L("Bu roman tiyatroya da uyarlanıyor. Yıllar sonra İtalyan besteci Fabio Vacchi onu bir operaya dönüştürecek; opera 2007'de Milano'daki La Scala'da sahnelenecek.")
 COUNTER("40+ DİL")
 L("İnce Memed zamanla kırktan fazla dile çevriliyor. 2017'de yüz kişilik bir jüri, onu Türk edebiyatının en iyi romanı seçiyor.")
@@ -109,7 +109,7 @@ L("1967'de Köroğlu, Karacaoğlan ve Alageyik hikâyelerini Üç Anadolu Efsane
 MUSIC("arrest")
 V("nomads_taurus", "right")
 L("Siyasetten de uzak durmuyor. 1962'de Türkiye İşçi Partisi'ne katılıyor ve partinin yöneticilerinden biri oluyor. Partide sekiz yıl çalışıyor.")
-Q("Halkın mutluluğunun önüne kim geçiyorsa ben sanatımla ve bütün hayatımla onun karşısındayım.", "Yaşar Kemal", voice="author")
+Q("Halkın mutluluğunun önüne kim geçiyorsa ben sanatımla ve bütün hayatımla onun karşısındayım.", "Yaşar Kemal", voice="narrator")
 L("1967'de arkadaşlarıyla birlikte Ant dergisini kuruyor.")
 L("1969'da İnce Memed'in ikinci cildi yayımlanıyor.")
 L("Ama 12 Mart 1971 muhtırasının ardından solcu yayınlara baskı başlıyor ve Ant dergisi kapatılıyor.")
@@ -136,7 +136,7 @@ CROP = {"wax": (0.38, 0.106, 0.18, 0.25), "cukurova1974": (0.0, 0.0, 0.07, 0.0)}
 PRONOUNCE = {}
 
 THUMB = {"image": "wax", "crop": (0.0, 0.03, 0.6), "line1": "YAŞAR KEMAL",
-         "line2": ["BÖLÜM 3", "İNCE MEMED"], "tagline": "Mini dizi · Bir gazeteci nasıl dünya yazarı oldu?"}
+         "line2": ["BÖLÜM 3", "İNCE MEMED"], "tagline": "Bir gazeteci nasıl dünya yazarı oldu?"}
 
 YOUTUBE = {
     "title": "Yaşar Kemal | Bölüm 3: İnce Memed (Mini Dizi)",
