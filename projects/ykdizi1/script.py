@@ -139,7 +139,10 @@ CLIP_TAIL = 0.06
 CHAPTER_SEC = 3.8
 TITLE_SEC = 5.0
 CROP = {"wax": (0.38, 0.106, 0.18, 0.25), "cukurova1974": (0.0, 0.0, 0.07, 0.0)}
-PRONOUNCE = {}
+# the narrator reads Yaşar Kemal's quotes too: TTS-only punctuation so the multilingual voice stays in Turkish
+# (the on-screen quote and subtitles keep the original wording)
+PRONOUNCE = {"camide, o, namaz": "camide o namaz", "yanındaydım… Ardından": "yanındaydım, ardından",
+             "buldum. Günlerce": "buldum, günlerce", "Yok. Kalem": "Yok; kalem"}
 
 MAP = {
     "title": "1915: Bir buçuk yıl süren göç",
