@@ -94,490 +94,490 @@ Orada Sait Faik ve Sabahattin
 Eyüboğlu gibi isimlerle tanışıyor.
 
 22
-00:01:14,434 --> 00:01:19,544
+00:01:14,434 --> 00:01:19,022
 Nadir Beyden gelen mektubu elime alınca
 neredeyse sevincimden uçacaktım.
 
 23
-00:01:20,018 --> 00:01:23,805
+00:01:19,496 --> 00:01:23,283
 Nadir Nadi, onu görüşmek
 için gazeteye davet ediyor.
 
 24
-00:01:24,018 --> 00:01:26,343
+00:01:23,496 --> 00:01:25,821
 Ama kapıdaki görevli kötü haberi veriyor:
 
 25
-00:01:26,668 --> 00:01:28,543
+00:01:26,146 --> 00:01:28,021
 Nadir Bey Avrupa'ya gitmiş.
 
 26
-00:01:28,702 --> 00:01:31,502
+00:01:28,180 --> 00:01:30,980
 Sonraki gidişlerinde
 de kapıdan çevriliyor.
 
 27
-00:01:31,714 --> 00:01:33,289
+00:01:31,192 --> 00:01:32,767
 Sonunda nedenini anlıyor:
 
 28
-00:01:33,502 --> 00:01:35,827
+00:01:32,980 --> 00:01:35,305
 üstü başı yüzünden içeri alınmıyor.
 
 29
-00:01:35,986 --> 00:01:40,616
+00:01:35,464 --> 00:01:40,094
 Gazetenin karşısındaki bir dükkândan Nadir
 Nadi'yi telefonla arıyor ve olanları
 
 30
-00:01:40,636 --> 00:01:41,461
+00:01:40,114 --> 00:01:40,939
 anlatıyor.
 
 31
-00:01:41,620 --> 00:01:44,895
+00:01:41,098 --> 00:01:44,373
 Nadir Nadi ona çok güzel
 bir dili olduğunu söylüyor.
 
 32
-00:01:45,120 --> 00:01:50,245
+00:01:44,598 --> 00:01:49,723
 Bebek gazetede tefrika edilecek; üstelik
 ona röportaj yazarlığı teklif ediliyor.
 
 33
-00:01:50,404 --> 00:01:52,829
+00:01:49,882 --> 00:01:52,307
 İlk görev yeri: Diyarbakır.
 
 34
-00:01:52,988 --> 00:01:56,938
+00:01:52,466 --> 00:01:56,416
 Yola çıkmadan önce Ankara'ya,
 Abidin Dino'nun yanına gidiyor.
 
 35
-00:01:57,163 --> 00:02:01,175
+00:01:56,641 --> 00:02:00,654
 Dino'nun tavsiyesiyle yazılarını yeni
 bir adla imzalamaya karar veriyor:
 
 36
-00:02:01,475 --> 00:02:02,513
+00:02:00,954 --> 00:02:01,991
 Yaşar Kemal.
 
 37
-00:02:02,672 --> 00:02:05,659
+00:02:02,150 --> 00:02:05,138
 Diyarbakır'da tarihi
 surların çevresini geziyor.
 
 38
-00:02:05,884 --> 00:02:09,547
+00:02:05,362 --> 00:02:09,025
 Dört sayfalık röportajını dört
 günde bitirip gazeteye yolluyor.
 
 39
-00:02:09,706 --> 00:02:11,881
+00:02:09,184 --> 00:02:11,359
 Diyarbakır'dan sonra Van'a gidiyor.
 
 40
-00:02:12,106 --> 00:02:15,581
+00:02:11,584 --> 00:02:15,059
 Röportajlarının yayımlanıp
 yayımlanmadığını bile bilmiyor.
 
 41
-00:02:15,740 --> 00:02:19,957
+00:02:15,218 --> 00:02:19,435
 Van'da bindiği bir vapurda, bir
 yüzbaşının elindeki Cumhuriyet gazetesini
 
 42
-00:02:19,977 --> 00:02:24,115
+00:02:19,456 --> 00:02:23,593
 istiyor. Röportajları Anadolu
 Notları başlığıyla yayımlanmış.
 
 43
-00:02:24,274 --> 00:02:27,236
+00:02:23,752 --> 00:02:26,714
 İstanbul'a döndüğünde
 röportajlarının ses getirdiğini,
 
 44
-00:02:27,461 --> 00:02:30,049
+00:02:26,939 --> 00:02:29,527
 artık birçok kişinin
 onu tanıdığını görüyor.
 
 45
-00:02:30,208 --> 00:02:32,558
+00:02:29,686 --> 00:02:32,036
 Gazete için röportajlar hazırlıyor.
 
 46
-00:02:32,783 --> 00:02:37,600
+00:02:32,261 --> 00:02:37,078
 Anadolu'yu köy köy dolaşıyor; yoksulluğu,
 kuraklığı ve unutulmuş insanları
 
 47
-00:02:37,620 --> 00:02:38,433
+00:02:37,098 --> 00:02:37,911
 anlatıyor.
 
 48
-00:02:38,592 --> 00:02:41,667
+00:02:38,070 --> 00:02:41,145
 Yanan Ormanlarda Elli
 Gün, Çukurova Yana Yana,
 
 49
-00:02:41,779 --> 00:02:44,067
+00:02:41,257 --> 00:02:43,545
 Dünyanın En Büyük Çiftliğinde Yedi Gün…
 
 50
-00:02:44,292 --> 00:02:47,129
+00:02:43,770 --> 00:02:46,607
 Bu röportajlar okurları
 derinden etkiliyor.
 
 51
-00:02:47,288 --> 00:02:51,993
+00:02:46,767 --> 00:02:51,471
 Dünyanın En Büyük Çiftliğinde Yedi Gün
 ile 1955'te Gazeteciler Cemiyeti'nin
 
 52
-00:02:52,013 --> 00:02:56,801
+00:02:51,492 --> 00:02:56,279
 ödülünü kazanıyor. Kapadokya'yı anlattığı
 Peri Bacaları da bu yılların ürünü.
 
 53
-00:02:56,960 --> 00:03:01,227
+00:02:56,438 --> 00:03:00,706
 Gazetedeki yazılarını yıllar sonra Taş
 Çatlasa ve Baldaki Tuz adlı kitaplarda
 
 54
-00:03:01,247 --> 00:03:02,085
+00:03:00,726 --> 00:03:01,563
 toplayacak.
 
 55
-00:03:02,244 --> 00:03:05,994
+00:03:01,722 --> 00:03:05,472
 1952'de ilk öykü kitabı
 Sarı Sıcak yayımlanıyor.
 
 56
-00:03:06,219 --> 00:03:10,131
+00:03:05,697 --> 00:03:09,610
 İçindeki Bebek öyküsü de daha
 önce bu gazetede tefrika edilmiş.
 
 57
-00:03:10,290 --> 00:03:12,578
+00:03:09,769 --> 00:03:12,056
 Aynı yıl hayatının kadınıyla evleniyor:
 
 58
-00:03:12,778 --> 00:03:13,990
+00:03:12,256 --> 00:03:13,469
 Thilda Serrero.
 
 59
-00:03:14,149 --> 00:03:18,412
+00:03:13,628 --> 00:03:17,890
 Thilda, İstanbul'un köklü bir
 Sefarad Yahudi ailesinden geliyor.
 
 60
-00:03:18,637 --> 00:03:22,962
+00:03:18,115 --> 00:03:22,440
 Dedesi, Sultan İkinci Abdülhamit'in
 başhekimi Jak Mandil Paşa.
 
 61
-00:03:23,121 --> 00:03:27,751
+00:03:22,599 --> 00:03:27,229
 Thilda, eşinin on yedi kitabını
 İngilizceye çevirecek ve ömür boyu onun
 
 62
-00:03:27,771 --> 00:03:29,396
+00:03:27,249 --> 00:03:28,874
 en büyük destekçisi olacak.
 
 63
-00:03:29,555 --> 00:03:34,135
+00:03:29,033 --> 00:03:33,613
 İngilizce konuşan okurlar, Yaşar Kemal'in
 romanlarının çoğunu onun çevirileriyle
 
 64
-00:03:34,155 --> 00:03:34,930
+00:03:33,633 --> 00:03:34,408
 okuyacak.
 
 65
-00:03:35,089 --> 00:03:37,764
+00:03:34,567 --> 00:03:37,242
 Evlilikleri neredeyse elli yıl sürecek.
 
 66
-00:03:37,989 --> 00:03:39,364
+00:03:37,467 --> 00:03:38,842
 Bir oğulları oluyor:
 
 67
-00:03:39,651 --> 00:03:40,464
+00:03:39,130 --> 00:03:39,942
 Raşit.
 
 68
-00:03:44,423 --> 00:03:48,798
+00:03:43,901 --> 00:03:48,276
 Yaşar Kemal bir romana 1947'de
 başlamış ama yarım bırakmış.
 
 69
-00:03:48,957 --> 00:03:53,857
+00:03:48,435 --> 00:03:53,335
 Bu romanı yazmasının nedeni, eşkıya
 olan amcasının oğlunun dağda vurulması.
 
 70
-00:03:54,016 --> 00:03:58,728
+00:03:53,494 --> 00:03:58,207
 Bir ayrıntı daha: Bu hikâye önce bir
 film senaryosu olarak kaleme alınıyor.
 
 71
-00:03:58,941 --> 00:04:03,516
+00:03:58,419 --> 00:04:02,994
 Senaryoyu isteyenlerle anlaşamayınca
 Yaşar Kemal onu roman olarak yazıyor.
 
 72
-00:04:03,675 --> 00:04:07,887
+00:04:03,153 --> 00:04:07,365
 1953 ve 1954'te romanı sonunda bitiriyor.
 
 73
-00:04:08,112 --> 00:04:11,287
+00:04:07,590 --> 00:04:10,766
 Roman, Cumhuriyet gazetesinde
 tefrika ediliyor.
 
 74
-00:04:11,446 --> 00:04:14,609
+00:04:10,924 --> 00:04:14,087
 Kahramanı, Toroslar'ın
 yoksul bir köyünden ince,
 
 75
-00:04:14,709 --> 00:04:15,984
+00:04:14,187 --> 00:04:15,462
 çelimsiz bir çocuk:
 
 76
-00:04:16,121 --> 00:04:16,784
+00:04:15,600 --> 00:04:16,262
 Memed.
 
 77
-00:04:16,943 --> 00:04:20,018
+00:04:16,421 --> 00:04:19,496
 Memed'in köyü, zalim Abdi Ağa'nın elinde.
 
 78
-00:04:20,243 --> 00:04:24,668
+00:04:19,721 --> 00:04:24,146
 Köylüler onun tarlalarında çalışıyor,
 ürünlerinin çoğunu ona veriyor.
 
 79
-00:04:24,827 --> 00:04:29,089
+00:04:24,305 --> 00:04:28,567
 Memed sevdiği kız Hatçe ile köyden
 kaçınca Abdi Ağa'nın öfkesi büyüyor.
 
 80
-00:04:29,314 --> 00:04:32,864
+00:04:28,793 --> 00:04:32,342
 Memed sonunda silaha sarılıp
 dağa çıkıyor ve eşkıya oluyor.
 
 81
-00:04:33,023 --> 00:04:35,086
+00:04:32,502 --> 00:04:34,564
 Ama sıradan bir eşkıya değil.
 
 82
-00:04:35,298 --> 00:04:38,773
+00:04:34,776 --> 00:04:38,252
 Ağaların zulmüne karşı yoksul
 köylülerin umudu oluyor.
 
 83
-00:04:38,932 --> 00:04:43,757
+00:04:38,411 --> 00:04:43,236
 Romandaki pek çok hikâye, Yaşar Kemal'in
 çocukluğunda dinlediklerinden geliyor.
 
 84
-00:04:43,982 --> 00:04:47,870
+00:04:43,461 --> 00:04:47,348
 Ünlü Çakırdikeni hikâyesini ona
 Kadirli'den Remzi Bey anlatmış.
 
 85
-00:04:48,029 --> 00:04:53,041
+00:04:47,507 --> 00:04:52,519
 1955'te İnce Memed kitap olarak
 yayımlanıyor ve büyük bir olay oluyor.
 
 86
-00:04:53,266 --> 00:04:56,804
+00:04:52,745 --> 00:04:56,282
 1956'da Varlık Roman
 Armağanı'nı kazanıyor.
 
 87
-00:04:56,963 --> 00:05:00,363
+00:04:56,441 --> 00:04:59,841
 İlk çevirisi 1957'de Bulgarca yapılıyor.
 
 88
-00:05:00,600 --> 00:05:04,525
+00:05:00,079 --> 00:05:04,003
 1959'da ise Nâzım Hikmet
 onu Rusçaya çeviriyor.
 
 89
-00:05:04,684 --> 00:05:10,152
+00:05:04,163 --> 00:05:09,630
 Roman, İngilizcede Memed, My Hawk adıyla
 yayımlanıyor ve Yaşar Kemal'e uluslararası
 
 90
-00:05:10,172 --> 00:05:11,397
+00:05:09,650 --> 00:05:10,875
 bir ün kazandırıyor.
 
 91
-00:05:11,556 --> 00:05:15,481
+00:05:11,034 --> 00:05:14,959
 İnce Memed'i bitirdikten sadece bir
 ay sonra yeni bir romana başlıyor:
 
 92
-00:05:15,743 --> 00:05:21,106
+00:05:15,222 --> 00:05:20,584
 Teneke. Çukurova'nın çeltik ağalarını
 anlatan bu roman da 1955'te çıkıyor.
 
 93
-00:05:21,265 --> 00:05:26,190
+00:05:20,743 --> 00:05:25,286
 İki romanı arka arkaya okursak, o
 romanları ayrı ayrı yazarların yazdığını
 
 94
-00:05:26,210 --> 00:05:26,999
+00:05:25,306 --> 00:05:26,006
 sanırız.
 
 95
-00:05:27,473 --> 00:05:29,798
+00:05:26,480 --> 00:05:28,805
 Bu roman tiyatroya da uyarlanıyor.
 
 96
-00:05:30,023 --> 00:05:34,336
+00:05:29,030 --> 00:05:33,342
 Yıllar sonra İtalyan besteci Fabio
 Vacchi onu bir operaya dönüştürecek;
 
 97
-00:05:34,586 --> 00:05:37,811
+00:05:33,592 --> 00:05:36,817
 opera 2007'de Milano'daki
 La Scala'da sahnelenecek.
 
 98
-00:05:37,970 --> 00:05:41,257
+00:05:36,976 --> 00:05:40,264
 İnce Memed zamanla kırktan
 fazla dile çevriliyor.
 
 99
-00:05:41,482 --> 00:05:46,595
+00:05:40,489 --> 00:05:45,601
 2017'de yüz kişilik bir jüri, onu Türk
 edebiyatının en iyi romanı seçiyor.
 
 100
-00:05:50,554 --> 00:05:54,379
+00:05:49,560 --> 00:05:53,385
 1960'larda Yaşar Kemal'in en
 verimli yılları başlıyor.
 
 101
-00:05:54,591 --> 00:05:59,059
+00:05:53,598 --> 00:05:58,065
 Orta Direk, Yer Demir Gök Bakır ve
 Ölmez Otu romanlarıyla Dağın Öte Yüzü
 
 102
-00:05:59,079 --> 00:06:00,354
+00:05:58,085 --> 00:05:59,360
 üçlemesini yazıyor.
 
 103
-00:06:00,513 --> 00:06:04,680
+00:05:59,519 --> 00:06:03,687
 Bu romanlar, Toros köylülerinin her
 yıl pamuk toplamak için Çukurova'ya
 
 104
-00:06:04,700 --> 00:06:05,888
+00:06:03,707 --> 00:06:04,894
 inişini anlatıyor.
 
 105
-00:06:06,047 --> 00:06:11,139
+00:06:05,053 --> 00:06:10,146
 Yer Demir Gök Bakır'dan uyarlanan oyun,
 1966'da Fransa'daki Nancy Tiyatro
 
 106
-00:06:11,159 --> 00:06:13,434
+00:06:10,166 --> 00:06:12,440
 Festivali'nde birincilik ödülü kazanıyor.
 
 107
-00:06:13,593 --> 00:06:18,498
+00:06:12,600 --> 00:06:17,505
 1963'te Cumhuriyet gazetesinden
 ayrılıyor ve kendini tamamen romanlarına
 
 108
-00:06:18,518 --> 00:06:19,218
+00:06:17,525 --> 00:06:18,225
 veriyor.
 
 109
-00:06:19,377 --> 00:06:21,040
+00:06:18,384 --> 00:06:20,046
 Sinema için de yazıyor.
 
 110
-00:06:21,265 --> 00:06:25,895
+00:06:20,271 --> 00:06:24,901
 Bu Vatanın Çocukları, Murad'ın Türküsü ve
 Ölüm Tarlası filmlerinin senaryolarını
 
 111
-00:06:25,915 --> 00:06:26,977
+00:06:24,921 --> 00:06:25,983
 o kaleme alıyor.
 
 112
-00:06:27,136 --> 00:06:32,479
+00:06:26,143 --> 00:06:31,485
 1967'de Köroğlu, Karacaoğlan ve Alageyik
 hikâyelerini Üç Anadolu Efsanesi
 
 113
-00:06:32,499 --> 00:06:33,999
+00:06:31,505 --> 00:06:33,005
 adıyla yeniden yazıyor.
 
 114
-00:06:34,158 --> 00:06:36,295
+00:06:33,164 --> 00:06:35,302
 Siyasetten de uzak durmuyor.
 
 115
-00:06:36,533 --> 00:06:41,475
+00:06:35,539 --> 00:06:40,482
 1962'de Türkiye İşçi Partisi'ne katılıyor
 ve partinin yöneticilerinden biri
 
 116
-00:06:41,495 --> 00:06:44,358
+00:06:40,502 --> 00:06:43,364
 oluyor. Partide sekiz yıl çalışıyor.
 
 117
-00:06:44,517 --> 00:06:49,103
+00:06:43,523 --> 00:06:47,578
 Halkın mutluluğunun önüne kim geçiyorsa
 ben sanatımla ve bütün hayatımla
 
 118
-00:06:49,123 --> 00:06:50,523
+00:06:47,598 --> 00:06:48,873
 onun karşısındayım.
 
 119
-00:06:50,997 --> 00:06:55,122
+00:06:49,347 --> 00:06:53,472
 1967'de arkadaşlarıyla birlikte
 Ant dergisini kuruyor.
 
 120
-00:06:55,281 --> 00:06:59,118
+00:06:53,631 --> 00:06:57,469
 1969'da İnce Memed'in
 ikinci cildi yayımlanıyor.
 
 121
-00:06:59,277 --> 00:07:04,632
+00:06:57,628 --> 00:07:02,983
 Ama 12 Mart 1971 muhtırasının ardından
 solcu yayınlara baskı başlıyor ve
 
 122
-00:07:04,652 --> 00:07:06,190
+00:07:03,003 --> 00:07:04,540
 Ant dergisi kapatılıyor.
 
 123
-00:07:06,349 --> 00:07:07,611
+00:07:04,699 --> 00:07:05,962
 Bir sonraki bölümde:
 
 124
-00:07:07,874 --> 00:07:12,266
+00:07:06,224 --> 00:07:10,617
 Efsaneler, sürgün yılları, Nobel'in
 kapısı ve yetmiş bir yaşında girdiği
 
 125
-00:07:12,286 --> 00:07:13,461
+00:07:10,637 --> 00:07:11,812
 bir mahkeme salonu.
 
 126
-00:07:14,019 --> 00:07:16,919
+00:07:12,370 --> 00:07:15,270
 Son bölümü kaçırmamak
 için kanala abone olun.
 
 127
-00:07:17,144 --> 00:07:19,257
+00:07:15,495 --> 00:07:17,607
 İzlediğiniz için teşekkürler.
 
