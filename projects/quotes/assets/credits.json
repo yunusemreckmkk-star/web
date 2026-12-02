@@ -542,5 +542,37 @@
   "source": "https://commons.wikimedia.org/wiki/File:Cemal_S%C3%BCreya_Bust_Maltepe.jpg",
   "width": 4640,
   "height": 3472
+ },
+ "kizkulesi": {
+  "title": "File:Maiden's Tower (Istanbul).jpg",
+  "artist": "Ali Sami",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Maiden%27s_Tower_(Istanbul).jpg",
+  "width": 2000,
+  "height": 1625
+ },
+ "martilar": {
+  "title": "File:Seagull at Istanbul Bosphorus.jpg",
+  "artist": "İsabellew14",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Seagull_at_Istanbul_Bosphorus.jpg",
+  "width": 4664,
+  "height": 3108
+ },
+ "siskiyol": {
+  "title": "File:The road will bring you through the fog. - Flickr - simon berger.jpg",
+  "artist": "simon from Austria",
+  "license": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:The_road_will_bring_you_through_the_fog._-_Flickr_-_simon_berger.jpg",
+  "width": 6217,
+  "height": 7774
+ },
+ "yalnizagac": {
+  "title": "File:The Lonely Tree Garda Lake Italy Fine Art Photography (188093893).jpeg",
+  "artist": "Giuseppe Milo",
+  "license": "CC BY 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:The_Lonely_Tree_Garda_Lake_Italy_Fine_Art_Photography_(188093893).jpeg",
+  "width": 2048,
+  "height": 1152
  }
 }
