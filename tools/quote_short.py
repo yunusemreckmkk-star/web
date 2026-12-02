@@ -227,11 +227,11 @@ def meta(quotes, name="alinti_shorts_basliklar.txt"):
                   "BAŞLIK: " + q.get("title", f"{q['author']} – {q['source']} | {flat[:50]}…"),
                   "AÇIKLAMA:",
                   f"“{q['text']}”",
-                  f"— {q['author']}, {q['source']}",
+                  f"— {q['author']}" + (f", {q['source']}" if q["source"] else ""),
                   *([q["note"]] if q.get("note") else []),
                   "",
                   ("Çeviri: Yazarım Kimdir (özgün metinden). " if q.get("original") else "")
-                  + "Portre: Wikimedia Commons, kamu malı.",
+                  + q.get("credit", "Portre: Wikimedia Commons, kamu malı."),
                   f"{tag} #edebiyat #alıntı #kitap #anlamlısözler #shorts",
                   ""]
     path = os.path.join(OUT, name)
