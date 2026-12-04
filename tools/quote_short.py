@@ -100,6 +100,11 @@ def wrap(text, f, width):
                 lines.append(cur)
                 cur = w
         lines.append(cur)
+        # no lone word on a paragraph's last line: pull one word down from the line above
+        if len(lines) >= 2 and " " not in lines[-1] and lines[-2].count(" ") >= 2:
+            head, last = lines[-2].rsplit(" ", 1)
+            if f.getlength(last + " " + lines[-1]) <= width:
+                lines[-2:] = [head, last + " " + lines[-1]]
     return lines
 
 
