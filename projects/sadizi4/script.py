@@ -34,7 +34,7 @@ V("atsiz", "in", focus=(0.5, 0.3))
 L("1944 baharı. Nihal Atsız, Orhun dergisinde Başbakan Şükrü Saracoğlu'na iki açık mektup yayımlıyor.")
 L("Devletin kadrolarına komünistlerin yerleştirildiğini öne sürüyor. Hedef aldığı isimlerden biri de eski arkadaşı Sabahattin Ali.")
 L("Onu herkesçe bilinen bir komünist olmakla, Atatürk'e ve İnönü'ye hakaret etmekle suçluyor ve vatan haini diye niteliyor.")
-L("Sabahattin Ali, Atsız'a hakaret davası açıyor.")
+L("Bunun üzerine Sabahattin Ali, Atsız'a hakaret davası açıyor.")
 V("atsiz_trial", "in", focus=(0.5, 0.45))
 CAP("Atsız mahkemeye giderken · 3 Mayıs 1944")
 L("İlk duruşma 26 Nisan 1944'te Ankara'da görülüyor. Salon dinleyicilerle dolu. Sabahattin Ali mahkemeye avukatsız geliyor.")
@@ -57,7 +57,7 @@ CAP("İstanbul · 1946")
 L("1946'da ailesini Ankara'da bırakıp İstanbul'a geliyor. Artık siyasetle daha yakından ilgilenmek istiyor.")
 L("Aziz Nesin'le birlikte haftalık bir mizah gazetesi çıkarıyorlar: Markopaşa. İlk sayı 25 Kasım 1946'da çıkıyor.")
 L("Gazetenin adı, Aziz Nesin'in daha önce Gerçek gazetesinde yazdığı Markopaşa'ya Şikâyet köşesinden geliyor.")
-L("Kadroda Rıfat Ilgaz ve Esat Adil de var. Karikatürleri Mim Uykusuz çiziyor. Başyazar Sabahattin Ali.")
+L("Kadroda Rıfat Ilgaz ve Esat Adil de var. Karikatürleri Mim Uykusuz çiziyor. Başyazar ise Sabahattin Ali.")
 L("Gazete, dönemin iktidarını sert bir dille eleştiriyor. Tirajı altmış yetmiş bine ulaşıyor. O yıllarda en çok satan gazetelerin tirajı bile elli bini geçmiyor.")
 L("Sayılar toplatılıyor, yazarlara dava üstüne dava açılıyor. Gazete bir ara şu notla çıkıyor: Yazarları hapishanede olmadığı zamanlar çıkar.")
 L("Kapatıldıkça yeni adlarla yeniden çıkıyor: Merhumpaşa, Malumpaşa, Ali Baba…")
@@ -131,7 +131,13 @@ CLIP_TAIL = 0.06
 CHAPTER_SEC = 3.8
 TITLE_SEC = 5.0
 CROP = {}
-PRONOUNCE = {}
+# TTS-only spelling and punctuation where the multilingual voice slipped into English or French
+# (each variant checked with Whisper; subtitles and quote cards keep the text)
+PRONOUNCE = {"Savcının elindeki": "Savcı'nın elindeki", "anlattık. Son bölüm": "anlattık; son bölüm",
+             "baharı. Nihal": "baharı: Nihal", "görülüyor. Salon": "görülüyor; salon", "yapıyor. Salona": "yapıyor; salona",
+             "Nasılsın": "Nasıl'sın", "var. Karikatürleri": "var; karikatürleri",
+             "eleştiriyor. Tirajı altmış yetmiş": "eleştiriyor; tirajı altmış, yetmiş", "kalıyor. Gazeteleri": "kalıyor; gazeteleri",
+             "yargılanıyor. Ama": "yargılanıyor; ama"}
 
 MAP = {
     "title": "1948: Son yolculuk",
