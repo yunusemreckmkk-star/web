@@ -167,7 +167,7 @@ YOUTUBE = {
 }
 
 SHORTS = [
-    {"id": "kirik_gozluk", "lines": (0, 0), "hook": "Savcı torbadan *kırık bir gözlük* çıkardı",
+    {"id": "kirik_gozluk", "lines": (0, 6), "hook": "Savcı torbadan *kırık bir gözlük* çıkardı",
      "title": "Aziz Nesin kırık gözlüğü görünce anladı 👓 | Sabahattin Ali, Bölüm 4",
      "desc": "Aziz Nesin, Sabahattin Ali'nin eşyalarını savcının odasında nasıl tanıdığını anlatıyor.",
      "tags": ["#SabahattinAli", "#AzizNesin", "#edebiyat", "#minidizi"]},
