@@ -150,5 +150,21 @@
   "source": "https://commons.wikimedia.org/wiki/File:Ulus_Square_in_the_night,_1940s_(16230095284).jpg",
   "width": 2000,
   "height": 1476
+ },
+ "nazim": {
+  "title": "File:Nâzım Hikmet, Berlin 1956.jpg",
+  "artist": "Hans-Joachim Koch",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:N%C3%A2z%C4%B1m_Hikmet,_Berlin_1956.jpg",
+  "width": 1600,
+  "height": 2267
+ },
+ "kuyucak1983": {
+  "title": "File:Kuyucak-Aydın 18 09 1983 Büyük Menderes Graben mit Aydın Dağları (Kara Dağ).jpg",
+  "artist": "Volker Höhfeld",
+  "license": "CC BY-SA 4.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Kuyucak-Ayd%C4%B1n_18_09_1983_B%C3%BCy%C3%BCk_Menderes_Graben_mit_Ayd%C4%B1n_Da%C4%9Flar%C4%B1_(Kara_Da%C4%9F).jpg",
+  "width": 4473,
+  "height": 2486
  }
 }
