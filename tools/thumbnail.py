@@ -74,7 +74,8 @@ def description():
     lines.append("0:00 " + Y["opening"])
     for c in ev["chapters"]:
         lines.append(f"{ts(c['start'])} Bölüm {c['no']}: {c['title']} ({c['years']})")
-    fin = next((m["t"] for m in ev["music"] if m["name"] == Y.get("closing_cue", "finale")), None)
+    # the closing cue may also open the episode (e.g. "tension"), so take its last use
+    fin = next((m["t"] for m in reversed(ev["music"]) if m["name"] == Y.get("closing_cue", "finale")), None)
     if fin:
         lines.append(f"{ts(fin)} {Y['closing']}")
     lines += ["", "💬 " + Y["question"],
