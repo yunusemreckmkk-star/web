@@ -166,5 +166,37 @@
   "source": "https://commons.wikimedia.org/wiki/File:Istranca_Ormanlar%C4%B1_-_panoramio.jpg",
   "width": 2304,
   "height": 1728
+ },
+ "atsiz": {
+  "title": "File:Nihâl Atsız -11.jpg",
+  "artist": "http://www.nihalatsiz.org/resimleri.html",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Nih%C3%A2l_Ats%C4%B1z_-11.jpg",
+  "width": 473,
+  "height": 650
+ },
+ "ulus_night": {
+  "title": "File:Ulus Square in the night, 1940s (16230095284).jpg",
+  "artist": "Directorate General of Press and Information",
+  "license": "No restrictions",
+  "source": "https://commons.wikimedia.org/wiki/File:Ulus_Square_in_the_night,_1940s_(16230095284).jpg",
+  "width": 2000,
+  "height": 1476
+ },
+ "bankalar": {
+  "title": "File:Bankalar Street, Ankara (13080311644).jpg",
+  "artist": "SALTOnline from Istanbul, Turkey",
+  "license": "No restrictions",
+  "source": "https://commons.wikimedia.org/wiki/File:Bankalar_Street,_Ankara_(13080311644).jpg",
+  "width": 1532,
+  "height": 953
+ },
+ "kazdaglari": {
+  "title": "File:Karlı Kaz Dağları - panoramio.jpg",
+  "artist": "Allen Turner",
+  "license": "CC BY-SA 3.0",
+  "source": "https://commons.wikimedia.org/wiki/File:Karl%C4%B1_Kaz_Da%C4%9Flar%C4%B1_-_panoramio.jpg",
+  "width": 2904,
+  "height": 1300
  }
 }
