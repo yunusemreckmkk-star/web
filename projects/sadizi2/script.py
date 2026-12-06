@@ -130,7 +130,9 @@ CLIP_TAIL = 0.06
 CHAPTER_SEC = 3.8
 TITLE_SEC = 5.0
 CROP = {}
-PRONOUNCE = {}
+# TTS-only punctuation where the multilingual voice slipped into English or Spanish (subtitles and quote cards keep the text)
+PRONOUNCE = {"yöneliyor. Bu": "yöneliyor; bu", "Hey anavatandan": "Hey, anavatandan", "yazıyor. Onlara": "yazıyor; onlara",
+             "aldırma. Ağladığın": "aldırma; ağladığın"}
 
 THUMB = {"image": "portrait", "crop": (0.0, 0.0, 0.62), "line1": "SABAHATTİN ALİ",
          "line2": ["BÖLÜM 2", "ALDIRMA GÖNÜL"], "tagline": "Bir şiir yüzünden 14 ay hapis"}
