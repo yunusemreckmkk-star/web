@@ -116,7 +116,9 @@ CLIP_TAIL = 0.06
 CHAPTER_SEC = 3.8
 TITLE_SEC = 5.0
 CROP = {}
-PRONOUNCE = {"Selbstporträt": "Zelbst portre"}
+# TTS-only punctuation where the multilingual voice slipped into English (subtitles keep the text)
+PRONOUNCE = {"Selbstporträt": "Zelbst portre", "genişliyor. Sabahattin": "genişliyor; Sabahattin",
+             "buluyor. İkisi": "buluyor; ikisi"}
 
 THUMB = {"image": "portrait", "crop": (0.0, 0.0, 0.62), "line1": "SABAHATTİN ALİ",
          "line2": ["BÖLÜM 3", "KÜRK MANTOLU MADONNA"], "tagline": "Bir çadırda, kırık bilekle yazıldı"}
