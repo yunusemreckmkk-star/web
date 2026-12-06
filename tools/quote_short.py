@@ -118,7 +118,7 @@ def layout(q):
         lines = wrap(q["text"], f, width)
         if poem and len(lines) > verses and size > 42:
             continue                      # a verse keeps its own line while the type can still shrink
-        if len(lines) <= 7 and max(f.getlength(l) for l in lines) <= width:
+        if len(lines) <= q.get("max_lines", 7) and max(f.getlength(l) for l in lines) <= width:
             break
     lh = int(size * 1.36)
     block_h = lh * len(lines)
