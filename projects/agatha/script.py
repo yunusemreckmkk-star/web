@@ -54,7 +54,7 @@ V("nurse", "in", focus=(0.5, 0.3))
 CAP("Torquay · 1915")
 L("Archie cephedeyken, Agatha kasabadaki hastanede gönüllü hemşire olarak çalışıyor. Sonra hastanenin eczanesine geçiyor.")
 V("poison1", "in", focus=(0.5, 0.5))
-L("İlaçları hazırlarken zehirleri yakından tanıyor: arsenik, striknin, morfin... Bu bilgi, yıllar boyunca romanlarında karşımıza çıkacak.")
+L("Orada ilaçları hazırlarken zehirleri yakından tanıyor: arsenik, striknin, morfin... Bu bilgi, yıllar boyunca romanlarında karşımıza çıkacak.")
 V("nuxvomica", "in", focus=(0.5, 0.5))
 L("Bir gün ablası ona meydan okuyor: İyi bir polisiye roman yazamazsın.")
 MUSIC("rise")
@@ -75,7 +75,7 @@ MUSIC("arrest")
 V("tour1922", "in", focus=(0.5, 0.4))
 L("1926 yılı, Agatha'nın hem zirvesi hem de dibi oluyor.")
 V("detective_mag", "in", focus=(0.5, 0.3), zoom=1.3)
-L("Roger Ackroyd Cinayeti yayımlanıyor. Romanın sonu öyle şaşırtıcı ki, bazı eleştirmenler okuru kandırdığını, kurallara aykırı olduğunu söylüyor.")
+L("Önce, Roger Ackroyd Cinayeti yayımlanıyor. Romanın sonu öyle şaşırtıcı ki, bazı eleştirmenler okuru kandırdığını, kurallara aykırı olduğunu söylüyor.")
 L("Sonunu söylemeyeceğiz. Ama bu tartışma, Agatha'yı bir anda ünlü yapıyor.")
 MUSIC("grief")
 V("rosalind", "in", focus=(0.5, 0.35))
@@ -159,7 +159,7 @@ SFX("applause", gain=0.7)
 V("jessel1953", "in", focus=(0.6, 0.35))
 L("Agatha, oyunun en fazla birkaç ay oynayacağını düşünüyor. Yanılıyor.")
 V("mousetrap70", "in", focus=(0.5, 0.45))
-L("Fare Kapanı, yetmiş yılı aşkın süredir sahneleniyor. Dünyanın en uzun süre oynanan tiyatro oyunu.")
+L("Oyun, yetmiş yılı aşkın süredir sahneleniyor. Dünyanın en uzun süre oynanan tiyatro oyunu.")
 L("Her gösterinin sonunda seyirciden tek bir şey isteniyor: Katilin kim olduğunu kimseye söylemeyin.")
 V("acropolis", "in", focus=(0.5, 0.35))
 L("Agatha, oyunun bütün telif gelirini, doğum günü hediyesi olarak torunu Mathew Prichard'a veriyor.")
@@ -170,7 +170,7 @@ L("1971'de Kraliçe İkinci Elizabeth, ona İngiltere'nin en yüksek onurlarınd
 CH("VII", "Perde", "1975 – 1976")
 MUSIC("death")
 V("ljubljana", "in", focus=(0.5, 0.35))
-L("1975'te, yıllardır kasada bekleyen roman yayımlanıyor: Perde. Hercule Poirot'nun son vakası. Ve ölümü.")
+L("1975 yılında, yıllardır kasada bekleyen roman yayımlanıyor: Perde. Hercule Poirot'nun son vakası. Ve ölümü.")
 L("Poirot öldüğünde, New York Times onun için ön sayfada bir ölüm ilanı yayımlıyor. Bunu yaşayan tek kurgusal karakter o.")
 L("Son romanlarında ise bir değişiklik vardı. Yıllar sonra araştırmacılar, bu kitaplarda kelime dağarcığının belirgin biçimde daraldığını buldu; Agatha'nın hayatının sonunda Alzheimer hastalığıyla mücadele ediyor olabileceğini öne sürdü.")
 V("grave", "up")
@@ -187,7 +187,7 @@ L("Kitapları gerçek hayatları bile kurtardı. 1977'de Londra'da bir hemşire,
 V("child2", "in", focus=(0.45, 0.4), zoom=1.3)
 L("Otobiyografisinde ise hayata dair şunları yazmıştı:")
 Q("Yaşamayı seviyorum. Bazen çılgınca, umutsuzca mutsuz oldum; ama tüm bunların içinde bile, sadece hayatta olmanın muhteşem bir şey olduğunu biliyorum.",
-  "Agatha Christie · Otobiyografi", voice="anna", pause=1.4)
+  "Agatha Christie · Otobiyografi", voice="narrator", pause=1.4)
 END()
 L("Sizin en sevdiğiniz Agatha Christie romanı hangisi? Yorumlarda yazın. İzlediğiniz için teşekkürler.", pause=1.5)
 
@@ -203,40 +203,12 @@ TITLE_SEC = 5.0
 NARRATOR_RATE = "+6%"      # akıcı, yavaş olmayan anlatım
 CROP = {}
 
-# Yabancı isimler kendi dillerindeki gibi okunsun (ekranda ve altyazıda özgün yazım kalır)
-PRONOUNCE = {
-    "Agatha Christie": "Egıta Kristi",
-    "Agatha": "Egıta",
-    "Christie": "Kristi",
-    "Archie": "Arçi",
-    "Torquay": "Torki",
-    "Frederick Miller": "Fredrik Milır",
-    "Clara": "Klera",
-    "Sherlock Holmes": "Şerlok Holms",
-    "Arthur Conan Doyle": "Artır Konın Doyl",
-    "Hercule Poirot": "Herkül Puaro",
-    "Poirot": "Puaro",
-    "Miss Marple": "Mis Marpıl",
-    "Marple": "Marpıl",
-    "Styles": "Stayls",
-    "Roger Ackroyd": "Rocır Ekroyd",
-    "Nancy Neele": "Nensi Nil",
-    "Teresa Neele": "Tıriza Nil",
-    "Neele": "Nil",
-    "Harrogate": "Herıgıt",
-    "Swan Hydropathic": "Suon Haydropetik",
-    "Max Mallowan": "Meks Melovın",
-    "Mallowan": "Melovın",
-    "Mathew Prichard": "Metyu Priçırd",
-    "Elizabeth": "Elizabet",
-    "Dame": "Deym",
-    "New York Times": "Nyu York Tayms",
-    "Guinness": "Ginıs",
-    "Surrey": "Sarri",
-    "Lindbergh": "Lindberg",
-    "Mary Westmacott": "Meri Vestmıkot",
-    "Alzheimer": "Alzaymır",
-}
+# William yabancı isimleri (Agatha Christie, Poirot, Torquay...) kendi dillerinde okur. Buraya yalnızca
+# Whisper kontrolünde çıkan okunuş düzeltmeleri girer; ekrandaki ve altyazıdaki yazım değişmez.
+PRONOUNCE = {"çocuk. Saatlerce": "çocuk; saatlerce", "ediyor. Torquay'de": "ediyor; Torquay'de",
+             "söylemeyeceğiz. Ama": "söylemeyeceğiz; ama", "ölüyor. Agatha yıkılıyor": "ölüyor; Agatha yıkılıyor",
+             "şüpheleniyor. Göletler": "şüpheleniyor; göletler", "aranıyor. Gazeteler": "aranıyor; gazeteler",
+             "seviyorum. Bazen": "seviyorum; bazen", "yazın. İzlediğiniz": "yazın; izlediğiniz"}
 
 MAP = {
     "title": "Doğu Ekspresi ile Bağdat'a · 1928",
@@ -291,4 +263,5 @@ SHORTS = [
      "tags": ["#AgathaChristie", "#FareKapanı", "#tiyatro", "#edebiyat"]},
 ]
 
-NARRATOR_VOICE = "tr-TR-AhmetNeural"  # bu video Ahmet ile üretildi
+NARRATOR_VOICE = "en-AU-WilliamMultilingualNeural"  # ana anlatıcı; ilk sürüm Ahmet ile üretilmişti
+PRONOUNCE_WITH_MULTILINGUAL = True

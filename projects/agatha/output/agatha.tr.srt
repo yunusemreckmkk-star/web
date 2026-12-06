@@ -1,762 +1,752 @@
 1
-00:00:00,860 --> 00:00:07,158
+00:00:00,860 --> 00:00:06,778
 4 Aralık 1926. İngiltere'nin güneyinde,
 ıssız bir tepenin kenarında terk
 
 2
-00:00:07,178 --> 00:00:08,590
+00:00:06,798 --> 00:00:08,447
 edilmiş bir araba bulunuyor.
 
 3
-00:00:08,749 --> 00:00:12,047
+00:00:08,607 --> 00:00:12,244
 İçinde bir kürk manto, bir
 valiz ve bir ehliyet var.
 
 4
-00:00:12,968 --> 00:00:14,969
+00:00:12,457 --> 00:00:14,732
 Ama arabanın sahibi ortada yok.
 
 5
-00:00:15,128 --> 00:00:16,877
+00:00:14,891 --> 00:00:16,616
 Ehliyetin üzerindeki isim:
 
 6
-00:00:16,897 --> 00:00:21,042
+00:00:16,853 --> 00:00:20,666
 Agatha Christie. İngiltere'nin
 yükselen polisiye yazarı.
 
 7
-00:00:21,201 --> 00:00:25,514
+00:00:20,825 --> 00:00:25,175
 Sonraki günlerde ülke tarihinin en büyük
 kayıp aramalarından biri başlıyor.
 
 8
-00:00:26,493 --> 00:00:29,084
+00:00:25,400 --> 00:00:28,325
 Binden fazla polis, binlerce gönüllü...
 
 9
-00:00:30,089 --> 00:00:31,772
+00:00:28,550 --> 00:00:30,299
 Uçaklar bile havalanıyor.
 
 10
-00:00:31,931 --> 00:00:34,647
+00:00:30,458 --> 00:00:33,258
 Sherlock Holmes'un yaratıcısı
 Arthur Conan Doyle,
 
 11
-00:00:34,667 --> 00:00:37,011
+00:00:33,433 --> 00:00:36,121
 onun bir eldivenini alıp
 bir medyuma götürüyor.
 
 12
-00:00:37,170 --> 00:00:39,289
+00:00:36,280 --> 00:00:38,267
 Gazeteler her gün manşet atıyor:
 
 13
-00:00:39,316 --> 00:00:42,576
+00:00:38,593 --> 00:00:41,642
 Kocası mı öldürdü? Kendini mi öldürdü?
 
 14
-00:00:43,488 --> 00:00:45,819
+00:00:41,867 --> 00:00:44,655
 Yoksa bu, yeni bir romanın reklamı mı?
 
 15
-00:00:45,978 --> 00:00:49,595
+00:00:44,814 --> 00:00:48,614
 Ve tam on bir gün sonra, onu
 yüzlerce kilometre uzakta,
 
 16
-00:00:49,646 --> 00:00:50,881
+00:00:48,676 --> 00:00:50,114
 bir otelde buluyorlar.
 
 17
-00:00:51,813 --> 00:00:53,413
+00:00:50,339 --> 00:00:52,039
 Hem de başka bir isimle.
 
 18
-00:00:53,572 --> 00:00:56,175
+00:00:52,198 --> 00:00:54,923
 Ne olduğunu hayatı boyunca hiç anlatmadı.
 
 19
-00:00:57,107 --> 00:00:59,462
+00:00:55,148 --> 00:00:58,098
 Bu, kendi hayatındaki en büyük gizemdi.
 
 20
-00:00:59,621 --> 00:01:03,828
+00:00:58,257 --> 00:01:02,594
 İşte dünyanın en çok okunan polisiye
 yazarı Agatha Christie'nin hikâyesi.
 
 21
-00:01:12,850 --> 00:01:19,867
+00:01:11,616 --> 00:01:18,184
 15 Eylül 1890. İngiltere'nin güneybatısında,
 deniz kenarındaki Torquay kasabasında
 
 22
-00:01:19,887 --> 00:01:21,547
+00:01:18,204 --> 00:01:20,129
 bir kız çocuğu dünyaya geliyor.
 
 23
-00:01:21,706 --> 00:01:24,556
+00:01:20,288 --> 00:01:23,675
 Babası Frederick Miller,
 varlıklı bir Amerikalı.
 
 24
-00:01:25,488 --> 00:01:29,046
+00:01:23,888 --> 00:01:27,625
 Annesi Clara ise hayal gücü
 geniş, sıra dışı bir kadın.
 
 25
-00:01:29,205 --> 00:01:30,841
+00:01:27,784 --> 00:01:29,797
 Agatha hiç okula gitmiyor.
 
 26
-00:01:31,820 --> 00:01:35,991
+00:01:30,009 --> 00:01:34,622
 Annesi, çocukların sekiz yaşından
 önce okumaması gerektiğine inanıyor.
 
 27
-00:01:36,974 --> 00:01:40,626
+00:01:34,834 --> 00:01:39,009
 Ama küçük Agatha, beş yaşında
 okumayı kendi kendine öğreniyor.
 
 28
-00:01:40,785 --> 00:01:45,684
+00:01:39,168 --> 00:01:42,931
 Yalnız bir çocuk. Saatlerce
 hayali arkadaşlarıyla oynuyor,
 
 29
-00:01:45,723 --> 00:01:47,406
+00:01:43,093 --> 00:01:44,918
 kafasında hikâyeler kuruyor.
 
 30
-00:01:47,565 --> 00:01:49,708
+00:01:45,077 --> 00:01:47,415
 On bir yaşındayken babası ölüyor.
 
 31
-00:01:50,687 --> 00:01:52,689
+00:01:47,627 --> 00:01:49,740
 Aile maddi sıkıntıya düşüyor.
 
 32
-00:01:52,848 --> 00:01:55,734
+00:01:49,899 --> 00:01:52,949
 Gençliğinde Paris'te şan
 ve piyano eğitimi alıyor.
 
 33
-00:01:56,713 --> 00:01:58,691
+00:01:53,174 --> 00:01:55,274
 Hayali opera sanatçısı olmak.
 
 34
-00:01:59,626 --> 00:02:02,016
+00:01:55,499 --> 00:01:58,111
 Ama sahne korkusu buna izin vermiyor.
 
 35
-00:02:02,175 --> 00:02:05,993
+00:01:58,270 --> 00:02:02,208
 1912'de bir dansta, yakışıklı
 bir pilotla tanışıyor:
 
 36
-00:02:06,043 --> 00:02:06,948
+00:02:02,470 --> 00:02:03,545
 Archie Christie.
 
 37
-00:02:07,107 --> 00:02:12,139
+00:02:03,704 --> 00:02:08,892
 Birinci Dünya Savaşı patlarken,
 1914'ün Noel arifesinde evleniyorlar.
 
 38
-00:02:16,098 --> 00:02:20,741
+00:02:12,851 --> 00:02:17,814
 Archie cephedeyken, Agatha kasabadaki
 hastanede gönüllü hemşire olarak çalışıyor.
 
 39
-00:02:21,708 --> 00:02:24,052
+00:02:18,026 --> 00:02:20,651
 Sonra hastanenin eczanesine geçiyor.
 
 40
-00:02:24,211 --> 00:02:27,108
-İlaçları hazırlarken
+00:02:20,810 --> 00:02:23,923
+Orada ilaçları hazırlarken
 zehirleri yakından tanıyor:
 
 41
-00:02:27,182 --> 00:02:29,148
+00:02:24,285 --> 00:02:26,723
 arsenik, striknin, morfin...
 
 42
-00:02:30,080 --> 00:02:33,697
+00:02:26,947 --> 00:02:30,760
 Bu bilgi, yıllar boyunca
 romanlarında karşımıza çıkacak.
 
 43
-00:02:33,856 --> 00:02:36,129
+00:02:30,919 --> 00:02:33,069
 Bir gün ablası ona meydan okuyor:
 
 44
-00:02:36,215 --> 00:02:38,122
+00:02:33,282 --> 00:02:35,507
 İyi bir polisiye roman yazamazsın.
 
 45
-00:02:38,281 --> 00:02:40,554
+00:02:35,666 --> 00:02:40,408
 Agatha bu meydan okumayı kabul ediyor.
+Torquay'de o sıralar savaştan kaçmış
 
 46
-00:02:41,521 --> 00:02:45,398
-Torquay'de o sıralar savaştan kaçmış
+00:02:40,428 --> 00:02:42,266
 Belçikalı mülteciler yaşıyor.
 
 47
-00:02:46,380 --> 00:02:48,216
+00:02:42,490 --> 00:02:44,766
 Ve aklına bir dedektif geliyor:
 
 48
-00:02:48,375 --> 00:02:52,058
+00:02:44,924 --> 00:02:48,974
 Kısa boylu, yumurta kafalı,
 bıyıklarına özenle şekil veren,
 
 49
-00:02:52,078 --> 00:02:53,914
+00:02:49,112 --> 00:02:51,137
 kibirli ama dâhi bir Belçikalı.
 
 50
-00:02:54,858 --> 00:02:57,319
+00:02:51,350 --> 00:02:54,262
 Gücünü, küçük gri hücrelerinden alıyor.
 
 51
-00:02:57,478 --> 00:02:58,878
+00:02:54,421 --> 00:02:56,696
 Adı: Hercule Poirot.
 
 52
-00:02:59,037 --> 00:03:03,463
+00:02:56,855 --> 00:03:02,005
 İşin ilginç yanı, Agatha zamanla
 Poirot'dan bıkacak; onu kendini beğenmiş,
 
 53
-00:03:03,483 --> 00:03:05,143
+00:03:02,055 --> 00:03:03,755
 yorucu bir adam olarak anacak.
 
 54
-00:03:06,016 --> 00:03:10,387
+00:03:03,968 --> 00:03:08,705
 Ama okurlar onu öyle sevecek ki,
 yazarı ondan asla kurtulamayacak.
 
 55
-00:03:10,546 --> 00:03:15,331
+00:03:08,864 --> 00:03:13,826
 İlk romanı Styles'taki Esrarengiz Olay,
 yayınevlerinden tek tek geri çevriliyor.
 
 56
-00:03:16,310 --> 00:03:19,821
+00:03:14,039 --> 00:03:17,801
 Ancak 1920'de, tam dört
 yıl sonra yayımlanıyor.
 
 57
-00:03:19,980 --> 00:03:24,582
+00:03:17,960 --> 00:03:22,740
 Bir eczacılık dergisi bile, kitaptaki
 zehirlenmenin ne kadar doğru anlatıldığını
 
 58
-00:03:24,602 --> 00:03:25,106
+00:03:22,760 --> 00:03:23,460
 övüyor.
 
 59
-00:03:29,065 --> 00:03:33,142
+00:03:27,419 --> 00:03:31,732
 1926 yılı, Agatha'nın hem
 zirvesi hem de dibi oluyor.
 
 60
-00:03:33,301 --> 00:03:35,385
-Roger Ackroyd Cinayeti yayımlanıyor.
+00:03:31,891 --> 00:03:35,016
+Önce, Roger Ackroyd Cinayeti yayımlanıyor.
 
 61
-00:03:36,353 --> 00:03:40,684
+00:03:35,241 --> 00:03:39,716
 Romanın sonu öyle şaşırtıcı ki, bazı
 eleştirmenler okuru kandırdığını,
 
 62
-00:03:40,704 --> 00:03:42,481
+00:03:39,866 --> 00:03:41,866
 kurallara aykırı olduğunu söylüyor.
 
 63
-00:03:42,640 --> 00:03:44,229
-Sonunu söylemeyeceğiz.
+00:03:42,025 --> 00:03:46,975
+Sonunu söylemeyeceğiz. Ama bu tartışma,
+Agatha'yı bir anda ünlü yapıyor.
 
 64
-00:03:45,114 --> 00:03:47,929
-Ama bu tartışma, Agatha'yı
-bir anda ünlü yapıyor.
+00:03:47,134 --> 00:03:51,172
+Aynı yıl, çok sevdiği annesi
+ölüyor. Agatha yıkılıyor.
 
 65
-00:03:48,088 --> 00:03:50,420
-Aynı yıl, çok sevdiği annesi ölüyor.
+00:03:51,409 --> 00:03:56,039
+Ve birkaç ay sonra Archie, başka bir kadına
+âşık olduğunu ve boşanmak istediğini
 
 66
-00:03:51,399 --> 00:03:57,051
-Agatha yıkılıyor. Ve birkaç ay sonra
-Archie, başka bir kadına âşık olduğunu
+00:03:56,059 --> 00:03:57,884
+söylüyor. Kadının adı:
 
 67
-00:03:57,071 --> 00:03:58,766
-ve boşanmak istediğini söylüyor.
+00:03:58,259 --> 00:03:59,434
+Nancy Neele.
 
 68
-00:03:59,748 --> 00:04:01,384
-Kadının adı: Nancy Neele.
-
-69
-00:04:01,543 --> 00:04:05,891
+00:03:59,593 --> 00:04:04,568
 3 Aralık gecesi, Agatha kızını yatırıyor,
 arabasına binip evden çıkıyor.
 
-70
-00:04:06,858 --> 00:04:07,881
+69
+00:04:04,793 --> 00:04:06,093
 Ve kayboluyor.
 
-71
-00:04:08,040 --> 00:04:09,983
+70
+00:04:06,252 --> 00:04:09,714
 Polis, Archie'den şüpheleniyor.
+Göletler taranıyor,
 
-72
-00:04:10,950 --> 00:04:13,942
-Göletler taranıyor, ormanlar
-didik didik aranıyor.
-
-73
-00:04:14,912 --> 00:04:17,668
+71
+00:04:09,814 --> 00:04:14,702
+ormanlar didik didik aranıyor.
 Gazeteler, ipucu verene ödül vadediyor.
 
-74
-00:04:17,827 --> 00:04:21,374
+72
+00:04:14,861 --> 00:04:18,498
 On bir gün sonra, kuzeydeki
 kaplıca kasabası Harrogate'te,
 
-75
-00:04:21,424 --> 00:04:24,145
+73
+00:04:18,673 --> 00:04:21,724
 bir otelin müzisyenleri
 tanınmış bir yüz fark ediyor.
 
-76
-00:04:24,304 --> 00:04:26,848
+74
+00:04:21,882 --> 00:04:24,870
 Agatha, Swan Hydropathic
 Oteli'nde kalıyor.
 
-77
-00:04:27,815 --> 00:04:31,762
+75
+00:04:25,095 --> 00:04:29,020
 Otele kaydolurken kullandığı isim
 ise herkesi şaşkına çeviriyor:
 
-78
-00:04:31,921 --> 00:04:36,184
+76
+00:04:29,169 --> 00:04:33,469
 Teresa Neele. Yani, kocasının
 sevgilisinin soyadı.
 
-79
-00:04:36,406 --> 00:04:38,396
+77
+00:04:33,691 --> 00:04:35,766
 Doktorlar hafıza kaybı diyor.
 
-80
-00:04:39,375 --> 00:04:43,364
+78
+00:04:35,991 --> 00:04:40,196
 Kimileri bunun bir reklam numarası,
 kimileri de kocasından intikam olduğunu
 
-81
-00:04:43,384 --> 00:04:44,030
+79
+00:04:40,216 --> 00:04:41,041
 düşünüyor.
 
-82
-00:04:44,189 --> 00:04:48,006
+80
+00:04:41,200 --> 00:04:45,487
 Agatha, otobiyografisinde bile bu
 on bir güne tek satır ayırmıyor.
 
-83
-00:04:48,985 --> 00:04:51,883
+81
+00:04:45,712 --> 00:04:48,687
 1928'de Archie ile boşanıyorlar.
 
-84
-00:04:55,842 --> 00:05:00,881
+82
+00:04:52,647 --> 00:04:57,602
 Hayatını yeniden kurmak isteyen Agatha,
 1928 sonbaharında tek başına bir
 
-85
-00:05:00,901 --> 00:05:02,796
+83
+00:04:57,622 --> 00:04:59,909
 trene biniyor: Doğu Ekspresi.
 
-86
-00:05:02,955 --> 00:05:07,440
+84
+00:05:00,068 --> 00:05:04,898
 Londra'dan Paris'e, oradan İstanbul'a,
 ve sonra Bağdat'a uzanan uzun bir
 
-87
-00:05:07,460 --> 00:05:08,117
+85
+00:05:04,918 --> 00:05:05,655
 yolculuk.
 
-88
-00:05:08,276 --> 00:05:10,667
+86
+00:05:05,815 --> 00:05:08,314
 İstanbul'da Pera Palas Oteli'nde kalıyor.
 
-89
-00:05:11,634 --> 00:05:15,628
+87
+00:05:08,527 --> 00:05:12,502
 Efsaneye göre, yıllar sonra en
 ünlü romanlarından birini burada,
 
-90
-00:05:15,702 --> 00:05:17,834
+88
+00:05:12,665 --> 00:05:15,039
 411 numaralı odada yazacaktı.
 
-91
-00:05:18,792 --> 00:05:21,183
+89
+00:05:15,264 --> 00:05:18,139
 Bugün o oda, onun adıyla korunuyor.
 
-92
-00:05:21,342 --> 00:05:24,546
+90
+00:05:18,298 --> 00:05:21,823
 Irak'ta, antik Ur kentinin
 kazısını ziyaret ediyor.
 
-93
-00:05:25,513 --> 00:05:30,074
+91
+00:05:22,061 --> 00:05:26,599
 Ve 1930'daki ikinci ziyaretinde,
 genç bir arkeologla tanışıyor:
 
-94
-00:05:30,136 --> 00:05:31,029
+92
+00:05:26,923 --> 00:05:28,236
 Max Mallowan.
 
-95
-00:05:31,188 --> 00:05:33,649
+93
+00:05:28,395 --> 00:05:31,107
 Max, ondan on dört yaş küçük.
 
-96
-00:05:34,570 --> 00:05:36,323
+94
+00:05:31,320 --> 00:05:33,183
 Ama aynı yıl evleniyorlar.
 
-97
-00:05:37,270 --> 00:05:39,979
+95
+00:05:33,407 --> 00:05:36,432
 Bu evlilik, ömrünün sonuna kadar sürecek.
 
-98
-00:05:40,138 --> 00:05:44,399
+96
+00:05:36,591 --> 00:05:40,984
 Agatha, yıllarca kocasıyla birlikte
 Suriye ve Irak çöllerindeki kazılara
 
-99
-00:05:44,419 --> 00:05:48,523
+97
+00:05:41,004 --> 00:05:44,566
 katılıyor. Hatta binlerce
 yıllık fildişi eserleri,
 
-100
-00:05:48,543 --> 00:05:50,226
+98
+00:05:44,716 --> 00:05:46,529
 kendi yüz kremiyle temizliyor.
 
-101
-00:05:50,385 --> 00:05:55,908
+99
+00:05:46,688 --> 00:05:52,368
 1929'da gerçek bir Doğu Ekspresi, Çerkezköy
 yakınlarında kara saplanıp günlerce
 
-102
-00:05:55,928 --> 00:05:56,832
+100
+00:05:52,388 --> 00:05:53,438
 mahsur kalıyor.
 
-103
-00:05:56,991 --> 00:05:58,863
+101
+00:05:53,597 --> 00:05:55,847
 Agatha bu olaydan ilham alıyor.
 
-104
-00:05:59,831 --> 00:06:05,259
+102
+00:05:56,072 --> 00:06:01,302
 Romandaki kaçırılan çocuk hikâyesini
 ise, 1932'de Amerika'yı sarsan Lindbergh
 
-105
-00:06:05,279 --> 00:06:06,738
+103
+00:06:01,322 --> 00:06:02,909
 bebeği davasından alıyor.
 
-106
-00:06:06,897 --> 00:06:10,525
+104
+00:06:03,068 --> 00:06:06,606
 Ve 1934'te en ünlü romanlarından
 biri yayımlanıyor:
 
-107
-00:06:10,576 --> 00:06:12,106
+105
+00:06:06,843 --> 00:06:08,493
 Doğu Ekspresinde Cinayet.
 
-108
-00:06:12,265 --> 00:06:14,290
+106
+00:06:08,652 --> 00:06:10,802
 Hikâye İstanbul'da da bitmiyor.
 
-109
-00:06:15,281 --> 00:06:20,473
+107
+00:06:11,040 --> 00:06:16,332
 1979'da bir medyum, Pera Palas'taki
 o odada, döşeme tahtalarının altında
 
-110
-00:06:20,493 --> 00:06:22,589
+108
+00:06:16,352 --> 00:06:18,702
 gizli bir anahtar bulduğunu iddia ediyor.
 
-111
-00:06:23,571 --> 00:06:26,327
+109
+00:06:18,927 --> 00:06:22,002
 Gizem, yazarın ölümünden
 sonra bile sürüyor.
 
-112
-00:06:30,286 --> 00:06:32,830
+110
+00:06:25,962 --> 00:06:28,549
 Bu arada ikinci büyük
 dedektifi de doğuyor:
 
-113
-00:06:32,857 --> 00:06:37,079
+111
+00:06:28,724 --> 00:06:32,236
 Miss Marple. İnsan doğasını
 herkesten iyi tanıyan,
 
-114
-00:06:37,099 --> 00:06:39,301
+112
+00:06:32,449 --> 00:06:34,724
 köyünden pek ayrılmayan yaşlı bir hanım.
 
-115
-00:06:39,460 --> 00:06:42,016
+113
+00:06:34,883 --> 00:06:37,783
 Nil'de Ölüm, Mezopotamya Cinayeti...
 
-116
-00:06:42,983 --> 00:06:45,963
+114
+00:06:37,995 --> 00:06:41,345
 Gezdiği her yer, bir romanın
 sahnesine dönüşüyor.
 
-117
-00:06:46,122 --> 00:06:49,515
+115
+00:06:41,505 --> 00:06:45,279
 Romanlarını çoğu zaman küvette,
 elma yiyerek kurguluyor.
 
-118
-00:06:50,483 --> 00:06:53,003
+116
+00:06:45,505 --> 00:06:48,117
 Bazı yıllar üç kitap birden yazıyor.
 
-119
-00:06:53,973 --> 00:06:56,630
+117
+00:06:48,329 --> 00:06:50,942
 En sevdiği cinayet silahı ise hep aynı:
 
-120
-00:06:56,650 --> 00:06:57,201
+118
+00:06:51,055 --> 00:06:51,767
 zehir.
 
-121
-00:06:57,360 --> 00:07:00,494
+119
+00:06:51,926 --> 00:06:55,276
 Mary Westmacott takma adıyla
 aşk romanları da yazıyor.
 
-122
-00:07:01,449 --> 00:07:04,795
+120
+00:06:55,513 --> 00:06:58,938
 Bu sırrı neredeyse yirmi yıl
 boyunca kimse çözemiyor.
 
-123
-00:07:04,954 --> 00:07:08,842
+121
+00:06:59,097 --> 00:07:02,710
 1939'da ise belki de en
 büyük başyapıtı geliyor:
 
-124
-00:07:08,928 --> 00:07:10,670
+122
+00:07:02,910 --> 00:07:04,772
 Ve Sonra Hiç Kimse Kalmadı.
 
-125
-00:07:10,829 --> 00:07:15,354
+123
+00:07:04,931 --> 00:07:09,769
 Bir adaya davet edilen on yabancı, bir
 tekerlemeye göre birer birer ölüyor.
 
-126
-00:07:16,333 --> 00:07:19,467
+124
+00:07:09,994 --> 00:07:13,131
 Bu roman, tarihin en çok
 satan polisiyesi oluyor:
 
-127
-00:07:19,506 --> 00:07:21,023
+125
+00:07:13,394 --> 00:07:15,131
 yüz milyonu aşkın kopya.
 
-128
-00:07:21,182 --> 00:07:25,809
+126
+00:07:15,290 --> 00:07:20,195
 İkinci Dünya Savaşı'nda Londra bombalanırken,
 Agatha yine bir hastane eczanesinde
 
-129
-00:07:25,829 --> 00:07:26,521
+127
+00:07:20,215 --> 00:07:21,040
 çalışıyor.
 
-130
-00:07:26,680 --> 00:07:30,799
+128
+00:07:21,199 --> 00:07:25,267
 Ölürse ailesinin geçimsiz kalmasından
 korkarak iki roman yazıp bir banka
 
-131
-00:07:30,819 --> 00:07:32,007
+129
+00:07:25,287 --> 00:07:26,487
 kasasına kilitliyor:
 
-132
-00:07:32,105 --> 00:07:34,295
+130
+00:07:26,824 --> 00:07:29,349
 Poirot'nun ve Miss Marple'ın son vakaları.
 
-133
-00:07:35,250 --> 00:07:38,419
+131
+00:07:29,574 --> 00:07:32,937
 Bu romanlar, ancak ölümünden
 sonra yayımlanacak.
 
-134
-00:07:42,378 --> 00:07:48,316
+132
+00:07:36,896 --> 00:07:42,471
 25 Kasım 1952. Londra'da yeni
 bir tiyatro oyunu sahneleniyor:
 
-135
-00:07:48,366 --> 00:07:49,247
+133
+00:07:42,833 --> 00:07:43,871
 Fare Kapanı.
 
-136
-00:07:49,406 --> 00:07:52,811
+134
+00:07:44,030 --> 00:07:47,930
 Agatha, oyunun en fazla birkaç
 ay oynayacağını düşünüyor.
 
-137
-00:07:53,778 --> 00:07:54,589
+135
+00:07:48,117 --> 00:07:49,042
 Yanılıyor.
 
-138
-00:07:54,748 --> 00:07:57,905
-Fare Kapanı, yetmiş yılı
-aşkın süredir sahneleniyor.
+136
+00:07:49,201 --> 00:07:52,351
+Oyun, yetmiş yılı aşkın
+süredir sahneleniyor.
 
-139
-00:07:58,884 --> 00:08:01,758
+137
+00:07:52,576 --> 00:07:55,414
 Dünyanın en uzun süre
 oynanan tiyatro oyunu.
 
-140
-00:08:01,917 --> 00:08:05,204
+138
+00:07:55,573 --> 00:07:58,535
 Her gösterinin sonunda seyirciden
 tek bir şey isteniyor:
 
-141
-00:08:05,278 --> 00:08:07,562
+139
+00:07:58,823 --> 00:08:01,260
 Katilin kim olduğunu kimseye söylemeyin.
 
+140
+00:08:01,419 --> 00:08:05,987
+Agatha, oyunun bütün telif gelirini,
+doğum günü hediyesi olarak torunu Mathew
+
+141
+00:08:06,007 --> 00:08:07,194
+Prichard'a veriyor.
+
 142
-00:08:07,721 --> 00:08:11,982
-Agatha, oyunun bütün telif gelirini, doğum
-günü hediyesi olarak torunu Mathew Prichard
-
-143
-00:08:12,002 --> 00:08:13,001
-Mathew Prichard'a veriyor.
-
-144
-00:08:13,160 --> 00:08:18,329
+00:08:07,353 --> 00:08:12,608
 1971'de Kraliçe İkinci Elizabeth, ona
 İngiltere'nin en yüksek onurlarından
 
-145
-00:08:18,349 --> 00:08:22,211
+143
+00:08:12,628 --> 00:08:16,228
 birini veriyor. Artık o,
 Dame Agatha Christie.
 
-146
-00:08:26,170 --> 00:08:30,258
-1975'te, yıllardır kasada
+144
+00:08:20,188 --> 00:08:24,550
+1975 yılında, yıllardır kasada
 bekleyen roman yayımlanıyor:
 
-147
-00:08:30,285 --> 00:08:33,711
+145
+00:08:24,850 --> 00:08:28,050
 Perde. Hercule Poirot'nun son vakası.
 
-148
-00:08:34,657 --> 00:08:35,468
+146
+00:08:28,238 --> 00:08:29,412
 Ve ölümü.
 
-149
-00:08:35,627 --> 00:08:40,093
+147
+00:08:29,572 --> 00:08:34,697
 Poirot öldüğünde, New York Times onun için
 ön sayfada bir ölüm ilanı yayımlıyor.
 
-150
-00:08:41,072 --> 00:08:43,557
+148
+00:08:34,922 --> 00:08:37,322
 Bunu yaşayan tek kurgusal karakter o.
 
-151
-00:08:43,716 --> 00:08:46,366
+149
+00:08:37,481 --> 00:08:40,155
 Son romanlarında ise bir değişiklik vardı.
 
-152
-00:08:47,310 --> 00:08:51,582
+150
+00:08:40,381 --> 00:08:44,211
 Yıllar sonra araştırmacılar, bu
 kitaplarda kelime dağarcığının belirgin
 
-153
-00:08:51,602 --> 00:08:55,674
+151
+00:08:44,231 --> 00:08:48,711
 biçimde daraldığını buldu; Agatha'nın
 hayatının sonunda Alzheimer hastalığıyla
 
-154
-00:08:55,694 --> 00:08:57,943
+152
+00:08:48,731 --> 00:08:51,018
 mücadele ediyor olabileceğini öne sürdü.
 
-155
-00:08:58,102 --> 00:09:03,790
+153
+00:08:51,177 --> 00:08:56,882
 Birkaç ay sonra, 12 Ocak 1976'da, Agatha
 Christie seksen beş yaşında hayata
 
-156
-00:09:03,810 --> 00:09:04,821
+154
+00:08:56,902 --> 00:08:58,039
 gözlerini yumuyor.
 
-157
-00:09:04,980 --> 00:09:08,219
+155
+00:08:58,198 --> 00:09:01,473
 Bugün kitapları iki milyardan
 fazla satmış durumda.
 
-158
-00:09:09,175 --> 00:09:13,665
+156
+00:09:01,698 --> 00:09:06,273
 Guinness Rekorlar Kitabı'na göre o,
 tüm zamanların en çok satan romancısı.
 
-159
-00:09:13,824 --> 00:09:16,568
+157
+00:09:06,433 --> 00:09:09,320
 Ve dünyada eserleri en çok çevrilen yazar.
 
-160
-00:09:16,727 --> 00:09:19,165
+158
+00:09:09,479 --> 00:09:12,029
 Kitapları gerçek hayatları bile kurtardı.
 
-161
-00:09:20,120 --> 00:09:25,077
+159
+00:09:12,267 --> 00:09:17,054
 1977'de Londra'da bir hemşire, onun
 Soluk At romanını okuduğu için,
 
-162
-00:09:25,097 --> 00:09:28,638
+160
+00:09:17,154 --> 00:09:20,797
 küçük bir hastadaki talyum zehirlenmesini
 fark etti ve çocuğun hayatını
 
-163
-00:09:28,658 --> 00:09:29,351
+161
+00:09:20,817 --> 00:09:21,567
 kurtardı.
 
-164
-00:09:29,510 --> 00:09:32,867
+162
+00:09:21,726 --> 00:09:24,988
 Otobiyografisinde ise hayata
 dair şunları yazmıştı:
 
+163
+00:09:25,147 --> 00:09:30,327
+Yaşamayı seviyorum. Bazen çılgınca,
+umutsuzca mutsuz oldum; ama tüm bunların
+
+164
+00:09:30,347 --> 00:09:34,360
+içinde bile, sadece hayatta olmanın
+muhteşem bir şey olduğunu biliyorum.
+
 165
-00:09:33,026 --> 00:09:34,398
-Yaşamayı seviyorum.
-
-166
-00:09:35,476 --> 00:09:40,223
-Bazen çılgınca, umutsuzca mutsuz
-oldum; ama tüm bunların içinde bile,
-
-167
-00:09:40,323 --> 00:09:43,682
-sadece hayatta olmanın muhteşem
-bir şey olduğunu biliyorum.
-
-168
-00:09:44,240 --> 00:09:47,173
+00:09:34,918 --> 00:09:38,093
 Sizin en sevdiğiniz Agatha
 Christie romanı hangisi?
 
-169
-00:09:48,058 --> 00:09:52,170
+166
+00:09:38,318 --> 00:09:41,730
 Yorumlarda yazın. İzlediğiniz
 için teşekkürler.
 
