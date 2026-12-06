@@ -55,6 +55,8 @@ def portrait(q):
     A photo too close for a 9:16 window (the face fills it) takes "pad": it is scaled to the frame width,
     its top edge put at that fraction of the frame height, and its lower edge fades into the paper."""
     im = Image.open(os.path.join(REPO, "projects", q["image"])).convert("L")
+    if q.get("trim_bottom"):                   # cut a painted caption or inscription off the bottom edge
+        im = im.crop((0, 0, im.width, int(im.height * (1 - q["trim_bottom"]))))
     iw, ih = im.size
     bw, bh = int(W * ZOOM), int(H * ZOOM)
     if "pad" in q:
