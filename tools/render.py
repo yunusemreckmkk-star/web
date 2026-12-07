@@ -576,21 +576,25 @@ def route_points():
 
 
 @functools.lru_cache(maxsize=None)
-def city_label(name, x, y, below=False):
+def city_label(name, x, y, below=False, right=False):
     L = rgba_layer()
     d = ImageDraw.Draw(L)
     f = font(F_CAPS, 36)
     t = tr_upper(name)
     w = text_width(t, f, 4)
-    yy = y + 22 if below else y - 62
-    draw_tracked(d, (min(max(x - w / 2, 40), W - w - 40), yy), t, f, CREAM + (255,), 4)
+    if right:  # beside the marker, e.g. where the route arrives from above
+        xx, yy = min(x + 28, W - w - 40), y - 30
+    else:
+        xx, yy = min(max(x - w / 2, 40), W - w - 40), (y + 22 if below else y - 62)
+    draw_tracked(d, (xx, yy), t, f, CREAM + (255,), 4)
     return layer_to_np(with_shadow(L, 5, 220))
 
 
 def map_frame(p):
     fr = map_base().copy()
     pts = route_points()
-    k = max(1, int(len(pts) * ease_io(min(1.0, p * 1.15))))
+    kv = (len(pts) + 12) * ease_io(min(1.0, p * 1.15))  # +12: the last city's label still gets its fade-in
+    k = max(1, min(len(pts), int(kv)))
     arr = np.array(pts[:k], np.float32)
     # dashed route
     for i in range(0, k - 1, 2):
@@ -601,12 +605,13 @@ def map_frame(p):
     for i, c in enumerate(route_cities()):
         name, lo, la = c[0], c[1], c[2]
         below = len(c) > 3 and c[3] == "below"
+        right = len(c) > 3 and c[3] == "right"
         if i * seg <= k:
             x, y = proj(lo, la)
             cv2.circle(fr, (int(x * 16), int(y * 16)), 9 * 16, CREAM, -1, cv2.LINE_AA, shift=4)
             cv2.circle(fr, (int(x * 16), int(y * 16)), 15 * 16, GOLD, 2, cv2.LINE_AA, shift=4)
-            appear = min(1.0, (k - i * seg) / 12.0 + (1 if i == 0 else 0))
-            blend(fr, city_label(name, x, y, below), appear)
+            appear = min(1.0, (kv - i * seg) / 12.0 + (1 if i == 0 else 0))
+            blend(fr, city_label(name, x, y, below, right), appear)
     return fr
 
 

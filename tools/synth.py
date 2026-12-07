@@ -771,7 +771,40 @@ def sfx_train(dur=8.0):
     return reverb(stereo(out * 0.7), 2.0, 0.3, seed=19)[:n]
 
 
+def sfx_fire(dur=14.0, seed=21):
+    """A large open fire: low flickering roar, faint hiss and random wood crackles."""
+    n = int(dur * SR)
+    t = np.arange(n) / SR
+    rng = np.random.default_rng(seed)
+    out = np.zeros((n, 2), np.float32)
+    for ch in range(2):
+        roar = lowpass(noise(n, seed + ch, 'brown'), 380)
+        roar /= np.abs(roar).max() + 1e-6
+        flick = 0.65 + 0.35 * np.sin(2 * np.pi * (0.31 + 0.07 * ch) * t + ch) * np.sin(2 * np.pi * 0.11 * t + 2 * ch)
+        hiss = bandpass(noise(n, seed + 10 + ch, 'pink'), 2200, 6500)
+        hiss /= np.abs(hiss).max() + 1e-6
+        out[:, ch] = roar * flick * 0.5 + hiss * 0.04
+    m = int(0.012 * SR)
+    tt = np.arange(m) / SR
+    bursts = []
+    for s in range(30):
+        b = bandpass(noise(m, 100 + s), 1200, 7000) * np.exp(-tt / rng.uniform(0.0015, 0.004))
+        bursts.append(b / (np.abs(b).max() + 1e-6))
+    tc = 0.0
+    while tc < dur:
+        b = bursts[rng.integers(0, 30)] * rng.uniform(0.08, 0.45) * (2.0 if rng.random() < 0.06 else 1.0)
+        pan = rng.uniform(-0.8, 0.8)
+        s = int(tc * SR)
+        e = min(n, s + m)
+        out[s:e, 0] += b[:e - s] * np.cos((pan + 1) * np.pi / 4)
+        out[s:e, 1] += b[:e - s] * np.sin((pan + 1) * np.pi / 4)
+        tc += rng.exponential(1 / 14.0)
+    out *= env_adsr(n, 1.5, 3.0)[:, None] * 0.3
+    return out.astype(np.float32)
+
+
 SFX = {
+    'fire': lambda: sfx_fire(14.0),
     'train': lambda: sfx_train(8.0),
     'sword': sfx_sword,
     'waves': lambda: sfx_waves(14.0),

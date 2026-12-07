@@ -39,7 +39,7 @@ def thumbnail():
     d = ImageDraw.Draw(L)
     t1 = T["line1"]
     size = 112
-    while render.text_width(t1, render.font(render.F_CAPS_B, size), 6) > 860:
+    while render.text_width(t1, render.font(render.F_CAPS_B, size), 6) > T.get("max_w", 860):  # max_w: keep clear of the face
         size -= 4
     f1 = render.font(render.F_CAPS_B, size)
     render.draw_tracked(d, (58, 190 + (112 - size)), t1, f1, (245, 238, 222, 255), 6)
@@ -79,8 +79,10 @@ def description():
     if fin:
         lines.append(f"{ts(fin)} {Y['closing']}")
     lines += ["", "💬 " + Y["question"],
-              "🔔 Edebiyat ve tarih belgesellerinin devamı için abone olmayı ve bildirimleri açmayı unutmayın.", "",
-              "━━━━━━━━━━━━━━━━━━━━", "🖼 GÖRSEL KAYNAKLARI",
+              "🔔 Edebiyat ve tarih belgesellerinin devamı için abone olmayı ve bildirimleri açmayı unutmayın.", ""]
+    if Y.get("note"):   # optional line for sensitive topics, e.g. a support note
+        lines += [Y["note"], ""]
+    lines += ["━━━━━━━━━━━━━━━━━━━━", "🖼 GÖRSEL KAYNAKLARI",
               "Videoda kullanılan tablo, fotoğraf ve gravürler Wikimedia Commons'tan alınmıştır ve aksi "
               "belirtilmedikçe kamu malıdır (public domain)."]
     for k in used:
