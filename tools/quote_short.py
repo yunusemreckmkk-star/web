@@ -38,8 +38,7 @@ def font(path, size):
     return ImageFont.truetype(path, size)
 
 
-def tr_upper(s):
-    return s.replace("i", "İ").replace("ı", "I").upper()
+from project import tr_upper  # noqa: E402,F401  (Turkish casing; LATIN_CAPS keeps foreign names)
 
 
 # ---------------------------------------------------------------- picture

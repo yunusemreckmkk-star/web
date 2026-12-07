@@ -135,6 +135,14 @@ def with_punct(text, words):
 
 
 
+def ends_sentence(w):
+    """True if a subtitle may break after word w. An initial ("T." in "T. S. Eliot") does not end a sentence."""
+    if not w.endswith((".", "?", "!", ":", "...", "…")):
+        return False
+    core = w.rstrip(".")
+    return not (w.endswith(".") and not w.endswith("..") and len(core) == 1 and core.isalpha() and core.isupper())
+
+
 def display_tokens(ln):
     """[(abs_start, abs_end, word_as_shown_on_screen), ...] for one narration line.
 
@@ -168,7 +176,7 @@ def build_cues(ev):
             group.append(tok)
             txt = " ".join(w for _, _, w in group)
             w = tok[2]
-            end_sentence = w.endswith((".", "?", "!", ":", "...", "…")) and len(txt) > 18
+            end_sentence = ends_sentence(w) and len(txt) > 18
             if len(txt) > 70 or end_sentence or k == len(toks) - 1 or (w.endswith(",") and len(txt) > 45):
                 cues.append({"a": group[0][0] - 0.05, "b": group[-1][1] + 0.25, "words": list(group)})
                 group = []
@@ -202,7 +210,7 @@ def write_srt(ev, path):
             a1 = to_display(j, segs, end=True)
             txt = disp[a0:a1].strip()
             w = disp[to_display(i, segs):a1].strip()
-            end_sentence = w.endswith((".", "?", "!", ":", "...", "…")) and len(txt) > 18
+            end_sentence = ends_sentence(w) and len(txt) > 18
             last = k == len(toks) - 1
             if len(txt) > 70 or end_sentence or last or (w.endswith(",") and len(txt) > 45):
                 if last:

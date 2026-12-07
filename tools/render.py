@@ -34,8 +34,7 @@ GOLD = (206, 172, 108)
 CREAM = (241, 233, 214)
 
 
-def tr_upper(s):
-    return s.replace("i", "İ").replace("ı", "I").upper()
+from project import tr_upper  # noqa: E402,F401  (Turkish casing; LATIN_CAPS keeps foreign names)
 
 
 def ease(x):

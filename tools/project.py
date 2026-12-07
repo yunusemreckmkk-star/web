@@ -4,6 +4,7 @@ Select it with the DOC_PROJECT environment variable (a folder under projects/ or
     DOC_PROJECT=dumas python3 tools/render.py
 """
 import os
+import re
 import sys
 
 TOOLS = os.path.dirname(os.path.abspath(__file__))
@@ -22,3 +23,22 @@ import script  # noqa: E402  (the project's script.py)
 
 def cfg(name, default=None):
     return getattr(script, name, default)
+
+
+_WORD = re.compile(r"[^\W\d_]+")
+
+
+def tr_upper(s):
+    """Uppercase with Turkish rules (i -> İ, ı -> I).
+
+    Foreign names listed in the project's LATIN_CAPS keep the plain capital I
+    (ERIC, EILEEN, not ERİC, EİLEEN); a Turkish suffix after an apostrophe still
+    follows Turkish rules (Eileen'in -> EILEEN'İN)."""
+    keep = {w.casefold() for w in cfg("LATIN_CAPS", ())}
+
+    def up(m):
+        w = m.group(0)
+        if w.casefold() in keep:
+            return w.upper()
+        return w.replace("i", "İ").replace("ı", "I").upper()
+    return _WORD.sub(up, s)

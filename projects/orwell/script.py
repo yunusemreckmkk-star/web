@@ -181,8 +181,6 @@ MUSIC("gamble")
 V("af_first", "in", focus=(0.5, 0.4))
 CAP("Hayvan Çiftliği · ilk baskı, 1945")
 L("1943'te BBC'den ayrılıyor ve küçük bir kitap yazmaya başlıyor. Bir masal.")
-V("kolhosp", "in", focus=(0.5, 0.4))
-CAP("Hayvan Çiftliği'nin Ukraynaca baskısı · 1947")
 L("Fikrin nasıl doğduğunu, kitabın Ukraynaca baskısına yazdığı önsözde anlatıyor: Bir köyde, kocaman bir beygiri kamçıyla süren küçük bir çocuk görmüş.")
 L("Ve düşünmüş: Hayvanlar güçlerinin farkına varsa, insanlar onlara asla söz geçiremezdi.")
 V("af_de", "in", focus=(0.5, 0.45))
@@ -195,7 +193,7 @@ V("eliot", "in", focus=(0.5, 0.3))
 CAP("T. S. Eliot")
 L("Kitap dört yayınevinden geri çevriliyor. Ret mektuplarından biri, büyük şair T. S. Eliot'tan geliyor.")
 L("Eliot'a göre asıl gereken daha fazla komünizm değil, kamu yararını daha çok düşünen domuzlardı.")
-V("huesca_ilp", "in", focus=(0.68, 0.54), zoom=2.1)
+V("huesca_ilp", "out", focus=(0.68, 0.54), zoom=2.1)
 CAP("Eileen · Huesca cephesi, 1937")
 MUSIC("grief")
 L("1944'te Orwell ile Eileen, bir bebek evlat ediniyor: Richard.")
@@ -308,6 +306,9 @@ CROP = {}
 
 # William yabancı isimleri kendi dillerinde okur. Buraya yalnızca okunuş düzeltmeleri girer;
 # ekrandaki ve altyazıdaki yazım değişmez.
+# Foreign names keep the plain capital I in uppercase captions/titles (ERIC, not ERİC).
+LATIN_CAPS = ["Eric", "Eileen", "Blair", "Barnhill", "Churchill", "Continental", "Eliot", "Motihari",
+              "Oxfordshire", "University", "Wigan", "Ryōkai", "Ōhashi"]
 PRONOUNCE = {
     # sloganlar ayrı cümleler olarak okununca "Cehalet güçtür" İngilizceye kayıyor; tek cümle gibi okunsun
     "Savaş barıştır. Özgürlük köleliktir. Cehalet güçtür.": "Savaş barıştır, özgürlük köleliktir, cehalet güçtür.",
