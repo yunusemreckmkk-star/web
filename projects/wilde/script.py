@@ -167,7 +167,7 @@ V("paris1900", "in", focus=(0.5, 0.5))
 L("Anlatılır ki son günlerinde, odasındaki çirkin duvar kâğıdı için şöyle diyor: Ya bu duvar kâğıdı gidecek, ya da ben.")
 V("deathbed", "in", focus=(0.5, 0.5))
 SFX("bell", gain=0.6)
-L("Sadık dostu Robert Ross, son günlerinde başucundan ayrılmıyor. 30 Kasım 1900'de Oscar Wilde, kırk altı yaşında hayata gözlerini yumuyor.")
+L("Bu günlerde sadık dostu Robert Ross, başucundan hiç ayrılmıyor. 30 Kasım 1900'de Oscar Wilde, kırk altı yaşında hayata gözlerini yumuyor.")
 
 # ---------------------------------------------------------------- KAPANIŞ
 MUSIC("finale")
@@ -181,7 +181,7 @@ V("sarony_albumen", "in", focus=(0.5, 0.25), zoom=1.3)
 L("En karanlık anlarında bile zekâsını ve umudunu kaybetmeyen bu adam, bize belki de en güzel cümlesini bıraktı:")
 Q("Hepimiz çamurun içindeyiz; ama bazılarımız yıldızlara bakıyor.", "Lady Windermere'in Yelpazesi · 1892", pause=1.6)
 END()
-L("Sizin en sevdiğiniz Oscar Wilde sözü hangisi? Yorumlarda yazın. İzlediğiniz için teşekkürler.", pause=1.5)
+L("Peki, sizin en sevdiğiniz Oscar Wilde sözü hangisi? Yorumlarda yazın. İzlediğiniz için teşekkürler.", pause=1.5)
 
 
 # ---------------------------------------------------------------- proje ayarları
@@ -203,7 +203,7 @@ PRONOUNCE = {
     "Cyril": "Sirıl", "Vyvyan": "Viviın",
     # Whisper kontrolünde Türkçeden kayan cümleler: yalnızca okunuşta noktalama birleştirilir
     "ayçiçeği... Gittiği": "ayçiçeği; gittiği", "İdeal Koca... Londra": "İdeal Koca; Londra",
-    "kırılıyor. Wilde,": "kırılıyor; Wilde,",
+    "kırılıyor. Wilde,": "kırılıyor; Wilde,", "yazın. İzlediğiniz": "yazın; izlediğiniz",
 }
 
 MAP = {
