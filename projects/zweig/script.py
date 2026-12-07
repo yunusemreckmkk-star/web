@@ -151,7 +151,7 @@ CAP("Rio de Janeiro · 1936")
 L("Zweig, Brezilya'yı 1936'daki ilk ziyaretinden tanıyor. O zaman bir devlet konuğu gibi karşılanmış, bu renkli ülkeye hayran kalmıştı.")
 L("Farklı halkların ve kültürlerin bir arada yaşadığı bu ülke hakkında bir kitap yazıyor: Brezilya, Geleceğin Ülkesi.")
 MAP()
-L("Viyana'da başlayan yolculuk, okyanusun öte yanında sürüyor.")
+L("Viyana'da başlayan yolculuk, okyanusun öte yanında sürüyor.", pause=2.6)   # rota çizilirken harita ekranda kalsın
 V("petropolis_house", "in", focus=(0.5, 0.5))
 CAP("Petrópolis · 1941")
 L("1941'de, Rio'nun yakınındaki bir dağ kasabasına yerleşiyorlar: Petrópolis. Küçük bir ev kiralıyorlar; verandasından yemyeşil dağlar görünüyor.")
