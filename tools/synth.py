@@ -803,8 +803,56 @@ def sfx_fire(dur=14.0, seed=21):
     return out.astype(np.float32)
 
 
+def sfx_shot(seed=61):
+    """A single distant rifle shot on a front line: sharp crack, short thump, echo off the hills."""
+    n = int(4.0 * SR)
+    out = np.zeros(n, np.float32)
+    m = int(0.12 * SR)
+    tt = np.arange(m) / SR
+    crack = bandpass(noise(m, seed), 700, 9000) * np.exp(-tt / 0.006)
+    crack += 0.5 * bandpass(noise(m, seed + 1), 120, 900) * np.exp(-tt / 0.03)
+    crack += 0.35 * np.sin(2 * np.pi * 95 * tt) * np.exp(-tt / 0.04)
+    crack /= np.abs(crack).max() + 1e-6
+    add(out, (crack * 0.9).astype(np.float32), 0.05)
+    for d, g in ((0.42, 0.22), (0.95, 0.12), (1.6, 0.06)):  # hill echoes
+        e = lowpass(crack, 2500) * g
+        add(out, e.astype(np.float32), 0.05 + d)
+    return reverb(stereo(out * 0.8, -0.15), 2.6, 0.35, seed=19)[:n]
+
+
+def sfx_typewriter(dur=6.0, seed=71):
+    """A manual typewriter: uneven key strikes, short pauses, then a bell and the carriage return."""
+    n = int((dur + 1.2) * SR)
+    out = np.zeros(n, np.float32)
+    rng = np.random.default_rng(seed)
+    m = int(0.09 * SR)
+    tt = np.arange(m) / SR
+    t = 0.1
+    while t < dur - 0.9:
+        k = bandpass(noise(m, rng.integers(1e6)), 1500, 7000) * np.exp(-tt / 0.004)
+        k += 0.6 * np.sin(2 * np.pi * rng.uniform(150, 210) * tt) * np.exp(-tt / 0.012)
+        k += 0.12 * np.sin(2 * np.pi * rng.uniform(2400, 3100) * tt) * np.exp(-tt / 0.02)
+        add(out, (k * rng.uniform(0.25, 0.45)).astype(np.float32), t)
+        t += rng.uniform(0.09, 0.2) + (rng.uniform(0.25, 0.5) if rng.random() < 0.12 else 0.0)
+    tb = dur - 0.7
+    mb = int(1.0 * SR)
+    tb_ = np.arange(mb) / SR
+    ding = sum(a * np.sin(2 * np.pi * f * tb_) * np.exp(-tb_ / tau)
+               for f, a, tau in ((2640, 1.0, 0.35), (5280, 0.3, 0.15), (3960, 0.2, 0.2)))
+    add(out, (ding * 0.12).astype(np.float32), tb)
+    mr = int(0.45 * SR)
+    tr = np.arange(mr) / SR
+    zip_ = bandpass(noise(mr, rng.integers(1e6)), 800, 4000) * (0.5 + 0.5 * np.sign(np.sin(2 * np.pi * 38 * tr))) * np.exp(-tr / 0.3)
+    add(out, (zip_ * 0.12).astype(np.float32), tb + 0.25)
+    thunk = bandpass(noise(m, 7), 80, 600) * np.exp(-tt / 0.03)
+    add(out, (thunk * 0.5).astype(np.float32), tb + 0.72)
+    return reverb(stereo(out * 0.7, 0.1), 0.7, 0.15, seed=20)[:n]
+
+
 SFX = {
     'fire': lambda: sfx_fire(14.0),
+    'shot': sfx_shot,
+    'typewriter': lambda: sfx_typewriter(6.0),
     'train': lambda: sfx_train(8.0),
     'sword': sfx_sword,
     'waves': lambda: sfx_waves(14.0),
