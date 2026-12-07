@@ -1,644 +1,645 @@
 1
-00:00:00,660 --> 00:00:06,762
+00:00:00,660 --> 00:00:06,435
 13 Kasım 1895. Londra'daki
 Clapham Junction tren istasyonu.
 
 2
-00:00:07,721 --> 00:00:10,524
+00:00:06,648 --> 00:00:09,723
 Yağmurlu, gri bir kasım öğleden sonrası.
 
 3
-00:00:10,683 --> 00:00:15,303
+00:00:09,882 --> 00:00:15,107
 Peronda, elleri kelepçeli, sırtında
 mahkûm elbisesiyle bir adam bekletiliyor.
 
 4
-00:00:15,462 --> 00:00:16,791
-Kalabalık onu tanıyor.
+00:00:15,266 --> 00:00:16,953
+İnsanlar onu tanıyor.
 
 5
-00:00:17,770 --> 00:00:20,668
+00:00:17,166 --> 00:00:20,528
 Önce fısıltılar başlıyor,
 sonra kahkahalar.
 
 6
-00:00:21,579 --> 00:00:22,979
+00:00:20,753 --> 00:00:22,428
 Biri yüzüne tükürüyor.
 
 7
-00:00:23,138 --> 00:00:26,814
+00:00:22,587 --> 00:00:26,599
 Tam yarım saat boyunca orada,
 herkesin gözü önünde bekliyor.
 
 8
-00:00:26,973 --> 00:00:30,743
+00:00:26,759 --> 00:00:30,796
 Bu adam, sadece birkaç ay önce
 Londra'nın en ünlü yazarıydı.
 
 9
-00:00:31,687 --> 00:00:36,082
+00:00:31,021 --> 00:00:35,934
 İki oyunu aynı anda sahnelenirken,
 salonlar onun esprileriyle çınlıyordu.
 
 10
-00:00:36,241 --> 00:00:40,879
+00:00:36,093 --> 00:00:41,010
 Peki dünyanın en parlak zekâlarından biri,
 nasıl olur da bir hapishane hücresine
 
 11
-00:00:40,899 --> 00:00:41,450
+00:00:41,030 --> 00:00:41,667
 düşer?
 
 12
-00:00:41,609 --> 00:00:43,316
+00:00:41,827 --> 00:00:43,789
 Bu adamın adı Oscar Wilde.
 
 13
-00:00:44,213 --> 00:00:48,030
+00:00:44,014 --> 00:00:48,201
 Ve bu, onun hem göz kamaştıran
 hem de yürek burkan hikâyesi.
 
 14
-00:00:57,052 --> 00:01:04,176
+00:00:57,224 --> 00:01:03,741
 16 Ekim 1854. İrlanda'nın başkenti
 Dublin'de, sıra dışı bir ailenin ikinci
 
 15
-00:01:04,196 --> 00:01:05,407
+00:01:03,761 --> 00:01:05,161
 oğlu dünyaya geliyor.
 
 16
-00:01:05,566 --> 00:01:08,994
+00:01:05,320 --> 00:01:09,045
 Babası Sir William Wilde, ünlü
 bir göz ve kulak cerrahı.
 
 17
-00:01:09,153 --> 00:01:13,048
+00:01:09,204 --> 00:01:13,166
 Annesi Jane ise Speranza takma
 adıyla ateşli şiirler yazan,
 
 18
-00:01:13,068 --> 00:01:15,400
+00:01:13,341 --> 00:01:15,854
 İrlanda'nın bağımsızlığını
 savunan bir şair.
 
 19
-00:01:15,559 --> 00:01:19,329
+00:01:16,013 --> 00:01:20,150
 Oscar on iki yaşındayken, çok
 sevdiği küçük kız kardeşi ölüyor.
 
 20
-00:01:20,297 --> 00:01:25,069
+00:01:20,363 --> 00:01:25,400
 Onun bir tutam saçını, ömrünün sonuna
 kadar süslü bir zarfın içinde saklayacak.
 
 21
-00:01:25,228 --> 00:01:28,315
+00:01:25,559 --> 00:01:29,072
 Dublin'deki Trinity College'da
 parlak bir öğrenci oluyor.
 
 22
-00:01:29,282 --> 00:01:32,333
+00:01:29,284 --> 00:01:32,647
 Sonra burs kazanıp
 İngiltere'ye, Oxford'a gidiyor.
 
 23
-00:01:32,492 --> 00:01:36,906
+00:01:32,806 --> 00:01:37,423
 Oxford'da, sanatın yalnızca güzellik için
 var olduğunu savunan estetik akımına
 
 24
-00:01:36,926 --> 00:01:42,392
+00:01:37,443 --> 00:01:42,406
 kapılıyor. Odasını tavus kuşu tüyleri
 ve mavi Çin porselenleriyle donatıyor.
 
 25
-00:01:42,551 --> 00:01:44,552
+00:01:42,565 --> 00:01:44,802
 Ve ilk ünlü esprisini yapıyor:
 
 26
-00:01:44,711 --> 00:01:49,591
+00:01:44,961 --> 00:01:49,261
 Mavi porselenlerime layık olmak,
 her geçen gün daha da zorlaşıyor.
 
 27
-00:01:49,897 --> 00:01:55,313
+00:01:49,567 --> 00:01:54,810
 1878'de Oxford'u en yüksek dereceyle
 bitiriyor ve üniversitenin şiir ödülünü
 
 28
-00:01:55,333 --> 00:01:56,014
+00:01:54,830 --> 00:01:55,655
 kazanıyor.
 
 29
-00:01:59,973 --> 00:02:02,930
+00:01:59,614 --> 00:02:02,689
 Londra'ya taşındığında henüz
 tek bir kitabı bile yok.
 
 30
-00:02:03,826 --> 00:02:05,439
+00:02:02,901 --> 00:02:04,751
 Ama herkes onu tanıyor.
 
 31
-00:02:05,598 --> 00:02:10,099
+00:02:04,910 --> 00:02:09,573
 Kadife ceketler, diz boyu pantolonlar,
-elinde bir zambak ya da ayçiçeği...
+elinde bir zambak ya da ayçiçeği... Gittiği
 
 32
-00:02:11,031 --> 00:02:14,271
-Gittiği her davette, herkesi
-esprileriyle büyülüyor.
+00:02:09,835 --> 00:02:13,135
+ayçiçeği... Gittiği her davette,
+herkesi esprileriyle büyülüyor.
 
 33
-00:02:14,430 --> 00:02:19,285
+00:02:13,294 --> 00:02:18,332
 1882'de, bir yıl sürecek bir konferans
 turu için Amerika'ya gidiyor.
 
 34
-00:02:19,444 --> 00:02:23,834
+00:02:18,491 --> 00:02:22,846
 Anlatılır ki New York'ta gümrük memuru,
 beyan edecek bir şeyi olup olmadığını
 
 35
-00:02:23,854 --> 00:02:25,596
+00:02:22,866 --> 00:02:24,728
 sorduğunda şöyle cevap veriyor:
 
 36
-00:02:25,755 --> 00:02:29,286
+00:02:24,887 --> 00:02:27,687
 Dehamdan başka beyan
 edecek hiçbir şeyim yok.
 
 37
-00:02:29,592 --> 00:02:32,490
+00:02:27,993 --> 00:02:30,893
 Amerika'da yüz kırktan
 fazla konferans veriyor.
 
 38
-00:02:33,445 --> 00:02:36,933
+00:02:31,118 --> 00:02:34,881
 Bir gümüş madeninin dibinde
 madencilerle viski bile içiyor.
 
 39
-00:02:37,903 --> 00:02:41,308
+00:02:35,093 --> 00:02:38,793
 Döndüğünde, Atlantik'in iki
 yakasında da ünlü bir isim.
 
 40
-00:02:41,467 --> 00:02:45,567
+00:02:38,952 --> 00:02:43,115
 1884'te güzel ve zeki
 Constance Lloyd ile evleniyor.
 
 41
-00:02:46,546 --> 00:02:48,484
+00:02:43,340 --> 00:02:45,365
 Kısa süre sonra iki oğlu oluyor:
 
 42
-00:02:48,504 --> 00:02:49,503
+00:02:45,515 --> 00:02:46,840
 Cyril ve Vyvyan.
 
 43
-00:02:49,662 --> 00:02:53,255
+00:02:46,999 --> 00:02:50,499
 Oğullarına anlattığı masallardan
 unutulmaz bir kitap doğuyor:
 
 44
-00:02:53,329 --> 00:02:54,211
+00:02:50,711 --> 00:02:51,724
 Mutlu Prens.
 
 45
-00:02:54,370 --> 00:02:58,748
+00:02:51,883 --> 00:02:55,925
 Altın kaplı bir prens heykeli, bir
 kırlangıcın yardımıyla altınlarını ve
 
 46
-00:02:58,768 --> 00:03:01,123
+00:02:55,945 --> 00:02:58,470
 mücevherlerini şehrin
 yoksullarına dağıtıyor.
 
 47
-00:03:02,103 --> 00:03:05,283
+00:02:58,695 --> 00:03:01,845
 Bugün bile dünyanın en
 sevilen masallarından biri.
 
 48
-00:03:09,242 --> 00:03:11,963
+00:03:05,804 --> 00:03:08,317
 1890'da tek romanı yayımlanıyor:
 
 49
-00:03:12,025 --> 00:03:13,461
+00:03:08,642 --> 00:03:10,304
 Dorian Gray'in Portresi.
 
 50
-00:03:13,620 --> 00:03:15,887
+00:03:10,463 --> 00:03:12,588
 Yakışıklı bir genç bir dilek tutuyor:
 
 51
-00:03:15,907 --> 00:03:18,097
+00:03:12,788 --> 00:03:15,189
 kendisi değil, portresi yaşlansın.
 
 52
-00:03:18,994 --> 00:03:23,561
+00:03:15,413 --> 00:03:20,406
 Dorian günah işledikçe, odasında saklı
 tablo çirkinleşiyor; ama kendisi
 
 53
-00:03:23,581 --> 00:03:24,498
+00:03:20,426 --> 00:03:21,538
 hiç değişmiyor.
 
 54
-00:03:24,657 --> 00:03:26,576
+00:03:21,697 --> 00:03:23,822
 İngiliz basını ayağa kalkıyor.
 
 55
-00:03:27,543 --> 00:03:30,877
+00:03:24,047 --> 00:03:27,635
 Kitabı ahlaksız, zehirli
 diye yerden yere vuruyorlar.
 
 56
-00:03:31,812 --> 00:03:34,486
+00:03:27,860 --> 00:03:30,697
 Ama kitap tam da bu
 yüzden herkesin elinde.
 
 57
-00:03:34,645 --> 00:03:39,056
+00:03:30,856 --> 00:03:34,206
 Dünyada hakkında konuşulmaktan
 daha kötü tek bir şey vardır:
 
 58
-00:03:39,148 --> 00:03:40,803
+00:03:34,469 --> 00:03:36,031
 hakkında konuşulmaması.
 
 59
-00:03:41,109 --> 00:03:44,490
+00:03:36,337 --> 00:03:39,825
 Wilde ise kitabın önsözünde
 onlara şöyle cevap veriyor:
 
 60
-00:03:44,649 --> 00:03:48,391
+00:03:39,984 --> 00:03:43,009
 Ahlaklı ya da ahlaksız
 kitap diye bir şey yoktur.
 
 61
-00:03:49,599 --> 00:03:52,336
+00:03:43,234 --> 00:03:45,746
 Kitaplar ya iyi yazılmıştır ya da kötü.
 
 62
-00:03:53,507 --> 00:03:54,491
+00:03:45,934 --> 00:03:46,934
 Hepsi bu.
 
 63
-00:03:54,881 --> 00:04:00,750
+00:03:47,324 --> 00:03:53,124
 1891'de, kendisinden on altı yaş küçük,
 genç ve yakışıklı bir şairle tanışıyor:
 
 64
-00:04:00,801 --> 00:04:02,047
+00:03:53,549 --> 00:03:54,986
 Lord Alfred Douglas.
 
 65
-00:04:02,956 --> 00:04:04,639
+00:03:55,211 --> 00:03:57,236
 Yakınları ona Bosie diyor.
 
 66
-00:04:04,798 --> 00:04:07,153
+00:03:57,395 --> 00:03:59,945
 Aralarında tutkulu bir ilişki başlıyor.
 
 67
-00:04:08,132 --> 00:04:12,362
+00:04:00,158 --> 00:04:04,908
 Ama o dönemin İngiltere'sinde, iki
 erkek arasındaki ilişki suç sayılıyor.
 
 68
-00:04:16,321 --> 00:04:18,311
+00:04:08,867 --> 00:04:11,154
 Wilde artık tiyatroya yöneliyor.
 
 69
-00:04:19,267 --> 00:04:23,398
+00:04:11,367 --> 00:04:15,747
 Fransızca yazdığı Salome'nin İngiltere'de
 sahnelenmesi yasaklanıyor; ama
 
 70
-00:04:23,418 --> 00:04:27,223
+00:04:15,767 --> 00:04:19,917
 kitabı, genç ressam Aubrey Beardsley'nin
 çizimleriyle efsaneleşiyor.
 
 71
-00:04:27,382 --> 00:04:29,572
+00:04:20,076 --> 00:04:22,088
 Sonra komedileri art arda geliyor:
 
 72
-00:04:29,623 --> 00:04:32,539
+00:04:22,551 --> 00:04:25,876
 Lady Windermere'in Yelpazesi,
 Önemsiz Bir Kadın,
 
 73
-00:04:32,559 --> 00:04:36,610
+00:04:25,938 --> 00:04:29,138
 İdeal Koca... Londra
 kahkahalarla çalkalanıyor.
 
 74
-00:04:36,769 --> 00:04:39,796
+00:04:29,297 --> 00:04:32,635
 Oyunlarındaki bir cümle,
 bugün hâlâ dillerde:
 
 75
-00:04:39,955 --> 00:04:43,969
+00:04:32,794 --> 00:04:35,981
 Baştan çıkarılmak dışında
 her şeye karşı koyabilirim.
 
 76
-00:04:44,275 --> 00:04:49,307
+00:04:36,287 --> 00:04:41,187
 Ve 14 Şubat 1895'te, belki de en
 büyük başyapıtı sahneleniyor:
 
 77
-00:04:49,369 --> 00:04:50,592
+00:04:41,512 --> 00:04:42,975
 Ciddi Olmanın Önemi.
 
 78
-00:04:50,751 --> 00:04:52,623
-Seyirciler gülmekten kırılıyor.
+00:04:43,134 --> 00:04:47,626
+O gece seyirciler gülmekten
+kırılıyor. Wilde, kırk yaşında,
 
 79
-00:04:53,590 --> 00:04:56,405
-Wilde, kırk yaşında, hayatının zirvesinde.
+00:04:47,646 --> 00:04:49,084
+hayatının zirvesinde.
 
 80
-00:05:00,364 --> 00:05:03,121
+00:04:53,043 --> 00:04:55,893
 Ama perde arkasında bir
 fırtına kopmak üzere.
 
 81
-00:05:04,041 --> 00:05:06,691
+00:04:56,130 --> 00:04:58,455
 Bosie'nin babası, Queensberry Markisi:
 
 82
-00:05:06,718 --> 00:05:10,453
+00:04:58,680 --> 00:05:02,705
 boks kurallarına adını veren,
 öfkeli ve saldırgan bir aristokrat.
 
 83
-00:05:10,612 --> 00:05:13,651
+00:05:02,864 --> 00:05:06,227
 Oğlunun Wilde ile ilişkisine
 çılgınca karşı çıkıyor.
 
 84
-00:05:14,618 --> 00:05:18,832
+00:05:06,452 --> 00:05:11,094
 Prömiyer gecesi sahneye çürük sebzelerden
 bir buket fırlatmak istiyor; ama
 
 85
-00:05:18,852 --> 00:05:19,792
+00:05:11,114 --> 00:05:12,352
 içeri alınmıyor.
 
 86
-00:05:19,951 --> 00:05:23,426
+00:05:12,511 --> 00:05:16,198
 Dört gün sonra, Wilde'ın kulübüne
 bir kartvizit bırakıyor.
 
 87
-00:05:24,405 --> 00:05:28,188
+00:05:16,423 --> 00:05:20,461
 Üzerinde, aceleyle ve yanlış
 yazılmış ağır bir suçlama var.
 
 88
-00:05:28,347 --> 00:05:32,659
+00:05:20,620 --> 00:05:24,732
 Bosie'nin de kışkırtmasıyla Wilde,
 hayatının en büyük hatasını yapıyor:
 
 89
-00:05:32,745 --> 00:05:35,277
+00:05:25,207 --> 00:05:28,045
 Markiyi iftira suçlamasıyla
 mahkemeye veriyor.
 
 90
-00:05:35,436 --> 00:05:40,138
+00:05:28,204 --> 00:05:33,091
 Ama markinin avukatı Edward Carson,
 Wilde'ın Dublin'deki eski okul arkadaşı.
 
 91
-00:05:41,082 --> 00:05:43,532
+00:05:33,316 --> 00:05:36,066
 Ve onu mahkemede acımasızca sorguluyor.
 
 92
-00:05:43,691 --> 00:05:45,668
+00:05:36,225 --> 00:05:38,413
 Dava Wilde'ın aleyhine dönüyor.
 
 93
-00:05:46,636 --> 00:05:49,722
+00:05:38,638 --> 00:05:42,300
 Wilde davayı geri çekiyor;
 ama artık çok geç.
 
 94
-00:05:50,657 --> 00:05:52,505
+00:05:42,513 --> 00:05:44,625
 Aynı gün kendisi tutuklanıyor.
 
 95
-00:05:52,664 --> 00:05:54,795
+00:05:44,784 --> 00:05:47,059
 İlk davada jüri karar veremiyor.
 
 96
-00:05:55,763 --> 00:06:01,521
+00:05:47,297 --> 00:05:53,115
 İkinci davada suçlu bulunuyor ve 25 Mayıs
 1895'te iki yıl ağır hapis cezasına
 
 97
-00:06:01,541 --> 00:06:02,399
+00:05:53,135 --> 00:05:54,097
 çarptırılıyor.
 
 98
-00:06:02,558 --> 00:06:05,208
+00:05:54,256 --> 00:05:57,268
 Adı tiyatro afişlerinden
 bir gecede siliniyor.
 
 99
-00:06:09,167 --> 00:06:12,713
+00:06:01,227 --> 00:06:04,577
 Hapishanede günde saatlerce
 ayak değirmeninde yürütülüyor,
 
 100
-00:06:12,775 --> 00:06:15,354
+00:06:04,840 --> 00:06:07,777
 parmakları kanayana kadar
 eski halatları söküyor.
 
 101
-00:06:15,513 --> 00:06:19,240
+00:06:07,936 --> 00:06:10,924
 Artık bir adı yok. O sadece bir numara:
 
 102
-00:06:19,260 --> 00:06:20,366
+00:06:11,324 --> 00:06:13,261
 C.3.3.
 
 103
-00:06:20,525 --> 00:06:23,705
+00:06:13,420 --> 00:06:16,820
 Bir gün hapishane kilisesinde
 düşüp kulağını yaralıyor.
 
 104
-00:06:24,685 --> 00:06:27,500
+00:06:17,045 --> 00:06:20,070
 Bu yara, yıllar sonra ölümüne yol açacak.
 
 105
-00:06:27,659 --> 00:06:30,273
+00:06:20,229 --> 00:06:22,954
 1896'da annesi ölüyor.
 
 106
-00:06:31,253 --> 00:06:34,870
+00:06:23,179 --> 00:06:27,029
 Haberi ona, hapishaneye kadar
 gelen karısı Constance veriyor.
 
 107
-00:06:35,029 --> 00:06:38,304
+00:06:27,188 --> 00:06:30,763
 Constance ve oğulları soyadlarını
 değiştirmek zorunda kalıyor.
 
 108
-00:06:39,283 --> 00:06:41,945
+00:06:30,988 --> 00:06:34,138
 Wilde, çocuklarını bir
 daha hiç göremeyecek.
 
 109
-00:06:42,104 --> 00:06:44,754
+00:06:34,297 --> 00:06:37,160
 Hücresinde Bosie'ye uzun
 bir mektup yazıyor.
 
 110
-00:06:45,721 --> 00:06:48,248
+00:06:37,372 --> 00:06:40,022
 Acının, pişmanlığın ve affın mektubu:
 
 111
-00:06:48,268 --> 00:06:51,873
+00:06:40,410 --> 00:06:43,860
 De Profundis. Yani, derinliklerden.
 
 112
-00:06:55,832 --> 00:06:59,355
+00:06:47,819 --> 00:06:51,481
 19 Mayıs 1897'de serbest bırakılıyor.
 
 113
-00:07:00,322 --> 00:07:04,105
+00:06:51,706 --> 00:06:55,756
 Hemen İngiltere'yi terk ediyor
 ve bir daha asla geri dönmüyor.
 
 114
-00:07:04,264 --> 00:07:06,378
+00:06:55,915 --> 00:06:58,015
 Fransa'da sahte bir isimle yaşıyor:
 
 115
-00:07:06,398 --> 00:07:07,539
+00:06:58,290 --> 00:06:59,753
 Sebastian Melmoth.
 
 116
-00:07:07,698 --> 00:07:11,303
+00:06:59,912 --> 00:07:03,649
 Dublin'de başlayan yolculuk,
 artık sürgünde devam ediyor.
 
 117
-00:07:11,462 --> 00:07:16,034
+00:07:03,808 --> 00:07:08,408
 1898'de hapishane yıllarını
 anlattığı uzun bir şiir yayımlıyor.
 
 118
-00:07:17,001 --> 00:07:20,012
+00:07:08,633 --> 00:07:11,583
 Kapağında adı yok, yalnızca
 hücre numarası var:
 
 119
-00:07:20,032 --> 00:07:24,180
+00:07:11,933 --> 00:07:16,733
 C.3.3. Şiirin adı: Reading Zindanı Baladı.
 
 120
-00:07:24,339 --> 00:07:26,788
+00:07:16,892 --> 00:07:19,067
 Ve herkes öldürür sevdiği şeyi.
 
 121
-00:07:27,178 --> 00:07:31,101
+00:07:19,457 --> 00:07:23,645
 Aynı yıl Constance, bir ameliyatın
 ardından hayatını kaybediyor.
 
 122
-00:07:31,260 --> 00:07:35,243
+00:07:23,804 --> 00:07:28,379
 Wilde, Paris'te ucuz bir otel
 odasında, yoksulluk içinde yaşıyor.
 
 123
-00:07:36,210 --> 00:07:38,282
+00:07:28,591 --> 00:07:30,879
 Ama esprilerini hiç kaybetmiyor.
 
 124
-00:07:38,441 --> 00:07:43,072
+00:07:31,038 --> 00:07:35,538
 Anlatılır ki son günlerinde, odasındaki
 çirkin duvar kâğıdı için şöyle diyor:
 
 125
-00:07:43,135 --> 00:07:45,325
+00:07:35,850 --> 00:07:38,188
 Ya bu duvar kâğıdı gidecek, ya da ben.
 
 126
-00:07:45,484 --> 00:07:49,195
-Sadık dostu Robert Ross, son
-günlerinde başucundan ayrılmıyor.
+00:07:38,347 --> 00:07:42,534
+Bu günlerde sadık dostu Robert
+Ross, başucundan hiç ayrılmıyor.
 
 127
-00:07:50,186 --> 00:07:54,805
+00:07:42,772 --> 00:07:47,847
 30 Kasım 1900'de Oscar Wilde, kırk
 altı yaşında hayata gözlerini yumuyor.
 
 128
-00:07:54,964 --> 00:07:59,395
+00:07:48,006 --> 00:07:52,706
 Ölümünden sonra kitapları yeniden
 basıldı, oyunları yeniden sahnelendi.
 
 129
-00:08:00,351 --> 00:08:03,473
+00:07:52,931 --> 00:07:56,043
 Bugün dünyanın her yerinde
 okunuyor ve oynanıyor.
 
 130
-00:08:03,632 --> 00:08:06,081
-Paris'teki Père Lachaise
+00:07:56,202 --> 00:07:59,602
+Şimdi Paris'te, Père Lachaise
 mezarlığında yatıyor.
 
 131
-00:08:07,049 --> 00:08:10,265
+00:07:59,815 --> 00:08:03,265
 Robert Ross'un külleri de yıllar
 sonra onun yanına konuldu.
 
 132
-00:08:11,235 --> 00:08:15,158
+00:08:03,490 --> 00:08:07,740
 Mezarı ise yıllarca hayranlarının
 ruj izli öpücükleriyle kaplandı.
 
 133
-00:08:15,317 --> 00:08:19,991
+00:08:07,899 --> 00:08:12,617
 Ve 2017'de İngiltere, eşcinsellik
 nedeniyle mahkûm edilen binlerce erkeği
 
 134
-00:08:20,011 --> 00:08:23,215
+00:08:12,637 --> 00:08:16,199
 resmen affettiğinde, Oscar
 Wilde da onların arasındaydı.
 
 135
-00:08:23,374 --> 00:08:27,387
+00:08:16,358 --> 00:08:20,221
 En karanlık anlarında bile zekâsını
 ve umudunu kaybetmeyen bu adam,
 
 136
-00:08:27,407 --> 00:08:29,715
+00:08:20,421 --> 00:08:22,833
 bize belki de en güzel cümlesini bıraktı:
 
 137
-00:08:29,874 --> 00:08:34,248
+00:08:22,992 --> 00:08:27,279
 Hepimiz çamurun içindeyiz; ama
 bazılarımız yıldızlara bakıyor.
 
 138
-00:08:34,890 --> 00:08:37,729
-Sizin en sevdiğiniz Oscar
-Wilde sözü hangisi?
+00:08:27,922 --> 00:08:31,684
+Peki, sizin en sevdiğiniz
+Oscar Wilde sözü hangisi?
 
 139
-00:08:38,614 --> 00:08:42,726
+00:08:31,909 --> 00:08:35,322
 Yorumlarda yazın. İzlediğiniz
 için teşekkürler.
 
