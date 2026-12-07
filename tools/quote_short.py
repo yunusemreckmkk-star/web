@@ -131,8 +131,9 @@ def layout(q):
     ya = y + block_h + int(size * 0.75)
     fa = font(F_ITAL, 50)
     fs = font(F_CAPS, 28)
-    name = "— " + q["author"]
-    items.append(dict(kind="author", text=name, font=fa, xy=(TEXT_X1 - fa.getlength(name), ya), fill=INK))
+    if q["author"]:                       # a verse whose author is unknown is shown without a name
+        name = "— " + q["author"]
+        items.append(dict(kind="author", text=name, font=fa, xy=(TEXT_X1 - fa.getlength(name), ya), fill=INK))
     src = tr_upper(q["source"])
     sw = fs.getlength(src) + 2.2 * (len(src) - 1)
     items.append(dict(kind="source", text=src, font=fs, xy=(TEXT_X1 - sw, ya + 66), fill=BRONZE, track=2.2))
@@ -229,12 +230,12 @@ def meta(quotes, name="alinti_shorts_basliklar.txt"):
     lines = []
     for q in quotes:
         flat = q["text"].replace("\n", " / ")
-        tag = "#" + q["author"].replace(" ", "")
+        tag = "#" + q["author"].replace(" ", "") if q["author"] else "#şiir"
         lines += [f"=== {q['id']}.mp4",
                   "BAŞLIK: " + q.get("title", f"{q['author']} – {q['source']} | {flat[:50]}…"),
                   "AÇIKLAMA:",
                   f"“{q['text']}”",
-                  f"— {q['author']}" + (f", {q['source']}" if q["source"] else ""),
+                  *([f"— {q['author']}" + (f", {q['source']}" if q["source"] else "")] if q["author"] else []),
                   *([q["note"]] if q.get("note") else []),
                   "",
                   ("Çeviri: Yazarım Kimdir (özgün metinden). " if q.get("original") else "")
