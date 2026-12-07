@@ -113,10 +113,10 @@ def wrap(text, f, width):
 def layout(q):
     """Lines of the quote with their boxes, plus the author block and the haze rectangle."""
     width = TEXT_X1 - TEXT_X0
-    poem = "\n" in q["text"]
+    poem = "\n" in q["text"]               # a verse (or prose with hand-set breaks) keeps its line breaks
     verses = len(q["text"].split("\n"))
     for size in range(66, 40, -2):
-        f = font(F_ITAL if poem else F_TEXT, size)
+        f = font(F_ITAL if poem and not q.get("upright") else F_TEXT, size)   # upright: prose set on chosen lines
         lines = wrap(q["text"], f, width)
         if poem and len(lines) > verses and size > 42:
             continue                      # a verse keeps its own line while the type can still shrink
