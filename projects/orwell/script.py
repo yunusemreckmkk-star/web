@@ -308,7 +308,7 @@ CROP = {}
 # ekrandaki ve altyazıdaki yazım değişmez.
 # Foreign names keep the plain capital I in uppercase captions/titles (ERIC, not ERİC).
 LATIN_CAPS = ["Eric", "Eileen", "Blair", "Barnhill", "Churchill", "Continental", "Eliot", "Motihari",
-              "Oxfordshire", "University", "Wigan", "Ryōkai", "Ōhashi"]
+              "Oxfordshire", "University", "Wigan", "Ryōkai", "Ōhashi", "Avril", "Moulmein", "Richard"]
 PRONOUNCE = {
     # sloganlar ayrı cümleler olarak okununca "Cehalet güçtür" İngilizceye kayıyor; tek cümle gibi okunsun
     "Savaş barıştır. Özgürlük köleliktir. Cehalet güçtür.": "Savaş barıştır, özgürlük köleliktir, cehalet güçtür.",
