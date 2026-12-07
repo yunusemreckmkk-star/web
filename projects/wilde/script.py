@@ -195,35 +195,11 @@ TITLE_SEC = 5.0
 NARRATOR_RATE = "+6%"
 CROP = {"speranza": (0.0, 0.0, 0.42, 0.0), "douglas1894": (0.0, 0.05, 0.45, 0.02), "deathbed": (0.0, 0.0, 0.0, 0.12)}
 
-# Yabancı isimler kendi dillerindeki gibi okunsun (ekranda ve altyazıda özgün yazım kalır)
+# William yabancı isimleri (Oscar Wilde, Dorian Gray, Queensberry...) kendi dillerinde okur. Buraya yalnızca
+# okunuş düzeltmeleri girer; ekrandaki ve altyazıdaki yazım değişmez.
 PRONOUNCE = {
-    "Oscar Wilde": "Oskır Vayld",
-    "Wilde": "Vayld",
-    "Oscar": "Oskır",
-    "Sir William": "Sör Vilyım",
-    "Jane": "Ceyn",
-    "Clapham Junction": "Klepım Cankşın",
-    "Dublin": "Dablin",
-    "Trinity College": "Triniti Kolic",
-    "Oxford": "Oksfırd",
-    "New York": "Nyu York",
-    "Constance Lloyd": "Konstıns Loyd",
-    "Constance": "Konstıns",
-    "Cyril": "Sirıl",
-    "Vyvyan": "Viviın",
-    "Dorian Gray": "Doriın Grey",
-    "Dorian": "Doriın",
-    "Lord Alfred Douglas": "Lord Elfrıd Daglıs",
-    "Bosie": "Bozi",
-    "Aubrey Beardsley": "Obri Birdzli",
-    "Lady Windermere": "Leydi Vindırmir",
-    "Queensberry": "Kuinzbıri",
-    "Edward Carson": "Edvırd Karsın",
-    "Reading": "Reding",
-    "C.3.3.": "Si, üç, üç.",
-    "Sebastian Melmoth": "Sıbestiın Melmıt",
-    "Père Lachaise": "Per Laşez",
-    "Robert Ross": "Robırt Ros",
+    "Reading": "Reding",          # kasabanın adı "Redding" diye okunur, "reading" kelimesi gibi değil
+    "C.3.3.": "Ce, üç, üç.",
 }
 
 MAP = {
@@ -278,4 +254,5 @@ SHORTS = [
      "tags": ["#OscarWilde", "#şiir", "#edebiyat"]},
 ]
 
-NARRATOR_VOICE = "tr-TR-AhmetNeural"  # bu video Ahmet ile üretildi
+NARRATOR_VOICE = "en-AU-WilliamMultilingualNeural"  # ana anlatıcı; ilk sürüm Ahmet ile üretilmişti
+PRONOUNCE_WITH_MULTILINGUAL = True
