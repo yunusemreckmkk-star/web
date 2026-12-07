@@ -351,5 +351,32 @@ QUOTES = [
     dict(id='siir_bensizlik', batch=13, title='Bir gün bensizlik çalar kapını… | Yazarı kim?', author='', source='', image='quotes/assets/img/hammershoi_kapi1905.jpg', crop=(0.37, 0.5, 1.0), text_cy=1170, fade=0.34, text='Bir gün bensizlik çalar kapını.\nBenli dünleri düşünür, avunursun…\nSanma ki yalanlar içinde,\nben gibi bir doğru bulursun…', note='Bu dizeler sosyal medyada başta Nazım Hikmet olmak üzere farklı şairlere atfediliyor, ama hangi şiirde ya da kitapta geçtiği bilinmiyor; yazarı belirsiz. Yazarını biliyorsanız yorumlarda paylaşabilirsiniz.', credit='Görsel: Vilhelm Hammershøi, Açık Kapılar (1905), Wikimedia Commons, kamu malı.'),
     # ---- 14. parti: kullanıcının istediği söz. Monte Kristo Kontu, 17. bölüm ("La chambre de l'abbé"): "Si vous voulez
     # découvrir le coupable, cherchez d'abord celui à qui le crime commis peut être utile!" (80. bölümde de tekrarlanır)
-    dict(id='dumas_suclu', batch=14, title='Suçluyu bulmak istiyorsanız… | Dumas, Monte Kristo Kontu', author='Alexandre Dumas', source='Monte Kristo Kontu', image='dumas/assets/img/faria.jpg', crop=(0.445, 0.5, 1.0), upright=True, text='Suçluyu bulmak istiyorsanız,\nönce işlenen suçun kime\nyaradığını araştırın.', note="Romanın 17. bölümünde Rahip Faria bu öğüdü zindanda Edmond Dantès'e veriyor; Dantès de kendisini zindana kimlerin attığını böyle çözüyor.", credit='Görsel: Rahip Faria ve Edmond Dantès, Monte Kristo Kontu için gravür, Wikimedia Commons, kamu malı.'),
+    dict(id='dumas_suclu', batch=14, title='Suçluyu bulmak istiyorsanız… | Dumas, Monte Kristo Kontu', author='Alexandre Dumas', source='Monte Kristo Kontu', image='dumas/assets/img/faria.jpg', crop=(0.445, 0.5, 1.0), upright=True, text='Suçluyu bulmak istiyorsanız,\nönce işlenen suçun kime\nyaradığını araştırın.',
+         note=(  # kullanıcı uzun açıklama istedi
+             "Bu öğüt Monte Kristo Kontu'nun 17. bölümünde, If Şatosu'nun zindanında veriliyor. Genç denizci Edmond Dantès, "
+             "Firavun gemisine kaptan olacağı ve sevdiği Mercédès'le evleneceği gün, isimsiz bir ihbar mektubuyla Bonapartçı "
+             "ajan olmakla suçlanıp tutuklanır. Savcı yardımcısı Villefort onu yargılamadan zindana kapattırır. Dantès "
+             "yıllarca, neden orada olduğunu bilmeden yaşar.\n\n"
+             "Bir gün hücresinin taşları arasından bir adam çıkar: yıllardır kaçmak için tünel kazan, herkesin deli sandığı "
+             "Rahip Faria. Faria, Dantès'in hikâyesini dinler ve ona bu ilkeyi öğretir: Senin ortadan kaybolman kimin işine "
+             "yarardı?\n\n"
+             "Cevaplar birer birer ortaya çıkar. Gemideki muhasebeci Danglars, Dantès'in kaptan olmasını çekemiyordu. "
+             "Fernand, Mercédès'e âşıktı. Villefort ise Dantès'in Elba Adası'ndan getirdiği mektubun kendi babası Noirtier'ye "
+             "yazıldığını görünce kariyerini korumak için mektubu yakmış, mektubun kime yazıldığını bilen Dantès'i de bu "
+             "yüzden zindana göndermişti. Faria ona bunları anlattığına pişman olur, çünkü Dantès'in yüreğine yeni bir tutku "
+             "ektiğini anlar: intikam.\n\n"
+             "Bu düşünce Dumas'dan çok daha eski. Romalı hatip Cicero, ünlü yargıç Lucius Cassius'un davalarda hep "
+             "“Cui bono?”, yani “Kimin işine yaradı?” diye sorduğunu anlatır. Bu soru bugün de polisiye romanlardan gerçek "
+             "soruşturmalara kadar en çok sorulan sorulardan biri. Dumas da aynı ilkeye romanın ilerleyen bölümlerinde, "
+             "Villefort'un evindeki zehirlenmelerin ardındaki kişi aranırken yeniden başvurur.\n\n"
+             "Dumas, Monte Kristo Kontu'nu 1844-1846 yılları arasında bir gazetede tefrika olarak yayımladı. Dantès 14 yıl "
+             "zindanda kalır; Faria'dan diller, tarih ve bilim öğrenir. Faria ölünce onun cesedinin yerine çuvala girip "
+             "denize atılarak kaçar ve Faria'nın sırrını verdiği hazineyle Monte Kristo Kontu olarak geri döner. Rahip "
+             "Faria'nın adı da gerçek bir kişiden geliyor: hipnoz çalışmalarının öncülerinden, Goa doğumlu rahip José "
+             "Custódio de Faria.\n\n"
+             "Romanın son sayfasındaki şu söz de en az bu öğüt kadar ünlüdür: “İnsan bilgeliğinin tamamı şu iki kelimede "
+             "saklıdır: Beklemek ve umut etmek!”\n\n"
+             "Sizce suçluyu bulmanın en güvenilir yolu bu mu? Düşüncelerinizi yorumlarda paylaşabilirsiniz. Edebiyatın "
+             "unutulmaz sözleri ve yazarların hayat hikâyeleri için kanala abone olabilirsiniz."),
+         credit='Görsel: Rahip Faria ve Edmond Dantès, Monte Kristo Kontu için gravür, Wikimedia Commons, kamu malı.'),
 ]

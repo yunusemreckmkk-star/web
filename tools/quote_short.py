@@ -236,6 +236,7 @@ def meta(quotes, name="alinti_shorts_basliklar.txt"):
                   "AÇIKLAMA:",
                   f"“{q['text']}”",
                   *([f"— {q['author']}" + (f", {q['source']}" if q["source"] else "")] if q["author"] else []),
+                  *([""] if "\n" in q.get("note", "") else []),   # a long, multi-paragraph note starts its own block
                   *([q["note"]] if q.get("note") else []),
                   "",
                   ("Çeviri: Yazarım Kimdir (özgün metinden). " if q.get("original") else "")
