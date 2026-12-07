@@ -11,7 +11,7 @@ CAP("Clapham Junction, Londra · 13 Kasım 1895")
 L("13 Kasım 1895. Londra'daki Clapham Junction tren istasyonu. Yağmurlu, gri bir kasım öğleden sonrası.")
 L("Peronda, elleri kelepçeli, sırtında mahkûm elbisesiyle bir adam bekletiliyor.")
 V("prison_cell", "in", focus=(0.5, 0.5))
-L("Kalabalık onu tanıyor. Önce fısıltılar başlıyor, sonra kahkahalar. Biri yüzüne tükürüyor.")
+L("İnsanlar onu tanıyor. Önce fısıltılar başlıyor, sonra kahkahalar. Biri yüzüne tükürüyor.")
 L("Tam yarım saat boyunca orada, herkesin gözü önünde bekliyor.")
 V("sarony_seated", "in", focus=(0.5, 0.3))
 L("Bu adam, sadece birkaç ay önce Londra'nın en ünlü yazarıydı. İki oyunu aynı anda sahnelenirken, salonlar onun esprileriyle çınlıyordu.")
@@ -106,7 +106,7 @@ CAP("Londra · 14 Şubat 1895")
 L("Ve 14 Şubat 1895'te, belki de en büyük başyapıtı sahneleniyor: Ciddi Olmanın Önemi.")
 SFX("applause", gain=0.7)
 V("sarony_14", "in", focus=(0.5, 0.25))
-L("Seyirciler gülmekten kırılıyor. Wilde, kırk yaşında, hayatının zirvesinde.")
+L("O gece seyirciler gülmekten kırılıyor. Wilde, kırk yaşında, hayatının zirvesinde.")
 
 # ---------------------------------------------------------------- BÖLÜM V
 CH("V", "Bir Kartvizit", "1895")
@@ -200,6 +200,10 @@ CROP = {"speranza": (0.0, 0.0, 0.42, 0.0), "douglas1894": (0.0, 0.05, 0.45, 0.02
 PRONOUNCE = {
     "Reading": "Reding",          # kasabanın adı "Redding" diye okunur, "reading" kelimesi gibi değil
     "C.3.3.": "Ce, üç, üç.",
+    "Cyril": "Sirıl", "Vyvyan": "Viviın",
+    # Whisper kontrolünde Türkçeden kayan cümleler: yalnızca okunuşta noktalama birleştirilir
+    "ayçiçeği... Gittiği": "ayçiçeği; gittiği", "İdeal Koca... Londra": "İdeal Koca; Londra",
+    "kırılıyor. Wilde,": "kırılıyor; Wilde,",
 }
 
 MAP = {
