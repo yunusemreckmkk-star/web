@@ -341,6 +341,7 @@ YOUTUBE = {
         "Steinbeck bu kitabı neden böyle yazdı?",
     ],
     "opening": "Giriş: Ekim 1962, New York",
+    "epilogue": ("rocinante", "Sonsöz: Charley, Nobel ve Salinas (1960 – 1968)"),
     "closing": "Kapanış: Timshel",
     "closing_cue": "finale",
     "question": "Siz Steinbeck'in hangi kitabını okudunuz? Yorumlarda yazın.",

@@ -74,6 +74,13 @@ def description():
     lines.append("0:00 " + Y["opening"])
     for c in ev["chapters"]:
         lines.append(f"{ts(c['start'])} Bölüm {c['no']}: {c['title']} ({c['years']})")
+    # optional epilogue entry ("epilogue": (image key, label)), timed by that image's first use after the last chapter
+    if Y.get("epilogue") and ev["chapters"]:
+        img, label = Y["epilogue"]
+        start = next((v["start"] for v in ev["visuals"]
+                      if v["img"] == img and v["start"] >= ev["chapters"][-1]["start"]), None)
+        if start is not None:
+            lines.append(f"{ts(start)} {label}")
     # the closing cue may also open the episode (e.g. "tension"), so take its last use
     fin = next((m["t"] for m in reversed(ev["music"]) if m["name"] == Y.get("closing_cue", "finale")), None)
     if fin:
