@@ -30,12 +30,18 @@ def dur(p):
 
 
 def split(src, key, filename):
-    size, parts = os.path.getsize(src), []
-    with open(src, "rb") as f:
-        for k, b in enumerate(iter(lambda: f.read(CHUNK), b""), 1):
-            path = f"parts/{key}_{k:02d}.mp4"
-            open(f"{OUT}/{path}", "wb").write(b)
-            parts.append({"path": path, "size": len(b)})
+    # A part whose first byte is "<" (or whitespace) is sniffed as markup and refused by the asset store,
+    # so each cut moves forward past such bytes; the parts still concatenate to the exact original file.
+    data, parts, start, k = open(src, "rb").read(), [], 0, 1
+    size = len(data)
+    while start < size:
+        cut = min(start + CHUNK, size)
+        while cut < size and data[cut:cut + 1] in (b"<", b" ", b"\t", b"\n", b"\r", b"\x0c"):
+            cut += 1
+        path = f"parts/{key}_{k:02d}.mp4"
+        open(f"{OUT}/{path}", "wb").write(data[start:cut])
+        parts.append({"path": path, "size": cut - start})
+        start, k = cut, k + 1
     d = dur(src)
     return {"filename": filename, "size": size, "parts": parts, "duration": "%d:%02d" % (d // 60, d % 60)}
 
