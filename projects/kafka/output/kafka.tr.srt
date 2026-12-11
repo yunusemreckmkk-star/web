@@ -1,0 +1,1180 @@
+1
+00:00:00,660 --> 00:00:06,728
+Haziran 1924. Viyana yakınlarında,
+Kierling adlı küçük bir kasabada bir
+
+2
+00:00:06,747 --> 00:00:07,635
+sanatoryum.
+
+3
+00:00:07,794 --> 00:00:09,731
+Kırk yaşında bir adam ölüyor.
+
+4
+00:00:09,956 --> 00:00:12,356
+Verem, gırtlağına kadar inmiş.
+
+5
+00:00:12,581 --> 00:00:14,807
+Yutkunmak bile ona acı veriyor.
+
+6
+00:00:14,966 --> 00:00:17,215
+Neredeyse hiçbir şey yiyemiyor.
+
+7
+00:00:17,441 --> 00:00:22,203
+Konuşmakta da zorlanıyor; söyleyeceklerini
+çoğu zaman küçük kâğıtlara yazıyor.
+
+8
+00:00:22,362 --> 00:00:25,112
+Ama yatağının başında
+yarım kalmış bir iş var:
+
+9
+00:00:25,375 --> 00:00:27,224
+yeni kitabının baskı provaları.
+
+10
+00:00:27,437 --> 00:00:29,874
+Sayfaları tek tek okuyup düzeltiyor.
+
+11
+00:00:30,034 --> 00:00:32,858
+Kitabın adı: Bir Açlık Sanatçısı.
+
+12
+00:00:33,084 --> 00:00:36,471
+Kendini aç bırakarak gösteri
+yapan bir adamın hikâyesi.
+
+13
+00:00:36,630 --> 00:00:41,430
+Yemek yiyemeyen bir yazar, açlıktan
+ölen bir adamın hikâyesini düzeltiyor.
+
+14
+00:00:41,589 --> 00:00:46,169
+Öldükten sonra, masasında en yakın
+arkadaşı Max Brod'a yazılmış iki not
+
+15
+00:00:46,189 --> 00:00:46,926
+bulunuyor.
+
+16
+00:00:47,085 --> 00:00:49,235
+Sevgili Max, son ricam:
+
+17
+00:00:49,610 --> 00:00:53,185
+Geride bıraktığım her şey;
+günlükler, el yazmaları,
+
+18
+00:00:53,210 --> 00:00:54,923
+mektuplar, çizimler…
+
+19
+00:00:55,148 --> 00:00:57,035
+Hepsi okunmadan yakılsın.
+
+20
+00:00:57,341 --> 00:00:58,991
+Brod notları okuyor.
+
+21
+00:00:59,216 --> 00:01:01,079
+Ve hiçbir şeyi yakmıyor.
+
+22
+00:01:01,238 --> 00:01:04,951
+Bugün o kâğıtlar dünyanın en
+çok okunan kitapları arasında.
+
+23
+00:01:05,175 --> 00:01:07,426
+Yazarın soyadı ise bir sıfat olmuş:
+
+24
+00:01:07,626 --> 00:01:08,513
+kafkaesk.
+
+25
+00:01:08,672 --> 00:01:10,897
+Onun adı: Franz Kafka.
+
+26
+00:01:11,056 --> 00:01:14,644
+Peki bir yazar neden bütün
+yazdıklarının yakılmasını ister?
+
+27
+00:01:14,868 --> 00:01:17,468
+Ve bu kitapları neden böyle yazmıştı?
+
+28
+00:01:26,490 --> 00:01:32,466
+3 Temmuz 1883. Prag, Eski Şehir
+Meydanı'nın hemen yanı başı.
+
+29
+00:01:32,624 --> 00:01:37,237
+Almanca konuşan, orta halli bir Yahudi
+ailenin ilk çocuğu dünyaya geliyor:
+
+30
+00:01:37,524 --> 00:01:38,249
+Franz.
+
+31
+00:01:38,409 --> 00:01:42,471
+Babası Hermann Kafka, Güney
+Bohemya'da bir köy kasabının oğlu.
+
+32
+00:01:42,683 --> 00:01:45,909
+Gençken Prag'a gelmiş,
+kendi dükkânını açmış.
+
+33
+00:01:46,067 --> 00:01:48,617
+Dükkânın tabelasında küçük bir karga var.
+
+34
+00:01:48,830 --> 00:01:51,755
+Çünkü Çekçede kavka, küçük karga demek.
+
+35
+00:01:51,914 --> 00:01:54,576
+Dükkânda on beş kişiye kadar çalışan var.
+
+36
+00:01:54,789 --> 00:01:57,977
+Annesi Julie de günde on
+iki saat orada çalışıyor.
+
+37
+00:01:58,136 --> 00:02:00,873
+Çocukları dadılar ve
+hizmetçiler büyütüyor.
+
+38
+00:02:01,086 --> 00:02:03,986
+Franz'ın iki erkek
+kardeşi bebekken ölüyor.
+
+39
+00:02:04,198 --> 00:02:06,211
+Ardından üç kız kardeşi doğuyor:
+
+40
+00:02:06,423 --> 00:02:08,411
+Elli, Valli ve Ottla.
+
+41
+00:02:08,570 --> 00:02:11,882
+Franz ince, utangaç, sessiz bir çocuk.
+
+42
+00:02:12,107 --> 00:02:14,657
+Babası ise her bakımdan onun tersi.
+
+43
+00:02:14,816 --> 00:02:18,979
+Eski Şehir Meydanı'ndaki Kinský Sarayı'nda
+bulunan Alman lisesinde okuyor.
+
+44
+00:02:19,137 --> 00:02:21,900
+Yıllar sonra babasını şöyle tarif edecek:
+
+45
+00:02:22,059 --> 00:02:27,321
+Güçte, sağlıkta, iştahta, sesinin
+gürlüğünde, konuşma yeteneğinde,
+
+46
+00:02:27,409 --> 00:02:28,871
+kendinden hoşnutlukta…
+
+47
+00:02:28,909 --> 00:02:30,121
+gerçek bir Kafka.
+
+48
+00:02:30,428 --> 00:02:33,828
+Aynı mektupta, çocukluğundan
+bir geceyi anlatıyor.
+
+49
+00:02:33,987 --> 00:02:36,599
+Küçük Franz yatağında durmadan su istiyor.
+
+50
+00:02:36,837 --> 00:02:40,924
+Babası onu yataktan alıyor,
+avluya bakan balkona çıkarıyor.
+
+51
+00:02:41,149 --> 00:02:45,811
+Ve kapalı kapının önünde, geceliğiyle,
+bir süre tek başına bırakıyor.
+
+52
+00:02:45,971 --> 00:02:49,358
+Kafka yıllar sonra bile o
+geceyi unutamadığını yazıyor:
+
+53
+00:02:49,517 --> 00:02:54,685
+O dev adam, babam, son merci, neredeyse
+hiçbir sebep yokken gece gelip beni
+
+54
+00:02:54,705 --> 00:02:56,567
+yataktan balkona taşıyabilirdi.
+
+55
+00:02:56,780 --> 00:02:59,205
+Demek ki onun için böyle bir hiçtim.
+
+56
+00:02:59,501 --> 00:03:02,826
+Son merci. Bu kelimeyi aklınızda tutun.
+
+57
+00:03:02,985 --> 00:03:05,735
+Kafka'nın kitaplarında
+hep bir mahkeme olacak.
+
+58
+00:03:05,972 --> 00:03:09,435
+Ve kahramanları o son merciye
+hiçbir zaman ulaşamayacak.
+
+59
+00:03:13,394 --> 00:03:17,444
+1901. Franz, Prag'daki Alman
+üniversitesine giriyor.
+
+60
+00:03:17,669 --> 00:03:21,794
+Kimya okumaya başlıyor, ama iki
+hafta sonra hukuka geçiyor.
+
+61
+00:03:21,953 --> 00:03:25,590
+Birinci yılın sonunda, hayatını
+değiştirecek biriyle tanışıyor:
+
+62
+00:03:25,940 --> 00:03:27,090
+Max Brod.
+
+63
+00:03:27,249 --> 00:03:30,162
+Brod da hukuk öğrencisi, o da yazıyor.
+
+64
+00:03:30,387 --> 00:03:33,074
+Kafka'nın ömür boyu en yakın dostu olacak.
+
+65
+00:03:33,233 --> 00:03:37,813
+Yirmi yaşındaki Kafka, bir arkadaşına
+yazdığı mektupta edebiyattan ne beklediğini
+
+66
+00:03:37,833 --> 00:03:38,646
+anlatıyor:
+
+67
+00:03:38,805 --> 00:03:42,717
+Bir kitap, içimizdeki donmuş
+denize inen bir balta olmalı.
+
+68
+00:03:43,023 --> 00:03:45,573
+1906'da hukuk doktoru oluyor.
+
+69
+00:03:45,798 --> 00:03:48,661
+Bir yıl mahkemelerde
+ücretsiz staj yapıyor.
+
+70
+00:03:48,820 --> 00:03:51,670
+Ardından bir sigorta
+şirketinde işe giriyor.
+
+71
+00:03:51,895 --> 00:03:54,607
+Mesai sabah sekizden akşam altıya kadar.
+
+72
+00:03:54,795 --> 00:03:56,645
+Yazmaya vakit kalmıyor.
+
+73
+00:03:56,804 --> 00:03:58,616
+Bir yıl bile dayanamıyor.
+
+74
+00:03:58,854 --> 00:04:03,804
+1908'de, iş kazalarını sigortalayan
+yarı resmî bir kuruma geçiyor.
+
+75
+00:04:04,029 --> 00:04:06,904
+Burada mesai öğleden sonra ikide bitiyor.
+
+76
+00:04:07,063 --> 00:04:10,288
+Babası bu işe ekmek parası
+için yapılan iş diyor.
+
+77
+00:04:10,525 --> 00:04:13,388
+Kafka için ise asıl
+hayat geceleri başlıyor.
+
+78
+00:04:13,547 --> 00:04:17,222
+Kısa yazıları dergilerde,
+gazetelerde çıkmaya başlıyor.
+
+79
+00:04:17,434 --> 00:04:18,822
+Ama okuyanı az.
+
+80
+00:04:18,981 --> 00:04:21,680
+Gündüz sigorta memuru, gece yazar.
+
+81
+00:04:21,906 --> 00:04:24,243
+Bu ikili hayat yıllarca sürecek.
+
+82
+00:04:28,202 --> 00:04:33,502
+13 Ağustos 1912'de, Max Brod'un evinde
+Berlinli genç bir kadınla tanışıyor:
+
+83
+00:04:33,890 --> 00:04:35,065
+Felice Bauer.
+
+84
+00:04:35,224 --> 00:04:37,949
+Kısa süre sonra ona
+mektup yazmaya başlıyor.
+
+85
+00:04:38,174 --> 00:04:40,861
+Beş yıl sürecek, yüzlerce mektup.
+
+86
+00:04:41,020 --> 00:04:46,458
+Ve birkaç hafta sonra, 22 Eylül
+1912 gecesi, masasına oturuyor.
+
+87
+00:04:46,617 --> 00:04:50,741
+Akşam ondan sabah altıya kadar,
+tek solukta bir öykü yazıyor.
+
+88
+00:04:50,942 --> 00:04:52,716
+Adı: Yargı.
+
+89
+00:04:52,876 --> 00:04:56,026
+Öyküde bir baba, oğlunu
+ölüme mahkûm ediyor.
+
+90
+00:04:56,251 --> 00:04:58,576
+Oğlu da buna hiç itiraz etmiyor.
+
+91
+00:04:58,735 --> 00:05:01,222
+Kafka o sabah günlüğüne şunu yazıyor:
+
+92
+00:05:01,381 --> 00:05:03,256
+Ancak böyle yazılabilir.
+
+93
+00:05:03,469 --> 00:05:08,356
+Ancak böyle bir bütünlük içinde, bedenin
+ve ruhun böyle tamamen açılmasıyla.
+
+94
+00:05:08,662 --> 00:05:10,837
+Öyküyü Felice'ye ithaf ediyor.
+
+95
+00:05:10,996 --> 00:05:14,346
+Aynı yılın sonbaharında bir
+öykü daha yazmaya başlıyor.
+
+96
+00:05:14,571 --> 00:05:18,759
+İlk cümlesi, edebiyat tarihinin en
+ünlü cümlelerinden biri olacak:
+
+97
+00:05:18,918 --> 00:05:22,355
+Gregor Samsa bir sabah huzursuz
+düşlerden uyandığında,
+
+98
+00:05:22,567 --> 00:05:25,517
+kendini yatağında korkunç
+bir haşereye dönüşmüş buldu.
+
+99
+00:05:25,824 --> 00:05:27,611
+Gregor bir pazarlamacı.
+
+100
+00:05:27,836 --> 00:05:29,936
+Bütün aileyi o geçindiriyor.
+
+101
+00:05:30,149 --> 00:05:34,411
+Ama dönüştüğü sabah, geçindirdiği
+aile ondan iğrenmeye başlıyor.
+
+102
+00:05:34,570 --> 00:05:36,795
+Babası ona elmalar fırlatıyor.
+
+103
+00:05:36,995 --> 00:05:39,658
+Elmalardan biri sırtına saplanıp kalıyor.
+
+104
+00:05:39,817 --> 00:05:43,179
+Kafka'nın kullandığı
+Almanca kelime, Ungeziefer,
+
+105
+00:05:43,367 --> 00:05:45,092
+belirli bir böceğin adı değil.
+
+106
+00:05:45,317 --> 00:05:48,679
+İstenmeyen, pis sayılan her
+hayvana bu ad veriliyor.
+
+107
+00:05:48,838 --> 00:05:53,788
+Öykü 1915'te kitap olarak basılırken
+Kafka yayıncısına bir uyarı yazıyor:
+
+108
+00:05:53,947 --> 00:05:55,985
+Böceğin kendisi çizilemez.
+
+109
+00:05:56,210 --> 00:05:58,122
+Uzaktan bile gösterilemez.
+
+110
+00:05:58,428 --> 00:06:01,541
+Çünkü önemli olan,
+Gregor'un ne olduğu değil.
+
+111
+00:06:01,753 --> 00:06:04,953
+Önemli olan, ailesinin
+gözünde neye dönüştüğü.
+
+112
+00:06:08,912 --> 00:06:11,425
+Felice ile mektuplaşma iki yıl sürüyor.
+
+113
+00:06:11,637 --> 00:06:15,137
+Sonunda, 1914 yılında nişanlanıyorlar.
+
+114
+00:06:15,296 --> 00:06:20,821
+Temmuz 1914. Berlin'de,
+Askanischer Hof adlı bir otel.
+
+115
+00:06:20,980 --> 00:06:23,130
+Kafka'nın karşısında üç kişi oturuyor:
+
+116
+00:06:23,480 --> 00:06:26,993
+Felice, kız kardeşi Erna
+ve arkadaşı Grete Bloch.
+
+117
+00:06:27,218 --> 00:06:29,155
+Kafka'dan hesap soruluyor.
+
+118
+00:06:29,314 --> 00:06:31,052
+O gün nişan bozuluyor.
+
+119
+00:06:31,211 --> 00:06:33,836
+Birkaç hafta sonra Avrupa savaşa giriyor.
+
+120
+00:06:34,061 --> 00:06:38,998
+Kafka'nın 2 Ağustos 1914 tarihli
+günlüğünde yalnızca iki cümle var:
+
+121
+00:06:39,157 --> 00:06:41,607
+Almanya Rusya'ya savaş ilan etti.
+
+122
+00:06:41,807 --> 00:06:43,707
+Öğleden sonra yüzme okulu.
+
+123
+00:06:44,013 --> 00:06:46,476
+Ve aynı ay yeni bir romana başlıyor:
+
+124
+00:06:46,635 --> 00:06:49,922
+Birisi Josef K. hakkında
+iftira etmiş olmalıydı.
+
+125
+00:06:50,135 --> 00:06:53,985
+Çünkü hiçbir kötülük yapmadığı
+halde, bir sabah tutuklandı.
+
+126
+00:06:54,291 --> 00:06:57,778
+Josef K. suçunun ne olduğunu
+hiçbir zaman öğrenemiyor.
+
+127
+00:06:57,991 --> 00:07:00,178
+Asıl yargıçlarını hiç göremiyor.
+
+128
+00:07:00,416 --> 00:07:03,153
+Yüksek mahkemeye hiçbir zaman ulaşamıyor.
+
+129
+00:07:03,312 --> 00:07:07,900
+Çocukluğundaki o son merci, şimdi
+romanın hiç görünmeyen mahkemesi.
+
+130
+00:07:08,059 --> 00:07:12,564
+Nobel ödüllü yazar Elias Canetti'ye
+göre, bu romanın merkezinde Felice ile
+
+131
+00:07:12,584 --> 00:07:13,634
+yaşananlar var.
+
+132
+00:07:13,793 --> 00:07:18,460
+Max Brod'un anlattığına göre, Kafka
+ilk bölümü arkadaşlarına okurken hepsi
+
+133
+00:07:18,480 --> 00:07:19,843
+kahkahalarla gülüyor.
+
+134
+00:07:20,068 --> 00:07:23,893
+Kafka da öyle gülüyor ki, bir
+ara okumaya devam edemiyor.
+
+135
+00:07:24,052 --> 00:07:25,889
+Ama Dava yarım kalıyor.
+
+136
+00:07:26,114 --> 00:07:29,102
+Kafka romandan yalnızca küçük
+bir parçayı yayımlıyor:
+
+137
+00:07:29,377 --> 00:07:31,564
+Kanun Önünde adlı kısa bir mesel.
+
+138
+00:07:35,523 --> 00:07:39,098
+1917'de Felice ile ikinci
+kez nişanlanıyorlar.
+
+139
+00:07:39,257 --> 00:07:41,870
+Ağustos'ta Kafka'ya verem teşhisi konuyor.
+
+140
+00:07:42,095 --> 00:07:44,657
+Yılın sonunda nişan yeniden bozuluyor.
+
+141
+00:07:44,882 --> 00:07:46,245
+Bu kez temelli.
+
+142
+00:07:46,404 --> 00:07:50,866
+Kafka, kız kardeşi Ottla'nın yanına,
+Zürau adlı bir köye gidiyor.
+
+143
+00:07:51,079 --> 00:07:54,429
+Ottla orada, eniştelerinin
+çiftliğinde çalışıyor.
+
+144
+00:07:54,588 --> 00:07:56,963
+Ottla, en küçük kız kardeşi.
+
+145
+00:07:57,188 --> 00:08:01,455
+Kafka bu köyde geçirdiği ayları, belki
+de hayatının en güzel dönemi olarak
+
+146
+00:08:01,475 --> 00:08:02,125
+anacak.
+
+147
+00:08:02,284 --> 00:08:05,122
+Burada defterlerine kısa
+düşünceler yazıyor.
+
+148
+00:08:05,334 --> 00:08:09,434
+Sonra bunlardan yüz dokuzunu seçip
+tek tek küçük kâğıtlara geçiriyor.
+
+149
+00:08:09,647 --> 00:08:10,709
+Biri şöyle:
+
+150
+00:08:10,868 --> 00:08:13,468
+Bir kafes, bir kuş aramaya çıktı.
+
+151
+00:08:13,858 --> 00:08:16,858
+Prag'a döndükten sonra bir
+kez daha nişanlanıyor.
+
+152
+00:08:17,083 --> 00:08:20,096
+Bu kez Julie Wohryzek
+adında genç bir kadınla.
+
+153
+00:08:20,255 --> 00:08:22,580
+Babası bu evliliğe karşı çıkıyor.
+
+154
+00:08:22,792 --> 00:08:24,380
+Düğün hiç yapılmıyor.
+
+155
+00:08:24,539 --> 00:08:31,101
+Kasım 1919. Otuz altı yaşındaki Franz,
+babasına bir mektup yazmaya oturuyor.
+
+156
+00:08:31,260 --> 00:08:34,598
+Kafka'nın elle yazdığı
+mektup, yüz sayfadan uzun.
+
+157
+00:08:34,810 --> 00:08:36,073
+Şöyle başlıyor:
+
+158
+00:08:36,232 --> 00:08:41,199
+Sevgili babacığım, geçenlerde bana bir
+kez, neden senden korktuğumu söylediğimi
+
+159
+00:08:41,219 --> 00:08:42,057
+sormuştun.
+
+160
+00:08:42,363 --> 00:08:46,500
+Ve bu mektupta, belgeselin başındaki
+sorunun cevabını da veriyor.
+
+161
+00:08:46,725 --> 00:08:50,338
+Kitaplarını neden böyle yazdığını
+babasına kendisi anlatıyor:
+
+162
+00:08:50,497 --> 00:08:52,797
+Yazdıklarım hep seninle ilgiliydi.
+
+163
+00:08:53,022 --> 00:08:57,322
+Orada yalnızca, senin göğsünde
+dökemediğim dertlerimi döküyordum.
+
+164
+00:08:57,712 --> 00:09:00,399
+Oğlunu ölüme mahkûm eden Yargı'daki baba.
+
+165
+00:09:00,624 --> 00:09:03,099
+Dönüşüm'de oğluna elma fırlatan baba.
+
+166
+00:09:03,312 --> 00:09:05,599
+Dava'nın hiç görünmeyen yargıçları.
+
+167
+00:09:05,758 --> 00:09:10,021
+Kafka'nın kendi sözlerine bakılırsa,
+hepsi aynı gölgeden doğdu.
+
+168
+00:09:10,180 --> 00:09:13,955
+Franz mektubu, babasına vermesi
+için annesine bırakıyor.
+
+169
+00:09:14,167 --> 00:09:17,867
+Annesi mektubu kocasına
+vermiyor, oğluna geri veriyor.
+
+170
+00:09:18,026 --> 00:09:22,751
+Hermann Kafka, oğlunun ona yazdığı bu
+uzun mektubu hiçbir zaman okumuyor.
+
+171
+00:09:26,710 --> 00:09:29,698
+1920. Kafka'nın hayatına
+yeni biri giriyor:
+
+172
+00:09:29,985 --> 00:09:32,685
+Viyana'da yaşayan Çek
+gazeteci Milena Jesenská.
+
+173
+00:09:32,844 --> 00:09:36,044
+Milena, Kafka'nın öykülerini
+Çekçeye çeviriyor.
+
+174
+00:09:36,269 --> 00:09:38,919
+Aralarında yoğun bir mektuplaşma başlıyor.
+
+175
+00:09:39,078 --> 00:09:41,753
+Ama Milena evli, Kafka ise hasta.
+
+176
+00:09:41,978 --> 00:09:44,966
+Birbirlerini yalnızca
+birkaç kez görebiliyorlar.
+
+177
+00:09:45,125 --> 00:09:49,230
+Kafka'nın ona yazdığı mektuplar, yıllar
+sonra Milena'ya Mektuplar adıyla
+
+178
+00:09:49,250 --> 00:09:52,000
+yayımlanacak. Ama bu
+ilişki de, öncekiler gibi,
+
+179
+00:09:53,062 --> 00:09:54,100
+yarım kalıyor.
+
+180
+00:09:54,259 --> 00:10:00,971
+Ocak 1922. Hastalığı ilerleyen Kafka,
+dinlenmek için karlı bir dağ kasabasına,
+
+181
+00:10:01,009 --> 00:10:02,621
+Spindlermühle'ye gidiyor.
+
+182
+00:10:02,780 --> 00:10:07,693
+Adını açıkça yazmasına rağmen, otelin
+misafir tahtasında adı yanlış yazılmış.
+
+183
+00:10:07,918 --> 00:10:09,705
+Orada Josef K. yazıyor.
+
+184
+00:10:09,864 --> 00:10:11,927
+Yani Dava'nın kahramanının adı.
+
+185
+00:10:12,086 --> 00:10:14,798
+Kafka aynı akşam yeni bir romana başlıyor.
+
+186
+00:10:15,023 --> 00:10:17,473
+Bu kez kahramanın adı yalnızca K.
+
+187
+00:10:17,632 --> 00:10:19,532
+K. bir kadastro memuru.
+
+188
+00:10:19,757 --> 00:10:22,445
+Bir şatonun yönettiği
+karlı bir köye geliyor.
+
+189
+00:10:22,657 --> 00:10:24,857
+Şatonun onu çağırdığını söylüyor.
+
+190
+00:10:25,016 --> 00:10:27,179
+Ama şatoya bir türlü giremiyor.
+
+191
+00:10:27,404 --> 00:10:30,841
+Kimse onu ne kabul ediyor,
+ne de geri gönderiyor.
+
+192
+00:10:31,000 --> 00:10:32,788
+Bu roman da yarım kalıyor.
+
+193
+00:10:33,000 --> 00:10:35,850
+Şato, bir cümlenin ortasında bitiyor.
+
+194
+00:10:36,009 --> 00:10:38,222
+Aynı yıl kısa bir öykü daha yazıyor:
+
+195
+00:10:38,434 --> 00:10:39,909
+Bir Açlık Sanatçısı.
+
+196
+00:10:43,868 --> 00:10:50,006
+Temmuz 1923. Baltık Denizi kıyısında,
+Graal-Müritz'de bir tatil.
+
+197
+00:10:50,165 --> 00:10:54,745
+Kafka burada Dora Diamant adında, yirmi
+beş yaşında bir anaokulu öğretmeniyle
+
+198
+00:10:54,765 --> 00:10:55,565
+tanışıyor.
+
+199
+00:10:55,724 --> 00:10:58,124
+Eylül'de birlikte Berlin'e taşınıyorlar.
+
+200
+00:10:58,349 --> 00:11:02,799
+Kırk yaşındaki Kafka, sonunda
+Prag'dan ve babasının evinden uzakta.
+
+201
+00:11:02,948 --> 00:11:05,973
+Berlin'de enflasyon akıl almaz boyutlarda.
+
+202
+00:11:06,173 --> 00:11:08,535
+Fiyatlar neredeyse her gün artıyor.
+
+203
+00:11:08,694 --> 00:11:12,344
+Kafka burada, yazdıklarının
+önemli bir kısmını yakıyor.
+
+204
+00:11:12,557 --> 00:11:14,357
+Dora da ona yardım ediyor.
+
+205
+00:11:14,516 --> 00:11:18,821
+Bazı kaynaklara göre Kafka, hayatı
+boyunca yazdıklarının yüzde doksanını
+
+206
+00:11:18,841 --> 00:11:19,478
+yaktı.
+
+207
+00:11:19,637 --> 00:11:23,187
+Dora yirmi defteri ve otuz
+beş mektubu gizlice saklıyor.
+
+208
+00:11:23,412 --> 00:11:26,800
+Ama 1933'te Gestapo bunlara el koyuyor.
+
+209
+00:11:27,025 --> 00:11:28,875
+Bugün hâlâ aranıyorlar.
+
+210
+00:11:29,034 --> 00:11:35,334
+Mart 1924. Hastalığı iyice kötüleşen
+Kafka, önce Prag'a dönüyor.
+
+211
+00:11:35,546 --> 00:11:39,659
+Sonra Viyana yakınlarında,
+Kierling'deki sanatoryuma yatırılıyor.
+
+212
+00:11:39,884 --> 00:11:42,321
+Dora bir an bile yanından ayrılmıyor.
+
+213
+00:11:42,480 --> 00:11:45,630
+Yemek yemek ona o kadar
+acı veriyor ki yiyemiyor.
+
+214
+00:11:45,868 --> 00:11:49,268
+O yıllarda hastayı damardan
+besleyecek bir yöntem de yok.
+
+215
+00:11:49,427 --> 00:11:53,877
+Son haftalarında, Bir Açlık Sanatçısı'nın
+baskı provalarını düzeltiyor.
+
+216
+00:11:54,036 --> 00:11:58,386
+Öyküde, kafes içinde kendini aç
+bırakarak gösteri yapan bir adam var.
+
+217
+00:11:58,611 --> 00:12:01,286
+Ama seyirciler zamanla ondan sıkılıyor.
+
+218
+00:12:01,498 --> 00:12:04,923
+Açlık sanatçısı, samanların
+arasında unutuluyor.
+
+219
+00:12:05,082 --> 00:12:08,420
+Ölmeden önce, neden hep
+aç kaldığını fısıldıyor:
+
+220
+00:12:08,579 --> 00:12:11,016
+Çünkü hoşuma giden yiyeceği bulamadım.
+
+221
+00:12:11,241 --> 00:12:16,246
+Bulsaydım, inan bana, hiç gürültü
+koparmaz, senin ve herkes gibi karnımı
+
+222
+00:12:16,266 --> 00:12:17,029
+doyururdum.
+
+223
+00:12:17,419 --> 00:12:23,361
+3 Haziran 1924. Franz Kafka, kırk
+birinci yaş gününe bir ay kala hayatını
+
+224
+00:12:23,381 --> 00:12:24,244
+kaybediyor.
+
+225
+00:12:24,403 --> 00:12:27,278
+Prag'da, Yeni Yahudi
+Mezarlığı'na gömülüyor.
+
+226
+00:12:27,437 --> 00:12:31,549
+Bir Açlık Sanatçısı, ölümünden
+kısa süre sonra yayımlanıyor.
+
+227
+00:12:31,774 --> 00:12:34,674
+Ama Kafka, kitabın basıldığını göremiyor.
+
+228
+00:12:34,833 --> 00:12:37,283
+Geriye bir tek Max Brod kalıyor.
+
+229
+00:12:37,508 --> 00:12:39,621
+Ve masada bulunan o iki not.
+
+230
+00:12:39,780 --> 00:12:44,080
+Brod'un anlattığına göre Kafka bu
+isteğini ona daha önce yüz yüze söylemiş.
+
+231
+00:12:44,317 --> 00:12:47,480
+Brod da bunu asla
+yapmayacağını açıkça söylemiş.
+
+232
+00:12:47,639 --> 00:12:52,306
+Brod'a göre Kafka, kâğıtlarının gerçekten
+yakılmasını isteseydi bu işi başka
+
+233
+00:12:52,326 --> 00:12:53,301
+birine verirdi.
+
+234
+00:12:53,460 --> 00:12:59,723
+1925'te Dava, 1926'da Şato,
+1927'de Amerika yayımlanıyor.
+
+235
+00:12:59,882 --> 00:13:05,599
+14 Mart 1939 gecesi, Max Brod sınır
+kapanmadan önceki son trenle Prag'dan
+
+236
+00:13:05,619 --> 00:13:09,207
+ayrılıyor. Yanındaki bavulda
+Kafka'nın kâğıtları var.
+
+237
+00:13:09,366 --> 00:13:12,041
+Ertesi sabah Alman ordusu Prag'a giriyor.
+
+238
+00:13:12,190 --> 00:13:15,452
+Max Brod, sonunda Tel Aviv'e varıyor.
+
+239
+00:13:15,677 --> 00:13:17,815
+Kafka'nın kâğıtları da kurtuluyor.
+
+240
+00:13:17,974 --> 00:13:20,386
+Kafka'nın ailesi ise kurtulamıyor.
+
+241
+00:13:20,611 --> 00:13:23,299
+Üç kız kardeşi de Holokost'ta öldürülüyor.
+
+242
+00:13:23,458 --> 00:13:28,288
+Ottla, 1943'te Theresienstadt'tan
+Auschwitz'e götürülen çocuklara gönüllü
+
+243
+00:13:28,308 --> 00:13:31,170
+refakatçi oluyor. Orada öldürülüyor.
+
+244
+00:13:31,329 --> 00:13:36,379
+Milena Jesenská da 1944'te Ravensbrück
+toplama kampında hayatını kaybediyor.
+
+245
+00:13:36,538 --> 00:13:39,581
+Bir sabah hiçbir suç işlemeden
+tutuklanan Josef K.'nin hikâyesi,
+
+246
+00:13:39,601 --> 00:13:43,931
+Kafka'nın ölümünden yirmi yıl sonra
+milyonlarca insanın gerçeği oluyor.
+
+247
+00:13:43,951 --> 00:13:44,563
+
+
+248
+00:13:44,722 --> 00:13:47,860
+Bugün kafkaesk kelimesi
+pek çok dilin sözlüğünde.
+
+249
+00:13:48,072 --> 00:13:52,340
+Anlamsız ve anlaşılmaz bir düzenin
+içinde çaresiz kalan insanın kâbusunu
+
+250
+00:13:52,360 --> 00:13:53,172
+anlatıyor.
+
+251
+00:13:53,331 --> 00:13:58,324
+Türkiye'de Dönüşüm ilk kez 1952'de,
+Vedat Günyol'un çevirisiyle ve Değişim
+
+252
+00:13:58,344 --> 00:13:59,531
+adıyla yayımlanıyor.
+
+253
+00:13:59,680 --> 00:14:03,868
+Franz Kafka, yazdıklarının
+okunmadan yakılmasını istedi.
+
+254
+00:14:04,093 --> 00:14:06,005
+Belki gerçekten istedi.
+
+255
+00:14:06,230 --> 00:14:09,255
+Belki de dostunun onları
+yakmayacağını biliyordu.
+
+256
+00:14:09,414 --> 00:14:12,789
+Kafka'nın yirmi yaşındayken
+yazdığı o cümleyi hatırlayın:
+
+257
+00:14:12,948 --> 00:14:16,861
+Bir kitap, içimizdeki donmuş
+denize inen bir balta olmalı.
+
+258
+00:14:17,167 --> 00:14:21,797
+Yakılmayan o kitaplar, yüz yıldır
+okurların içindeki donmuş denize inmeye
+
+259
+00:14:21,817 --> 00:14:22,767
+devam ediyor.
+
+260
+00:14:23,409 --> 00:14:25,909
+Siz Kafka'nın hangi kitabını okudunuz?
+
+261
+00:14:26,134 --> 00:14:27,809
+Yorumlarda bize yazın.
+
+262
+00:14:28,034 --> 00:14:31,146
+Yeni belgeseller için
+kanala abone olabilirsiniz.
+
+263
+00:14:31,371 --> 00:14:33,484
+İzlediğiniz için teşekkürler.
+
