@@ -750,5 +750,61 @@
   "source": "https://commons.wikimedia.org/wiki/File:Vilhelm_Hammersh%C3%B8i-_Wei%C3%9Fe_T%C3%BCren,_offene_T%C3%BCren,_1905.jpg",
   "width": 3463,
   "height": 2933
+ },
+ "epiktetos": {
+  "title": "File:Epicteti Enchiridion Latinis versibus adumbratum (Oxford 1715) frontispiece.jpg",
+  "artist": "William Sonmans / Michael Burghers",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Epicteti_Enchiridion_Latinis_versibus_adumbratum_(Oxford_1715)_frontispiece.jpg",
+  "width": 1996,
+  "height": 3530
+ },
+ "marcus_aurelius": {
+  "title": "File:Marcus Aurelius Glyptothek Munich.jpg",
+  "artist": "",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Marcus_Aurelius_Glyptothek_Munich.jpg",
+  "width": 1909,
+  "height": 2987
+ },
+ "freud": {
+  "title": "File:Sigmund Freud, by Max Halberstadt (cropped).jpg",
+  "artist": "Max Halberstadt",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Sigmund_Freud,_by_Max_Halberstadt_(cropped).jpg",
+  "width": 1647,
+  "height": 2240
+ },
+ "kant": {
+  "title": "File:Immanuel Kant - Gemaelde 1.jpg",
+  "artist": "Johann Gottlieb Becker (1720-1782)",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Immanuel_Kant_-_Gemaelde_1.jpg",
+  "width": 1009,
+  "height": 1317
+ },
+ "descartes": {
+  "title": "File:Frans Hals, Portrait of René Descartes.jpg",
+  "artist": "Frans Hals",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Frans_Hals,_Portrait_of_Ren%C3%A9_Descartes.jpg",
+  "width": 2178,
+  "height": 2958
+ },
+ "cicero": {
+  "title": "File:M. Tullius Cicero, Capitoline Museum, Rome.jpg",
+  "artist": "Wilfredo Rodríguez (Wilfredor)",
+  "license": "CC0",
+  "source": "https://commons.wikimedia.org/wiki/File:M._Tullius_Cicero,_Capitoline_Museum,_Rome.jpg",
+  "width": 4651,
+  "height": 4531
+ },
+ "millet_capali": {
+  "title": "File:Jean-François Millet - L'Homme à la houe.jpg",
+  "artist": "Jean-François Millet",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_L%27Homme_%C3%A0_la_houe.jpg",
+  "width": 2632,
+  "height": 2126
  }
 }

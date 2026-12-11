@@ -379,4 +379,114 @@ QUOTES = [
              "Sizce suçluyu bulmanın en güvenilir yolu bu mu? Düşüncelerinizi yorumlarda paylaşabilirsiniz. Edebiyatın "
              "unutulmaz sözleri ve yazarların hayat hikâyeleri için kanala abone olabilirsiniz."),
          credit='Görsel: Rahip Faria ve Edmond Dantès, Monte Kristo Kontu için gravür, Wikimedia Commons, kamu malı.'),
+    # ---- 15. parti: @keremkayval kanalının alıntı Shorts'larından (ilk sayfadaki 48 video), kaynağı eserin metninde
+    #      doğrulananlar, bizim tarzımızda. Kanalda yanlış kişiye atfedilen ya da eserde bulunmayan sözlerde gerçek
+    #      kaynaktaki metin kullanıldı ve açıklamada belirtildi. Doğrulanamayanlar (Bukowski, Jung, Hölderlin, Steinbeck,
+    #      Lao Tzu, Buda, Twain'e atfedilen sözler vb.) alınmadı.
+    dict(id='epiktetos_hakaret', batch=15, title='Seni kızdıran, kendi yargındır | Epiktetos, El Kitabı', author='Epiktetos', source='El Kitabı',
+         image='quotes/assets/img/epiktetos.jpg', crop=(0.6, 0.46, 0.7),
+         text='Unutma: Sana hakaret eden, sana söven ya da seni döven kişi değildir; bunları hakaret sayan yargındır. '
+              'Biri seni kızdırdığında bil ki seni kızdıran, kendi düşüncendir.',
+         original='Μέμνησο, ὅτι οὐχ ὁ λοιδορῶν ἢ ὁ τύπτων ὑβρίζει, ἀλλὰ τὸ δόγμα τὸ περὶ τούτων ὡς ὑβριζόντων. '
+                  'ὅταν οὖν ἐρεθίσῃ σέ τις, ἴσθι, ὅτι ἡ σή σε ὑπόληψις ἠρέθικε.',
+         note="(El Kitabı, 20. bölüm. Sosyal medyada Marcus Aurelius'a atfedilen “Bir hakaretin sizi rahatsız ettiği ya da bir "
+              "övgünün sizi sevindirdiği anda hâlâ bir kölesiniz” sözü Marcus Aurelius'un Düşünceler'inde geçmiyor. Aynı "
+              "düşünce, Marcus Aurelius'un da okuduğu Epiktetos'ta var.)",
+         credit="Görsel: El Kitabı'nın 1715 Oxford baskısındaki Epiktetos gravürü, Wikimedia Commons, kamu malı."),
+    dict(id='marcus_ovgu', batch=15, title='Övülen şey daha iyi olmaz | Marcus Aurelius, Düşünceler', author='Marcus Aurelius', source='Düşünceler',
+         image='quotes/assets/img/marcus_aurelius.jpg', crop=(0.5, 0.45, 0.9),
+         text='Herhangi bir biçimde güzel olan her şey kendiliğinden güzeldir ve kendi içinde tamamlanır; övgü onun bir parçası değildir. '
+              'Övülen şey, övüldüğü için ne daha kötü olur ne de daha iyi.',
+         original='Πᾶν τὸ καὶ ὁπωσοῦν καλὸν ἐξ ἑαυτοῦ καλόν ἐστι καὶ ἐφ᾽ ἑαυτὸ καταλήγει, οὐκ ἔχον μέρος ἑαυτοῦ τὸν ἔπαινον· '
+                  'οὔτε γοῦν χεῖρον ἢ κρεῖττον γίνεται τὸ ἐπαινούμενον.',
+         note="(Düşünceler, 4. kitap, 20. bölüm. Sosyal medyada “İnsanların seni kötülemesi seni daha kötü biri yapmaz, seni "
+              "övmeleri de daha iyi yapmaz” diye dolaşan sözün kaynağı bu bölüm; Marcus Aurelius burada övgüden söz ediyor.)",
+         credit='Görsel: Marcus Aurelius büstü, Glyptothek, Münih; Wikimedia Commons, kamu malı.'),
+    dict(id='marcus_yasamak', batch=15, title='Ölümden değil, hiç yaşamamaktan kork | Marcus Aurelius', author='Marcus Aurelius', source='Düşünceler',
+         image='quotes/assets/img/marcus_aurelius.jpg', crop=(0.5, 0.3, 0.6),
+         text='Bir gün yaşamaya son vereceğin için değil de doğaya uygun yaşamaya hiç başlamamış olmaktan korkarsan, '
+              'seni var eden evrene layık bir insan olursun.',
+         original='…μὴ τὸ παύσασθαί ποτε τοῦ ζῆν φοβηθῇς, ἀλλὰ τὸ μηδέποτε ἄρξασθαι κατὰ φύσιν ζῆν, '
+                  'ἔσῃ ἄνθρωπος ἄξιος τοῦ γεννήσαντος κόσμου…',
+         note="(Düşünceler, 12. kitap, 1. bölüm. Sosyal medyada Marcus Aurelius'a atfedilen “Düşman olan ölüm değildir, boşa "
+              "harcanmış bir yaşamdır” sözü Düşünceler'de bu biçimde geçmiyor; ona en yakın yer bu cümle.)",
+         credit='Görsel: Marcus Aurelius büstü, Glyptothek, Münih; Wikimedia Commons, kamu malı.'),
+    dict(id='freud_olum', batch=15, title='Kimse kendi ölümüne inanmaz | Sigmund Freud', author='Sigmund Freud', source='Savaş ve Ölüm Üzerine, 1915',
+         image='quotes/assets/img/freud.jpg', crop=(0.5, 0.5, 1.0),
+         text='Aslında hiç kimse kendi ölümüne inanmaz; başka bir deyişle, bilinçdışında her birimiz ölümsüz olduğumuza inanırız.',
+         original='Im Grunde glaube niemand an seinen eigenen Tod, oder, was dasselbe ist: '
+                  'im Unbewußten sei jeder von uns von seiner Unsterblichkeit überzeugt.',
+         note="(“Savaş ve Ölüm Üzerine Güncel Düşünceler”, 1915. Sosyal medyada Freud'a atfedilen “İnsan öleceğini bilerek "
+              "yaşamıyor, yaşayacağını sanarak ölüyor” sözü Freud'un eserlerinde geçmiyor. Ona en yakın düşünce, Freud'un "
+              "Birinci Dünya Savaşı başladıktan altı ay sonra yazdığı bu denemede.)",
+         credit='Portre: Max Halberstadt, Wikimedia Commons, kamu malı.'),
+    dict(id='cioran_surmene', batch=15, title='Hiçbir şey başaramadan, tükenmiş olarak ölmek | Cioran', author='Emil Cioran', source='',
+         image='quotes/assets/img/millet_capali.jpg', crop=(0.5, 0.5, 0.45),
+         text='Hiçbir şey başaramamış olmak ve aşırı çalışmaktan tükenmiş olarak ölmek.',
+         original="N'avoir rien accompli et mourir en surmené.",
+         note="(Romanya doğumlu Fransız düşünür Emil Cioran'ın aforizmalarından.)",
+         credit="Görsel: Jean-François Millet, Çapalı Adam (1860–62), Wikimedia Commons, kamu malı."),
+    dict(id='kant_yildizli', batch=15, title='Üstümde yıldızlı gök, içimde ahlak yasası | Kant', author='Immanuel Kant', source='Pratik Aklın Eleştirisi',
+         image='quotes/assets/img/kant.jpg', crop=(0.5, 0.5, 1.0),
+         text='İki şey, üzerlerinde ne kadar sık ve uzun düşünürsem, içimi o kadar yeni ve artan bir hayranlık ve saygıyla '
+              'dolduruyor: üstümdeki yıldızlı gök ve içimdeki ahlak yasası.',
+         original='Zwei Dinge erfüllen das Gemüt mit immer neuer und zunehmender Bewunderung und Ehrfurcht, je öfter und '
+                  'anhaltender sich das Nachdenken damit beschäftigt: der bestirnte Himmel über mir und das moralische Gesetz in mir.',
+         note="(Pratik Aklın Eleştirisi'nin “Sonuç” bölümünün ilk cümlesi, 1788.)",
+         credit='Portre: Johann Gottlieb Becker, Wikimedia Commons, kamu malı.'),
+    dict(id='seneca_ikisey', batch=15, title='Kesip atman gereken iki şey | Seneca', author='Seneca', source="Lucilius'a Mektuplar",
+         image='quotes/assets/img/seneca.jpg', crop=(0.55, 0.547, 0.62),
+         text='Şu iki şeyi kesip atmak gerekir: gelecekteki acının korkusunu ve geçmişteki acının hatırasını. '
+              'Geçmişteki artık beni ilgilendirmiyor, gelecekteki ise henüz ilgilendirmiyor.',
+         original='Circumcidenda ergo duo sunt, et futuri timor et veteris incommodi memoria: hoc ad me iam non pertinet, illud nondum.',
+         note="(78. mektup. Seneca bu satırları hastalığa ve acıya katlanmak üzerine yazıyor.)",
+         credit='Görsel: Andries Vaillant, Seneca büstü gravürü (1680), Wikimedia Commons, kamu malı.'),
+    dict(id='seneca_ates', batch=15, title='Ateş altını sınar | Seneca', author='Seneca', source='De Providentia',
+         image='quotes/assets/img/seneca.jpg', crop=(0.5, 0.35, 0.62),
+         text='Ateş altını sınar, sıkıntı da yiğit insanları.',
+         original='Ignis aurum probat, miseria fortes viros.',
+         note="(De Providentia, 5. bölüm. Seneca bu kısa denemede, ilahi bir düzen varsa iyi insanların başına neden kötü "
+              "şeyler geldiğini tartışıyor.)",
+         credit='Görsel: Andries Vaillant, Seneca büstü gravürü (1680), Wikimedia Commons, kamu malı.'),
+    dict(id='nietzsche_orman', batch=15, title='Karanlığımdan korkmayan gülleri bulur | Nietzsche', author='Friedrich Nietzsche', source='Böyle Buyurdu Zerdüşt',
+         image='dostoyevski/assets/img/nietzsche.jpg', crop=(0.45, 0.5, 1.0),
+         text='Ben bir ormanım, karanlık ağaçlarla dolu bir geceyim: ama karanlığımdan korkmayan, '
+              'servilerimin altında gül yamaçları da bulur.',
+         original='Ich bin ein Wald und eine Nacht dunkler Bäume: doch wer sich vor meinem Dunkel nicht scheut, '
+                  'der findet auch Rosenhänge unter meinen Cypressen.',
+         note="(“Dans Şarkısı” bölümünde Zerdüşt'ün, ormanda dans eden kızlara söyledikleri.)",
+         credit='Portre: Gustav-Adolf Schultze (1882), Wikimedia Commons, kamu malı.'),
+    dict(id='descartes_cehalet', batch=15, title='Öğrendikçe cehaletimi keşfettim | Descartes', author='René Descartes', source='Yöntem Üzerine Konuşma',
+         image='quotes/assets/img/descartes.jpg', crop=(0.52, 0.46, 0.6),
+         text='Öyle çok şüphe ve yanılgı içinde buluyordum ki kendimi, öğrenmeye çalışmaktan tek kazancım, '
+              'cehaletimi gitgide daha çok keşfetmek olmuş gibi geliyordu bana.',
+         original="Car je me trouvais embarrassé de tant de doutes et d'erreurs, qu'il me semblait n'avoir fait autre profit, "
+                  "en tâchant de m'instruire, sinon que j'avais découvert de plus en plus mon ignorance.",
+         note="(Yöntem Üzerine Konuşma'nın ilk bölümü, 1637: Descartes okul yıllarını anlatıyor.)",
+         credit="Portre: Frans Hals'e atfedilen tablo, Wikimedia Commons, kamu malı."),
+    dict(id='pascal_guc', batch=15, title='Güçlü olanı adil kıldık | Pascal, Düşünceler', author='Blaise Pascal', source='Düşünceler',
+         image='quotes/assets/img/pascal.jpg', crop=(0.5, 0.42, 0.8),
+         text='Adil olanı güçlü kılamadığımız için, güçlü olanı adil kıldık.',
+         original='Et ainsi, ne pouvant faire que ce qui est juste fût fort, on a fait que ce qui est fort fût juste.'),
+    dict(id='cicero_hafiza', batch=15, title='Ölülerin hayatı yaşayanların hafızasındadır | Cicero', author='Cicero', source='Philippica IX',
+         image='quotes/assets/img/cicero.jpg', crop=(0.5, 0.5, 0.55),
+         text='Çünkü ölülerin hayatı, yaşayanların hafızasına emanettir.',
+         original='Vita enim mortuorum in memoria est posita vivorum.',
+         note="(Cicero bunu MÖ 43'te, Antonius'a elçi olarak gönderildiği sırada ölen Servius Sulpicius için Senato'dan "
+              "bir heykel dikilmesini isterken söylüyor.)",
+         credit='Görsel: Cicero büstü, Capitolini Müzeleri, Roma (fotoğraf: Wilfredo Rodríguez); Wikimedia Commons, CC0.'),
+    dict(id='tolstoy_degismek', batch=15, title='Kimse kendini değiştirmeyi düşünmüyor | Tolstoy', author='Lev Tolstoy', source='Üç Reform Yöntemi, 1900',
+         image='tolstoy/assets/img/prokudin_study.jpg', crop=(0.45, 0.47, 0.4),
+         text='Oysa dünyamızda herkes insanlığı değiştirmeyi düşünüyor, ama kimse kendini değiştirmeyi düşünmüyor.',
+         note="(Tolstoy'un “Üç Reform Yöntemi” adlı denemesinden. Söz sosyal medyada çoğunlukla “Herkes dünyayı değiştirmeyi "
+              "düşünüyor” diye dolaşıyor; Tolstoy'un cümlesinde “dünya” değil “insanlık” geçiyor.)",
+         credit="Çeviri: Yazarım Kimdir (denemenin 1900 tarihli İngilizce yayımından). "
+                "Görsel: Sergey Prokudin-Gorski, Tolstoy çalışma odasında (1908), Wikimedia Commons, kamu malı."),
+    dict(id='voltaire_hakli', batch=15, title='Haklı olmak bazen tehlikelidir | Voltaire', author='Voltaire', source='XIV. Louis Çağı',
+         image='quotes/assets/img/voltaire.jpg', crop=(0.5, 0.42, 0.8),
+         text='İtibarlı kişilerin yanıldığı konularda haklı olmak tehlikelidir.',
+         original="Il est dangereux d'avoir raison dans des choses où des hommes accrédités ont tort.",
+         note="(Söz sosyal medyada çoğu zaman “Hükümet haksız olduğunda haklı olmak tehlikelidir” diye dolaşıyor; "
+              "Voltaire'in cümlesinde hükümet değil, “itibarlı kişiler” geçiyor.)",
+         credit='Portre: Nicolas de Largillière atölyesi, Wikimedia Commons, kamu malı.'),
 ]
