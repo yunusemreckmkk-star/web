@@ -219,8 +219,8 @@ SHORTS = [
     {"id": "shakespeare", "lines": tuple(SPAN["shakespeare"]), "hook": "Shakespeare bunu *hiç yazmadı*",
      "title": "Shakespeare 'Ben hep mutluyum, çünkü kimseden bir şey beklemiyorum' demedi | Bu Sözü O Söylemedi",
      "desc": "\"Ben hep mutluyum, neden biliyor musun? Çünkü hiç kimseden bir şey beklemiyorum\" sözü Shakespeare'in "
-             "hiçbir oyununda ya da sonesinde geçmiyor. Snopes bu iddiayı \"yanlış\", PolitiFact 2019'da \"Pants on "
-             "Fire\" olarak değerlendirdi; Folger Shakespeare Library de sözü sık sık yanlış atfedilenler arasında "
+             "hiçbir oyununda ya da sonesinde geçmiyor. Snopes ve PolitiFact (2019) sözün Shakespeare'e ait olmadığını "
+             "doğruladı, PolitiFact iddiayı \"Pants on Fire\" (tamamen yanlış) olarak derecelendirdi; Folger Shakespeare Library de sözü sık sık yanlış atfedilenler arasında "
              "sayıyor. Shakespeare'in beklenti üzerine gerçek dizeleri Sonu İyi Biten İyidir'de (2. perde, 1. sahne) "
              "Helena'nın ağzından: \"Oft expectation fails, and most oft there / Where most it promises; and oft it "
              "hits / Where hope is coldest and despair most fits.\"\n\n",
@@ -232,8 +232,8 @@ SHORTS = [
              "Öyküsü (The Story of Philosophy) kitabında Aristoteles'in düşüncesini kendi cümleleriyle özetlerken "
              "yazdı. Aristoteles'in kendi cümleleri Nikomakhos'a Etik'te (2. kitap): \"İnsanlar ev yaparak yapı ustası, lir "
              "çalarak lir çalgıcısı olur. Biz de adil davranarak adil, ölçülü davranarak ölçülü, cesur davranarak cesur "
-             "oluruz.\" \"Bir kırlangıçla bahar gelmez\" sözü de aynı "
-             "kitabın 1. kitabında geçer.\n\n",
+             "oluruz.\" \"Bir kırlangıçla bahar gelmez\" sözü de aynı eserin "
+             "1. kitabında geçer.\n\n",
      "tags": ["#Aristoteles", "#felsefe", "#BuSözüOSöylemedi"]},
 ]
 for _sh in SHORTS:
