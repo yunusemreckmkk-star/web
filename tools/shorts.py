@@ -8,7 +8,7 @@ big word-by-word captions, and a "full documentary on the channel" end card.
 
     DOC_PROJECT=dumas python3 tools/shorts.py [id ...]
 """
-import functools, json, math, os, subprocess, sys
+import functools, json, math, os, re, subprocess, sys
 
 import cv2
 import numpy as np
@@ -28,7 +28,10 @@ YELLOW = (255, 214, 64)
 WHITE = (255, 255, 255)
 PANEL_Y = 430          # top of the square picture panel
 CAPTION_Y = 1380       # caption centre line (inside the Shorts safe area)
-END_CARD = 2.6         # seconds
+END_CARD = cfg("SHORTS_END_CARD", 2.6)   # seconds; 0 = no end card, so a short loops straight back to its hook
+HOOK_FADE = cfg("SHORTS_HOOK_FADE", 0.35)  # 0 = hook title already on the first frame
+LEAD = cfg("SHORTS_LEAD", 0.25)          # seconds of picture/sound before the first word
+FADE_IN = cfg("SHORTS_FADE_IN", 0.25)    # audio fade-in at the start of a short
 
 
 @functools.lru_cache(maxsize=None)
@@ -131,16 +134,25 @@ def end_layer():
 
 
 # ------------------------------------------------------------------ captions timing
+_Q_OPEN = re.compile(r"^'(?=\w)")
+_Q_CLOSE = re.compile(r"(?<=[\w.,!?;:…])'(?=[.,!?;:…]*$)")
+
+
+def qmarks(w):
+    """Straight single quotes used as quotation marks -> “ ” (apostrophes inside words, Çehov'un, stay)."""
+    return _Q_CLOSE.sub("”", _Q_OPEN.sub("“", w))
+
+
 def caption_chunks(lines, t0):
     """Group spoken words into short caption chunks: [(start, end, words, word_starts)]."""
     toks = []
     for ln in lines:
-        toks += mix.display_tokens(ln)
+        toks += [(a, b, qmarks(w)) for a, b, w in mix.display_tokens(ln)]
     chunks, cur = [], []
     for k, tok in enumerate(toks):
         cur.append(tok)
         txt = " ".join(w for _, _, w in cur)
-        brk = tok[2].endswith((".", ",", "?", "!", ":", "...", ";")) or len(cur) >= 3 or len(txt) > 20
+        brk = tok[2].rstrip("”").endswith((".", ",", "?", "!", ":", "...", ";")) or len(cur) >= 3 or len(txt) > 20
         if brk or k == len(toks) - 1:
             chunks.append(cur)
             cur = []
@@ -171,13 +183,14 @@ def compose(frame16x9, t, dur, hook, chunks):
     out = np.ascontiguousarray(out)
     end_t = dur - END_CARD
     if t < end_t + 0.3:
-        render.blend(out, hook_layer(hook), min(1.0, t / 0.35, (end_t + 0.3 - t) / 0.3))
+        fade_in = t / HOOK_FADE if HOOK_FADE > 0 else 1.0
+        render.blend(out, hook_layer(hook), min(1.0, fade_in, (end_t + 0.3 - t) / 0.3))
         for a, b, words, starts in chunks:
             if a <= t < b:
                 active = max(i for i, s in enumerate(starts) if s <= t + 0.03) if t >= starts[0] else 0
                 render.blend(out, caption_layer(words, active), 1.0)
                 break
-    if t >= end_t:
+    if END_CARD > 0 and t >= end_t:
         k = min(1.0, (t - end_t) / 0.4)
         out = cv2.convertScaleAbs(out, alpha=1 - 0.6 * k)
         out = np.ascontiguousarray(out)
@@ -188,7 +201,7 @@ def compose(frame16x9, t, dur, hook, chunks):
 def make_short(sh, ev, comp):
     a, b = sh["lines"]
     lines = ev["lines"][a:b + 1]
-    t0 = max(0.0, lines[0]["t"] - 0.25)
+    t0 = max(0.0, lines[0]["t"] - LEAD)
     t_speech_end = lines[-1]["t"] + lines[-1]["dur"] + 0.35
     dur = (t_speech_end - t0) + END_CARD
     chunks = caption_chunks(lines, t0)
@@ -211,8 +224,9 @@ def make_short(sh, ev, comp):
     p.stdin.close()
     p.wait()
     # audio: the documentary mix for the same span, faded, then the end card under a short tail
+    fade_st, fade_d = (t_speech_end - t0 + 0.1, 0.5) if END_CARD > 0 else (max(0.0, dur - 0.4), 0.4)
     af = (f"atrim=start={t0:.3f}:end={t_speech_end + 0.6:.3f},asetpts=PTS-STARTPTS,"
-          f"afade=t=in:d=0.25,afade=t=out:st={t_speech_end - t0 + 0.1:.3f}:d=0.5,apad=whole_dur={dur:.3f}")
+          f"afade=t=in:d={FADE_IN:.3f},afade=t=out:st={fade_st:.3f}:d={fade_d:.3f},apad=whole_dur={dur:.3f}")
     subprocess.check_call(["ffmpeg", "-y", "-loglevel", "error", "-i", tmp_v, "-i", os.path.join(BUILD, "mix.wav"),
                            "-filter_complex", f"[1:a]{af}[a]", "-map", "0:v", "-map", "[a]", "-c:v", "copy",
                            "-c:a", "aac", "-b:a", "192k", "-shortest", "-movflags", "+faststart", out])
@@ -223,6 +237,7 @@ def make_short(sh, ev, comp):
 def write_meta(shorts):
     """Titles/descriptions for every configured short whose video exists."""
     Y = cfg("YOUTUBE", {})
+    suffix = cfg("SHORTS_DESC_SUFFIX", " Tam belgesel kanalımızda.")
     meta = []
     for sh in shorts:
         path = os.path.join(OUT, f"{sh['id']}.mp4")
@@ -230,10 +245,10 @@ def write_meta(shorts):
             continue
         dur = float(subprocess.check_output(["ffprobe", "-v", "error", "-show_entries", "format=duration",
                                              "-of", "csv=p=0", path]))
+        related = f"İLGİLİ VİDEO (Shorts düzenleyicisinde seçin): {Y['title']}\n" if Y.get("title") else ""
         meta.append(f"== {sh['id']}.mp4  ({dur:.0f} sn)\nBAŞLIK: {sh['title']}\n"
-                    f"AÇIKLAMA: {sh.get('desc', '')} Tam belgesel kanalımızda.\n"
-                    f"{' '.join(sh.get('tags', []))} #Shorts\n"
-                    f"İLGİLİ VİDEO (Shorts düzenleyicisinde seçin): {Y.get('title', '')}\n")
+                    f"AÇIKLAMA: {sh.get('desc', '')}{suffix}\n"
+                    f"{' '.join(sh.get('tags', []))} #Shorts\n" + related)
     if meta:
         with open(os.path.join(OUT, "shorts_basliklar.txt"), "w", encoding="utf-8") as f:
             f.write("\n".join(meta))

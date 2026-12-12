@@ -553,6 +553,13 @@ def sfx_knock(times=(0, 0.32, 0.64), amp=0.8):
     return reverb(stereo(out * amp * 0.6), 1.0, 0.3, seed=9)[:n]
 
 
+def sfx_stamp():
+    """A rubber stamp hitting paper: one dull knock over a short low thud."""
+    out = boom(0.35)
+    add(out, sfx_knock(times=(0,), amp=1.1), 0.0)
+    return out
+
+
 def sfx_chains(dur=3.0):
     n = int((dur + 0.6) * SR)
     out = np.zeros(n, np.float32)
@@ -873,4 +880,5 @@ SFX = {
     'boom': lambda: boom(0.9),
     'chapter': sfx_chapter,
     'whoosh': lambda: whoosh(1.6, 0.4),
+    'stamp': sfx_stamp,
 }

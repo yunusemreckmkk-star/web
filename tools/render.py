@@ -67,6 +67,7 @@ def grade(rgb):
 
 # fractional crops (left, top, right, bottom) that remove print margins / captions
 CROP = cfg("CROP", {})
+UNGRADED = set(cfg("UNGRADED", ()))  # image names drawn without the sepia grade (e.g. generated cards)
 
 
 MAX_SIDE = 3000  # larger sources only cost memory; no canvas needs more
@@ -117,7 +118,8 @@ def canvas(name, mode):
     """Returns (canvas uint8 RGB, hv0, focus_map) — canvas sized so s=1 at zoom 1."""
     if name == "__map__":
         return map_base(), 1.0, None
-    img = grade(load_img(name))
+    img = load_img(name)
+    img = img if name in UNGRADED else grade(img)  # UNGRADED: graphics that keep their own colours
     mode = auto_mode(img, mode)
     if mode == "fill":
         ih, iw = img.shape[:2]
@@ -674,8 +676,9 @@ def alt_framing(v, mode, i, small):
     return opts[(i - 1) % 2]
 
 
-def split_visuals(vis, ev, max_len=13.0, target=9.5):
+def split_visuals(vis, ev, max_len=None, target=9.5):
     """Long shots are cut into several framings of the same picture to keep the pace up."""
+    max_len = max_len or cfg("SHOT_MAX", 13.0)  # projects with text cards raise this so cards are never re-framed
     out = []
     end_start = ev["end"]["start"] if ev.get("end") else 1e9
     for v in vis:
