@@ -489,4 +489,114 @@ QUOTES = [
          note="(Söz sosyal medyada çoğu zaman “Hükümet haksız olduğunda haklı olmak tehlikelidir” diye dolaşıyor; "
               "Voltaire'in cümlesinde hükümet değil, “itibarlı kişiler” geçiyor.)",
          credit='Portre: Nicolas de Largillière atölyesi, Wikimedia Commons, kamu malı.'),
+    # ---- 16. parti: YouTube'da çok izlenen alıntı Shorts'larından (bu sözlerin videoları 42 bin ile 424 bin arası
+    #      izlendi), kaynağı eserin metninde doğrulananlar. Videolarda yanlış ya da eksik aktarılan sözlerde eserdeki metin kullanıldı ve
+    #      açıklamada belirtildi. Kaynağı bulunamayanlar (Hugo'ya atfedilen "Ağlamak için gözden yaş mı akmalı",
+    #      Kafka'nın "on bin aptal", Goethe'nin "yapayalnız hissettiren insanlar" sözleri vb.) alınmadı.
+    dict(id='dostoyevski_bilinc', batch=16, title='Fazla bilinçli olmak bir hastalıktır | Dostoyevski, Yeraltından Notlar',
+         author='Fyodor Dostoyevski', source='Yeraltından Notlar',
+         image='dostoyevski/assets/img/dost1863.jpg', crop=(0.56, 0.48, 0.5),
+         text='Yemin ederim baylar, fazla bilinçli olmak bir hastalıktır; gerçek, tam anlamıyla bir hastalık. '
+              'İnsanın gündelik hayatı için sıradan bir insan bilinci fazlasıyla yeterdi.',
+         original='Клянусь вам, господа, что слишком сознавать — это болезнь, настоящая, полная болезнь. '
+                  'Для человеческого обихода слишком было бы достаточно обыкновенного человеческого сознания…',
+         note="(Yeraltından Notlar, birinci bölüm, II. Söz sosyal medyada çoğu zaman “fazla anlamak” üzerine bir söz "
+              "olarak paylaşılıyor; Dostoyevski'nin cümlesinde “fazla bilinçli olmak” geçiyor.)",
+         credit='Portre: Dostoyevski, 1863 fotoğrafı, Wikimedia Commons, kamu malı.'),
+    dict(id='dostoyevski_vicdan', batch=16, title='Vicdanı olan acı çeker | Dostoyevski, Suç ve Ceza',
+         author='Fyodor Dostoyevski', source='Suç ve Ceza',
+         image='dostoyevski/assets/img/perov.jpg', crop=(0.46, 0.46, 0.62),
+         text='Vicdanı olan, hatasını anladığında acı çeker. Bu onun cezasıdır, kürek cezasının yanı sıra.',
+         original='Кто имеет совесть, тот страдает, сознавая ошибку. Это наказание ему, — опричь каторги.',
+         note="(Suç ve Ceza, üçüncü bölüm, 5. kısım; Raskolnikov'un sözü. Sosyal medyada “İnsanın vicdanı varsa, "
+              "hatasının cezasını çeker. Hapishane burasıdır işte.” diye dolaşıyor; “Hapishane burasıdır işte” kısmı "
+              "romanda yok.)",
+         credit='Portre: Vasili Perov (1872), Tretyakov Galerisi; Wikimedia Commons, kamu malı.'),
+    dict(id='tolstoy_itiraf', batch=16, title='İyi olmak istedim, alay ettiler | Tolstoy, İtiraflarım',
+         author='Lev Tolstoy', source='İtiraflarım',
+         image='quotes/assets/img/tolstoy_repin.jpg', crop=(0.5, 0.42, 0.9),
+         text='Ne zaman en içten isteğimi, ahlaken iyi bir insan olmak istediğimi göstermeye çalıştıysam, aşağılama ve '
+              'alayla karşılaştım; kendimi çirkin tutkulara bıraktığım anda ise övüldüm, cesaretlendirildim.',
+         original='Всякий раз, когда я пытался выказывать то, что составляло самые задушевные мои желания, — то, что я '
+                  'хочу быть нравственно хорошим, я встречал презрение и насмешки; а как только я предавался гадким '
+                  'страстям, меня хвалили и поощряли.',
+         note="(İtiraflarım, II. bölüm. Tolstoy bu kitabı 1879–1880'de, elli yaşlarındayken yaşadığı derin bir "
+              "bunalımın içinde yazdı.)",
+         credit='Portre: İlya Repin (1887), Wikimedia Commons, kamu malı.'),
+    dict(id='cehov_yalnizlik', batch=16, title='Yalnızlıktan korkuyorsanız evlenmeyin | Çehov', author='Anton Çehov',
+         source='Not Defteri', image='quotes/assets/img/chekhov2.jpg', pad=-0.03, text_cy=1180,
+         text='Yalnızlıktan korkuyorsanız evlenmeyin.',
+         original='Если боитесь одиночества, то не женитесь.',
+         note="(Çehov'un birinci not defterinden. Sosyal medyada Çehov'a atfedilen “Ben kırk sekiz yaşında evlendim… "
+              "hiç evlenmemem gerekirmiş” sözü ise ona ait değil: Çehov 1901'de, 41 yaşında evlendi ve 44 yaşında öldü.)",
+         credit='Portre: Çehov, 1889 fotoğrafı, Wikimedia Commons, kamu malı.'),
+    dict(id='wilde_yasamak', batch=16, title='Çoğu insan yalnızca var olur | Oscar Wilde', author='Oscar Wilde',
+         source='Sosyalizm Altında İnsanın Ruhu',
+         image='wilde/assets/img/sarony_seated.jpg', crop=(0.55, 0.45, 0.75),
+         text='Yaşamak, dünyadaki en nadir şeydir. Çoğu insan var olur, o kadar.',
+         original='To live is the rarest thing in the world. Most people exist, that is all.',
+         note='(Sosyalizm Altında İnsanın Ruhu, 1891.)',
+         credit='Portre: Napoleon Sarony (1882), Wikimedia Commons, kamu malı.'),
+    dict(id='wilde_dikkatsizlik', batch=16, title='İkisini birden kaybetmek dikkatsizliktir | Oscar Wilde',
+         author='Oscar Wilde', source='Önemli Olan Ciddi Olmak',
+         image='wilde/assets/img/sarony_01.jpg', pad=-0.03, trim_bottom=0.13, text_cy=1180,
+         text='Anne babanızdan birini kaybetmek, Bay Worthing, bir talihsizlik sayılabilir; ikisini birden kaybetmek ise '
+              'dikkatsizliğe benziyor.',
+         original='To lose one parent, Mr. Worthing, may be regarded as a misfortune; to lose both looks like carelessness.',
+         note="(Önemli Olan Ciddi Olmak, 1. perde. Annesini de babasını da kaybettiğini söyleyen Jack Worthing'e "
+              "Lady Bracknell'in cevabı; oyunun en çok alıntılanan repliklerinden biri.)",
+         credit='Portre: Napoleon Sarony (1882), Wikimedia Commons, kamu malı.'),
+    dict(id='seneca_iyilik', batch=16, title='Veren unutmalı, alan unutmamalı | Seneca', author='Seneca',
+         source='İyilikler Üzerine', image='quotes/assets/img/seneca.jpg', crop=(0.5, 0.40, 0.8),
+         text='İki kişi arasındaki iyiliğin yasası şudur: Biri verdiğini hemen unutmalı, öteki aldığını asla unutmamalı.',
+         original='Haec enim beneficii inter duos lex est: alter statim oblivisci debet dati, alter accepti numquam.',
+         note="(De Beneficiis, yani İyilikler Üzerine, 2. kitap, 10. bölüm. Sosyal medyada “İyilik yapmanın yasası "
+              "basittir: Veren unutmalı, alan ömür boyu hatırlamalıdır.” diye dolaşıyor.)",
+         credit='Görsel: Andries Vaillant, Seneca büstü gravürü (1680), Wikimedia Commons, kamu malı.'),
+    dict(id='seneca_ozgurluk', batch=16, title="Özgürlük nedir? | Seneca, Lucilius'a Mektuplar", author='Seneca',
+         source="Lucilius'a Mektuplar", image='quotes/assets/img/seneca_rubens.jpg', crop=(0.5, 0.20, 0.30),
+         text='Özgürlük nedir, diye mi soruyorsun? Hiçbir şeyin, hiçbir zorunluluğun, hiçbir rastlantının kölesi '
+              'olmamak; talihle eşit koşullarda yüzleşmek.',
+         original='Quaeris quid sit libertas? Nulli rei servire, nulli necessitati, nulli casui, fortunam in aequum deducere.',
+         note="(Lucilius'a Mektuplar, 51. mektup. Sosyal medyada Seneca'ya atfedilen “Gerçek özgürlük, hiçbir şeye muhtaç "
+              "olmamaktır” sözü bu cümlenin serbest bir yorumu; Seneca'nın kendi tanımı yukarıdaki.)",
+         credit="Görsel: Peter Paul Rubens, Ölen Seneca (yaklaşık 1615), Alte Pinakothek, Münih; Wikimedia Commons, kamu malı."),
+    dict(id='schopenhauer_arzu', batch=16, title='Gerçekleşen her dileğe karşılık on dilek | Schopenhauer',
+         author='Arthur Schopenhauer', source='İsteme ve Tasarım Olarak Dünya',
+         image='quotes/assets/img/schopenhauer.jpg', crop=(0.5, 0.45, 1.0),
+         text='Gerçekleşen her dileğe karşılık en az on dilek gerçekleşmeden kalır. Üstelik arzu uzun sürer, istekler '
+              'sonsuza uzanır; doyum ise kısa ve kıttır.',
+         original='Jedoch gegen einen Wunsch, der erfüllt wird, bleiben wenigstens zehn versagt: ferner, das Begehren '
+                  'dauert lange, die Forderungen gehen ins Unendliche; die Erfüllung ist kurz und kärglich gemessen.',
+         note='(İsteme ve Tasarım Olarak Dünya, 1. cilt, § 38.)',
+         credit='Portre: J. Schäfer (1859), Wikimedia Commons, kamu malı.'),
+    dict(id='schopenhauer_deha', batch=16, title='En çok acı çeken dâhidir | Schopenhauer',
+         author='Arthur Schopenhauer', source='İsteme ve Tasarım Olarak Dünya',
+         image='quotes/assets/img/schopenhauer_ruhl.jpg', crop=(0.5, 0.40, 1.0), text_cy=1200,
+         text='Bilgi netleştikçe, bilinç yükseldikçe acı da artar. İnsan ne kadar açık görüyor, ne kadar zekiyse o kadar '
+              'çok acı çeker: İçinde dehanın yaşadığı kişi, en çok acı çekendir.',
+         original='In dem Maaße also, wie die Erkenntniß zur Deutlichkeit gelangt, das Bewußtseyn sich steigert, wächst '
+                  'auch die Quaal … je deutlicher erkennend, je intelligenter der Mensch ist: der, in welchem der Genius '
+                  'lebt, leidet am meisten.',
+         note="(İsteme ve Tasarım Olarak Dünya, 1. cilt, § 56. Sosyal medyada bu söze eklenen “Bilgisini artıran, acısını "
+              "da artırır” kısmı Schopenhauer'in değil; Eski Ahit'teki Vaiz kitabından, 1:18.)",
+         credit='Portre: Ludwig Sigismund Ruhl, genç Schopenhauer (1815), Wikimedia Commons, kamu malı.'),
+    dict(id='nietzsche_yalnizlik', batch=16, title='Birinin yalnızlığı hastanın kaçışıdır | Nietzsche, Zerdüşt',
+         author='Friedrich Nietzsche', source='Böyle Buyurdu Zerdüşt',
+         image='dostoyevski/assets/img/nietzsche.jpg', crop=(0.45, 0.5, 1.0),
+         text='Birinin yalnızlığı hastanın kaçışıdır; ötekinin yalnızlığı ise hastalardan kaçış.',
+         original='Des einen Einsamkeit ist die Flucht des Kranken; des andern Einsamkeit die Flucht vor den Kranken.',
+         note='(Böyle Buyurdu Zerdüşt, üçüncü kitap, “Zeytin Dağında” bölümü.)',
+         credit='Portre: Gustav-Adolf Schultze (1882), Wikimedia Commons, kamu malı.'),
+    dict(id='marcus_komsu', batch=16, title='Başkalarının aklından geçeni kollama | Marcus Aurelius',
+         author='Marcus Aurelius', source='Düşünceler',
+         image='quotes/assets/img/marcus_aurelius.jpg', crop=(0.5, 0.45, 0.9),
+         text='Her şeyin çevresinde dönüp dolaşan, komşularının ruhundan geçeni tahminlerle bulmaya çalışan, ama '
+              'içindeki tanrısal ruha yönelmenin ve ona içtenlikle hizmet etmenin yettiğini fark etmeyen insandan daha '
+              'zavallısı yoktur.',
+         original='Οὐδὲν ἀθλιώτερον τοῦ πάντα ἐν κύκλῳ ἐκπεριερχομένου … καὶ τὰ ἐν ταῖς ψυχαῖς τῶν πλησίον διὰ '
+                  'τεκμάρσεως ζητοῦντος, μὴ αἰσθομένου δέ, ὅτι ἀρκεῖ πρὸς μόνῳ τῷ ἔνδον ἑαυτοῦ δαίμονι εἶναι καὶ '
+                  'τοῦτον γνησίως θεραπεύειν.',
+         note="(Düşünceler, 2. kitap, 13. bölüm. Marcus Aurelius'un Pindaros'tan aktardığı kısa bir dize çıkarıldı.)",
+         credit='Görsel: Marcus Aurelius büstü, Glyptothek, Münih; Wikimedia Commons, kamu malı.'),
 ]

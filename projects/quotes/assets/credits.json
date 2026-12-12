@@ -806,5 +806,21 @@
   "source": "https://commons.wikimedia.org/wiki/File:Jean-Fran%C3%A7ois_Millet_-_L%27Homme_%C3%A0_la_houe.jpg",
   "width": 2632,
   "height": 2126
+ },
+ "schopenhauer_ruhl": {
+  "title": "File:Arthur Schopenhauer Portrait by Ludwig Sigismund Ruhl 1815.jpeg",
+  "artist": "Ludwig Sigismund Ruhl",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Arthur_Schopenhauer_Portrait_by_Ludwig_Sigismund_Ruhl_1815.jpeg",
+  "width": 1920,
+  "height": 2454
+ },
+ "seneca_rubens": {
+  "title": "File:Peter Paul Rubens - Dying Seneca.jpg",
+  "artist": "Peter Paul Rubens",
+  "license": "Public domain",
+  "source": "https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_-_Dying_Seneca.jpg",
+  "width": 3111,
+  "height": 3749
  }
 }
